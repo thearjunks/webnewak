@@ -1,0 +1,11 @@
+const task=await taskSpace(24),page=task.page("p2");
+await page.selectOption('@227',{label:"Resolved"});
+await page.click('loc=role:button[name="Save changes"]',{label:"Save synthetic request status"});
+await page.waitForFunction(()=>!document.querySelector('[role="dialog"]')&&document.querySelector('.ak-admin-status')?.textContent==="Resolved");
+await page.click('loc=role:button[name="View details"]',{label:"Reopen synthetic request details"});
+await page.selectOption('.ak-admin-ticket-fields select >> nth=0',{label:"Closed"});
+await page.click('loc=role:button[name="Save changes"]',{label:"Close verified synthetic request"});
+await page.waitForFunction(()=>!document.querySelector('[role="dialog"]')&&document.querySelector('.ak-admin-status')?.textContent==="Closed");
+await page.click('loc=role:button[name="العربية"]',{label:"Check Arabic support interface"});
+await page.waitForFunction(()=>document.querySelector('main').dir==="rtl");
+console.log(await page.snapshot());

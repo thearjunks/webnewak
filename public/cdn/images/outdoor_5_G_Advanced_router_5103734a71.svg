@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72">
+  <defs>
+    <style>
+      .cls-1, .cls-2 {
+        stroke-miterlimit: 10;
+        stroke-width: 1.42px;
+      }
+
+      .cls-1, .cls-2, .cls-3 {
+        fill: none;
+        stroke: #4d2c87;
+      }
+
+      .cls-2, .cls-3 {
+        stroke-linecap: round;
+      }
+
+      .cls-3 {
+        stroke-linejoin: round;
+        stroke-width: .74px;
+      }
+    </style>
+  </defs>
+  <g>
+    <rect class="cls-1" x="16.7" y="1.06" width="38.6" height="63.47" rx="2.63" ry="2.63"/>
+    <line class="cls-1" x1="17.71" y1="70.94" x2="54.12" y2="70.94"/>
+    <line class="cls-2" x1="49.06" y1="57.16" x2="49.06" y2="57.16"/>
+    <line class="cls-2" x1="42.05" y1="57.16" x2="42.05" y2="57.16"/>
+  </g>
+  <g>
+    <rect class="cls-3" x="35.52" y="40.9" width=".92" height=".92"/>
+    <g>
+      <path class="cls-3" d="M43.04,35.21c-2.16-1.34-4.6-2.04-7.04-2.04-2.44,0-4.88.71-7.04,2.04"/>
+      <path class="cls-3" d="M46.77,29.15c-3.27-2.24-6.99-3.42-10.77-3.42-3.78,0-7.5,1.18-10.77,3.42"/>
+      <path class="cls-3" d="M50.48,23.09c-4.36-3.14-9.37-4.8-14.48-4.8-5.12,0-10.13,1.66-14.49,4.8"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,17 @@
+.DownloadAppContainer { background: rgb(79, 0, 140); border-radius: 25px; }
+.DownloadApp_column { width: 100%; display: flex; align-items: center; }
+.DownloadApp_buttonsColumn { width: 100%; padding: 2rem; }
+.DownloadApp_buttonsColumn p { color: rgb(255, 255, 255); }
+.DownloadApp_row { display: flex; }
+.DownloadAppContainer { margin-top: 10px; }
+.DownloadAppTitle { font-size: 32px; color: rgb(255, 255, 255); padding-top: 5rem; }
+.IRAppMockImage img { width: 300px; }
+.IRAppMockImage { margin-right: 3rem; top: -50px; position: relative; }
+.QRCode { margin-left: 2rem; }
+.StcCwsAdvertisingApp-styles__linkWrapper___2JCEY, .StcCwsAdvertisingApp-styles__linksWrapper___X1cJv { width: 200px; height: 60px; }
+.DownloadAppButtons img { width: 200px; }
+@media screen and (max-width: 600px) {
+  .DownloadAppTitle { padding-top: 1rem; }
+  .DownloadApp_row { display: block !important; }
+  .DownloadApp_column { padding-top: 15px; padding-bottom: 15px; display: block; text-align: center; }
+}

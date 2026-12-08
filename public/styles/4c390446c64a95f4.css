@@ -1,0 +1,20 @@
+body { overflow-x: hidden !important; }
+.support-wrapper { background-position: center bottom; width: 100vw; position: relative; left: 50%; right: 50%; margin-left: -50vw; margin-right: -50vw; background-image: url("/cdn/images/need_Help_1521x358_ar_cde600fe53.webp"); background-color: rgb(255, 55, 95); padding: 95px 5%; box-sizing: border-box; }
+.support-content { max-width: 1350px; margin: 0px auto; display: flex; flex-direction: column; align-items: flex-start; }
+.support-title { font-size: 38px; font-weight: 500; color: rgb(255, 255, 255); margin-bottom: 20px; line-height: 48px !important; }
+.support-subtext { color: rgb(255, 255, 255); font-size: 15px; margin-bottom: 25px; }
+.support-buttons { display: flex; flex-wrap: wrap; justify-content: flex-start; gap: 16px; width: 100%; }
+.support-btn { background-color: rgb(255, 255, 255); color: rgb(0, 0, 0); border-radius: 24px; padding: 10px 20px; text-decoration: none; font-size: 16px; text-align: center; min-width: 140px; display: flex; align-items: center; justify-content: center; gap: 8px; box-shadow: rgba(0, 0, 0, 0.1) 0px 2px 6px; transition: 0.3s; }
+.support-btn:hover { background-color: rgb(79, 0, 140); color: rgb(255, 255, 255); }
+.support-btn:hover .icon-img { filter: brightness(0) invert(1); }
+.icon-img { width: 20px; height: 20px; transition: filter 0.3s; }
+@media (max-width: 991px) {
+  .support-content { align-items: center; text-align: center; }
+  .support-buttons { flex-wrap: wrap; justify-content: center; }
+  .support-btn { flex: 0 1 auto; }
+}
+@media (max-width: 600px) {
+  .support-buttons { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; justify-items: center; width: 100%; }
+  .support-btn { width: 100%; padding: 12px 20px; font-size: 16px; justify-content: left; }
+  .support-content { align-items: center; text-align: center; }
+}

@@ -1,0 +1,146 @@
+/* Official stc purple, coral and white. Dark surfaces are shaded stc purple. */
+.ak-scope .ak-chat.ak-chat--sales .tile-1>span{background:#4f008c;border-radius:50%;padding:5px;box-sizing:border-box}
+.ak-scope .ak-chat.ak-chat--sales .tile-1 img{width:23px;height:23px}
+.ak-scope .ak-chat.ak-chat--sales .ai-source-heading h3{color:#fff}
+.ak-scope .ak-chat.ak-chat--sales .stc-ai-plan-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;align-items:stretch}
+.ak-scope .ak-chat.ak-chat--sales .stc-ai-plan-card{padding:14px 12px;min-width:0;border-radius:12px}
+.ak-scope .ak-chat.ak-chat--sales .stc-ai-plan-card>h3{font-size:17px;margin:6px 0 9px;line-height:1.3}
+.ak-scope .ak-chat.ak-chat--sales .stc-ai-plan-price{padding:9px 0;margin-bottom:10px;gap:4px}
+.ak-scope .ak-chat.ak-chat--sales .stc-ai-plan-price strong{font-size:23px;letter-spacing:-.5px}
+.ak-scope .ak-chat.ak-chat--sales .stc-ai-plan-card ul{margin:9px 0;gap:8px;font-size:11px}
+.ak-scope .ak-chat.ak-chat--sales .stc-ai-plan-card li{color:#4f008c;gap:5px}
+.ak-scope .ak-chat.ak-chat--sales .stc-ai-plan-card>p{flex-wrap:wrap;font-size:10px;gap:4px;margin-bottom:5px}
+.ak-scope .ak-chat.ak-chat--sales .stc-ai-card-actions{display:flex;flex-direction:column;gap:8px;padding-top:9px;margin-top:auto}
+.ak-scope .ak-chat.ak-chat--sales .stc-ai-card-actions a{font-size:10px;padding:8px}
+.ak-scope .ak-chat.ak-chat--sales .stc-ai-card-actions .stc-plan-select{background:#4f008c;color:#fff;border:0;border-radius:6px;min-height:40px;font-size:12px;padding:8px}
+.ak-scope .ak-chat.ak-chat--sales .stc-match-label{font-size:9px;letter-spacing:0;color:#4f008c;background:#4f008c10;padding:4px 6px;border-radius:4px;text-transform:none}
+.ak-scope .ak-chat.ak-chat--sales .stc-ai-device-card .stc-ai-device-media>b{background:#4f008c}
+.ak-scope .ak-chat.ak-chat--sales .ck-main{padding:12px;background:#fff;border-radius:12px;color:#241334}
+.ak-scope .ak-chat.ak-chat--sales .stc-ai-plan-card>small,.ak-scope .ak-chat.ak-chat--sales .stc-ai-plan-card>p,.ak-scope .ak-chat.ak-chat--sales .stc-ai-plan-price>span,.ak-scope .ak-chat.ak-chat--sales .stc-ai-device-body>small{color:#61576c}
+.ak-scope .ak-chat.ak-chat--sales[role=dialog]{--chat-dark:color-mix(in srgb,#4f008c 30%,#000);background:radial-gradient(ellipse at 100% 0%,#4f008c66,transparent 65%),var(--chat-dark);color:#fff;width:min(440px,calc(100vw - 40px));height:min(770px,calc(100dvh - 40px));inset-inline-end:20px;bottom:20px;border:1px solid #ffffff38;border-radius:20px;box-shadow:0 24px 75px #4f008c40,0 8px 28px #0005;overflow:hidden;display:flex;flex-direction:column;isolation:isolate}
+.ak-scope .ak-chat.ak-chat--sales.is-expanded[role=dialog]{width:min(860px,calc(100vw - 40px));height:calc(100dvh - 40px)}
+.ak-scope .ak-chat.ak-chat--sales>header,.ak-scope .ak-chat.ak-chat--sales>header.akg-head{flex-shrink:0;min-height:74px;padding:12px 16px;background:linear-gradient(115deg,#ffffff20,#ffffff08);border-bottom:1px solid #ffffff26;gap:10px;color:#fff;box-sizing:border-box}
+.ak-scope .ak-chat.ak-chat--sales .akg-head>div>strong{font-size:18px;color:#fff;letter-spacing:-.3px}
+.ak-scope .ak-chat.ak-chat--sales .akg-head>div>small{color:#ffffffbf;font-size:11px}
+.ak-scope .ak-chat.ak-chat--sales header button{color:#fff;background:#ffffff12;border:1px solid #ffffff1c;min-width:36px;min-height:36px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;padding:7px}
+.ak-scope .ak-chat.ak-chat--sales header .akg-endbtn{border-radius:20px;font-size:11px;padding-inline:10px}
+.ak-scope .ak-chat.ak-chat--sales .akg-head-actions{gap:5px;margin-inline-start:auto;flex-shrink:0}
+.ak-scope .ak-chat.ak-chat--sales .akg-body,.ak-scope .ak-chat.ak-chat--sales .ak-chat-body{background:transparent;min-height:0;flex:1;overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#ffffff40 transparent;padding:18px 16px}
+.ak-scope .ak-chat.ak-chat--sales .akg-welcome{padding:0}
+.stc-conversation-welcome{text-align:center;padding:2px 4px 14px;color:#fff;max-width:520px;margin-inline:auto}
+.stc-conversation-mascot{width:140px;height:116px;display:flex;align-items:center;justify-content:center;margin:0 auto 2px;position:relative}
+.stc-conversation-mascot:before{content:"";position:absolute;inset:14px;border-radius:50%;background:#4f008c;filter:blur(26px);z-index:-1}
+.stc-conversation-eyebrow{display:block;color:#ffffffb3;font-size:9px;font-weight:600;letter-spacing:1.7px;margin-block:10px}
+.ak-scope .ak-chat.ak-chat--sales .stc-conversation-welcome h2{font-size:24px;line-height:1.3;color:#fff;letter-spacing:-.5px;margin:8px 0}
+.stc-conversation-welcome>p{font-size:13px;line-height:1.65;color:#ffffffe0;margin:8px auto 20px;max-width:290px}
+.stc-conversation-tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;text-align:center}
+.ak-scope .ak-chat.ak-chat--sales .stc-conversation-tile{min-width:0;min-height:94px;padding:12px 5px 10px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px;background:#fff;border:1px solid #fff;border-radius:10px;color:#4f008c;box-shadow:0 4px 12px #0002;transition:transform .18s,box-shadow .18s;cursor:pointer;font:inherit}
+.stc-conversation-tile>span{width:34px;height:34px;display:grid;place-items:center;flex-shrink:0}
+.stc-conversation-tile img{width:30px;height:30px;object-fit:contain}
+.stc-conversation-tile strong{font-size:11px;font-weight:600;line-height:1.3}
+.ak-scope .ak-chat.ak-chat--sales .stc-conversation-tile.tile-0{background:#4f008c;color:#fff;border-color:#ffffff45}
+.ak-scope .ak-chat.ak-chat--sales .stc-conversation-tile.tile-3{background:#ff375e;color:#1a1a1a;border-color:#ff375e}
+.ak-scope .ak-chat.ak-chat--sales .stc-conversation-tile.tile-0 img,.ak-scope .ak-chat.ak-chat--sales .stc-conversation-tile.tile-3 img{filter:brightness(0) invert(1)}
+.stc-conversation-tile:hover{transform:translateY(-2px);box-shadow:0 7px 15px #0004}
+.stc-conversation-shortcuts{display:flex;align-items:center;justify-content:center;gap:12px;margin:17px 0 11px;color:#ffffff80}
+.ak-scope .ak-chat.ak-chat--sales .stc-conversation-shortcuts button{font-size:11px;color:#fff;background:none;padding:5px;border:0;text-decoration:underline;text-underline-offset:4px;min-height:32px}
+.stc-conversation-welcome>small{font-size:10px;color:#ffffffb3}
+.ak-scope .ak-chat.ak-chat--sales .akg-row.is-user>p,.ak-scope .ak-chat.ak-chat--sales .ak-user-message{background:#4f008c;color:#fff;border:1px solid #ffffff25;border-radius:13px 13px 3px 13px;max-width:88%;margin-inline-start:auto;font-size:13px;line-height:1.6;padding:11px 14px}
+.ak-scope .ak-chat.ak-chat--sales .akg-bubble,.ak-scope .ak-chat.ak-chat--sales .ak-prose{color:#241334;background:#fff;border-radius:12px 12px 12px 3px;padding:13px 15px;font-size:13px;line-height:1.65;overflow-wrap:anywhere}
+.ak-scope .ak-chat.ak-chat--sales .ak-answer{padding-bottom:20px;margin-bottom:8px;border-bottom:1px solid #ffffff1c}
+.ak-scope .ak-chat.ak-chat--sales .ak-answer-label strong,.ak-scope .ak-chat.ak-chat--sales .ak-answer-label small,.ak-scope .ak-chat.ak-chat--sales .ak-response-tools>span{color:#ffffffc9}
+.ak-scope .ak-chat.ak-chat--sales .ak-answer-label{margin-bottom:10px}
+.ak-scope .ak-chat.ak-chat--sales .ak-answer-label small{font-size:8px;letter-spacing:.3px}
+.ak-scope .ak-chat.ak-chat--sales .ak-followups button,.ak-scope .ak-chat.ak-chat--sales .akg-chips button{background:#fff;color:#4f008c;border:1px solid #ffffff40;border-radius:8px;min-height:44px;font-size:12px;text-align:start;padding:10px 12px}
+.ak-scope .ak-chat.ak-chat--sales .ak-followups button:disabled{opacity:.45}
+.ak-scope .ak-chat.ak-chat--sales .ak-journey{background:#fff;color:#241334;border:0;border-radius:12px}
+.ak-scope .ak-chat.ak-chat--sales .ak-journey .ak-followups button{background:#4f008c;color:#fff}
+.ak-scope .ak-chat.ak-chat--sales .ak-journey .ak-followups button:hover{background:#ff375e}
+.ak-scope .ak-chat.ak-chat--sales .akg-card,.ak-scope .ak-chat.ak-chat--sales .stc-ai-plan-card,.ak-scope .ak-chat.ak-chat--sales .stc-ai-device-card{background:#fff;border-radius:12px;color:#241334}
+.ak-scope .ak-chat.ak-chat--sales .akg-composer,.ak-scope .ak-chat.ak-chat--sales>footer{background:var(--chat-dark);border-top:1px solid #ffffff26;padding:12px 14px max(12px,env(safe-area-inset-bottom));flex-shrink:0;gap:8px}
+.ak-scope .ak-chat.ak-chat--sales .akg-composer input{background:#fff;color:#241334;min-height:46px;padding:12px 13px;border:0;border-radius:10px;font-size:14px;min-width:0;box-sizing:border-box}
+.ak-scope .ak-chat.ak-chat--sales .akg-composer>button{background:#ffffff14;color:#fff;flex-shrink:0;min-width:40px;min-height:44px;border:1px solid #ffffff30;border-radius:10px}
+.ak-scope .ak-chat.ak-chat--sales .akg-composer>#akg-send{background:#ff375e;border-color:#ff375e}
+.ak-scope .ak-chat.ak-chat--sales .akg-composer>#akg-send:disabled{background:#ffffff18;border-color:transparent}
+.ak-scope .ak-chat.ak-chat--sales .akv-strip{background:#ffffff0c;color:#ffffffc9;border-bottom:1px solid #ffffff15}
+.ak-scope .ak-chat.ak-chat--sales .ak-chat-status,.ak-scope .ak-chat.ak-chat--sales footer>small{color:#ffffffb3;background:transparent;border-color:#ffffff20}
+.ak-scope .ak-chat.ak-chat--sales .ak-loading strong,.ak-scope .ak-chat.ak-chat--sales .ak-sources summary{color:#fff}
+.ak-scope .ak-chat.ak-chat--sales .ak-refine{display:none}
+.ak-scope .ak-chat.ak-chat--sales button:focus-visible,.ak-scope .ak-chat.ak-chat--sales a:focus-visible,.ak-scope .ak-chat.ak-chat--sales input:focus-visible{outline:3px solid #ff375e;outline-offset:3px}
+.ak-scope .ak-chat.ak-chat--sales .akg-composer input:focus-visible{outline-offset:0}
+.ak-scope .ak-chat.ak-chat--sales .akg-review{min-height:0;overflow:auto}
+.ak-scope .ak-chat.ak-chat--sales .akg-review .ak-review{color:#241334}
+@media(max-width:540px){.ak-scope .ak-chat.ak-chat--sales[role=dialog],.ak-scope .ak-chat.ak-chat--sales.is-expanded[role=dialog]{inset:0;width:100%;height:100dvh;max-height:none;border:0;border-radius:0}.ak-scope .ak-chat.ak-chat--sales>header.akg-head{padding:10px 12px;min-height:68px}.ak-scope .ak-chat.ak-chat--sales .akg-head-actions{gap:4px}.ak-scope .ak-chat.ak-chat--sales header .akg-endbtn{font-size:10px;min-width:0;padding-inline:8px}.ak-scope .ak-chat.ak-chat--sales .akg-body,.ak-scope .ak-chat.ak-chat--sales .ak-chat-body{padding:16px 12px}.ak-scope .ak-chat.ak-chat--sales .akg-composer input{font-size:16px}.stc-conversation-welcome{padding-top:4px}.stc-conversation-tiles{gap:8px}.ak-scope .ak-chat.ak-chat--sales .stc-conversation-tile{min-height:96px}.ak-scope .ak-chat.ak-chat--sales.is-expanded .stc-ai-plan-grid{grid-template-columns:1fr}}
+@media(max-height:720px){.stc-conversation-mascot{height:85px;transform:scale(.8);margin-block:-8px}.stc-conversation-welcome>p{margin-bottom:12px}.ak-scope .ak-chat.ak-chat--sales .stc-conversation-welcome h2{font-size:21px}.ak-scope .ak-chat.ak-chat--sales .stc-conversation-tile{min-height:82px;padding-block:8px}}
+@media(prefers-reduced-motion:reduce){.stc-conversation-tile{transition:none}.stc-conversation-tile:hover{transform:none}}
+
+/* Conversation welcome: same design as the "How may I help you today?" panel */
+.stc-cw{margin:4px 0;padding:18px 16px 10px;text-align:start;color:#310055;background:#fff;border-radius:18px;box-shadow:0 10px 28px rgba(20,0,40,.18)}
+.stc-cw-intro{display:flex;align-items:center;gap:10px}
+.stc-cw-intro>div:first-child{flex:1;min-width:0}
+.stc-cw-eyebrow{font-size:10px;font-weight:700;letter-spacing:.12em;color:#4f008c}
+.ak-scope .stc-cw h2{font-size:26px;line-height:1.2;letter-spacing:-.025em;color:#4f008c;text-align:start;margin:7px 0 0;font-weight:800}
+.stc-cw-question{display:block;font-size:14px;line-height:1.5;margin-top:6px;color:#310055}
+.stc-cw-avatar{flex-shrink:0;display:grid;place-items:center;width:90px;height:90px;border-radius:50%;background:radial-gradient(circle,#ff375e22,#4f008c0d 66%);border:1px solid #4f008c15}
+.stc-cw-avatar img{width:78px;height:78px;object-fit:contain}
+.stc-cw-lead{font-size:13px;color:#61576c;margin:14px 0 16px;line-height:1.5}
+.stc-cw-options{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.ak-scope .stc-cw-options button{display:flex;align-items:center;gap:8px;min-width:0;min-height:58px;padding:11px 10px;border:1px solid #4f008c1a;border-radius:12px;background:#4f008c06;color:#4f008c;font-size:13px;font-weight:700;text-align:start;line-height:1.3;cursor:pointer;transition:background .15s,border-color .15s,transform .15s}
+.ak-scope .stc-cw-options button:hover{background:#4f008c0e;border-color:#4f008c60;transform:translateY(-1px)}
+.stc-cw-options img{width:22px;height:22px;object-fit:contain;flex-shrink:0}
+.stc-cw-options img.is-tint{background:#4f008c;border-radius:5px;padding:3px;box-sizing:border-box}
+.stc-cw-options button>span:last-child{margin-inline-start:auto;font-size:18px}
+.ak-scope .stc-cw-more{display:flex;justify-content:space-between;align-items:center;gap:10px;width:100%;min-height:42px;margin:4px 0 0;padding:10px 4px;border:0;background:transparent;color:#4f008c;font-size:12.5px;cursor:pointer}
+.stc-cw[dir=rtl] .stc-cw-options button>span:last-child,.stc-cw[dir=rtl] .stc-cw-more>span{transform:rotate(180deg)}
+@media (prefers-reduced-motion: reduce){.ak-scope .stc-cw-options button{transition:none}.ak-scope .stc-cw-options button:hover{transform:none}}
+
+/* ===== Light, professional conversation theme =====
+   White page, stc purple header; stc AI replies in #4f008c bubbles with white text; the customer's messages in white
+   bubbles with #4f008c text; cards stay white with a soft border. Overrides the earlier dark theme above. */
+.ak-scope .ak-chat.ak-chat--sales[role=dialog]{--chat-dark:#4f008c;background:#fff;color:#241334;border:1px solid #4f008c1f;box-shadow:0 18px 50px rgba(40,0,70,.22)}
+.ak-scope .ak-chat.ak-chat--sales>header,.ak-scope .ak-chat.ak-chat--sales>header.akg-head{background:#4f008c;border-bottom:0;color:#fff}
+.ak-scope .ak-chat.ak-chat--sales .akg-body,.ak-scope .ak-chat.ak-chat--sales .ak-chat-body{background:#fff;scrollbar-color:#4f008c40 transparent}
+.ak-scope .ak-chat.ak-chat--sales .akv-strip{background:#f7f2fb;color:#4f008c;border-bottom:1px solid #4f008c14}
+.ak-scope .ak-chat.ak-chat--sales .akv-strip strong{color:#4f008c}
+/* conversation bubbles */
+.ak-scope .ak-chat.ak-chat--sales .akg-bubble,.ak-scope .ak-chat.ak-chat--sales .ak-prose{background:#4f008c;color:#fff;border:0;border-radius:14px 14px 14px 4px;box-shadow:0 4px 14px rgba(79,0,140,.14)}
+.ak-scope .ak-chat.ak-chat--sales .ak-prose a,.ak-scope .ak-chat.ak-chat--sales .akg-bubble a{color:#fff;text-decoration:underline;text-underline-offset:3px}
+.ak-scope .ak-chat.ak-chat--sales .ak-prose :is(strong,b,li,p,span){color:inherit}
+.ak-scope .ak-chat.ak-chat--sales .akg-row.is-user>p,.ak-scope .ak-chat.ak-chat--sales .ak-user-message{background:#fff;color:#4f008c;border:1px solid #4f008c38;border-radius:14px 14px 4px 14px;font-weight:600;box-shadow:0 2px 8px rgba(79,0,140,.06)}
+.ak-scope .ak-chat.ak-chat--sales .akg-bubble.akg-typing i{background:#fff}
+/* labels and meta text */
+.ak-scope .ak-chat.ak-chat--sales .ak-answer{border-bottom:1px solid #4f008c14}
+.ak-scope .ak-chat.ak-chat--sales .ak-answer-label strong{color:#4f008c}
+.ak-scope .ak-chat.ak-chat--sales .ak-answer-label small,.ak-scope .ak-chat.ak-chat--sales .ak-response-tools>span{color:#6d6378}
+.ak-scope .ak-chat.ak-chat--sales .ak-response-tools button{color:#4f008c}
+.ak-scope .ak-chat.ak-chat--sales .ai-source-heading h3,.ak-scope .ak-chat.ak-chat--sales .ak-loading strong,.ak-scope .ak-chat.ak-chat--sales .ak-sources summary{color:#4f008c}
+.ak-scope .ak-chat.ak-chat--sales .ai-source-heading span{color:#6d6378}
+.ak-scope .ak-chat.ak-chat--sales .ak-chat-status,.ak-scope .ak-chat.ak-chat--sales footer>small{color:#6d6378;border-color:#4f008c14}
+/* cards on white: soft border instead of contrast against a dark page */
+.ak-scope .ak-chat.ak-chat--sales .akg-card,.ak-scope .ak-chat.ak-chat--sales .stc-ai-plan-card,.ak-scope .ak-chat.ak-chat--sales .stc-ai-device-card,.ak-scope .ak-chat.ak-chat--sales .ak-journey,.ak-scope .ak-chat.ak-chat--sales .ck-main,.ak-scope .ak-chat.ak-chat--sales .akpp{border:1px solid #4f008c1f;box-shadow:0 4px 16px rgba(79,0,140,.07)}
+.ak-scope .ak-chat.ak-chat--sales .stc-cw{box-shadow:none;border:1px solid #4f008c1a;background:#fff}
+/* quick replies */
+.ak-scope .ak-chat.ak-chat--sales .ak-followups button,.ak-scope .ak-chat.ak-chat--sales .akg-chips button{background:#fff;color:#4f008c;border:1px solid #4f008c55;font-weight:600}
+.ak-scope .ak-chat.ak-chat--sales .ak-followups button:hover,.ak-scope .ak-chat.ak-chat--sales .akg-chips button:hover{background:#4f008c;color:#fff;border-color:#4f008c}
+/* composer */
+.ak-scope .ak-chat.ak-chat--sales .akg-composer,.ak-scope .ak-chat.ak-chat--sales>footer{background:#fff;border-top:1px solid #4f008c1a}
+.ak-scope .ak-chat.ak-chat--sales .akg-composer input{background:#f7f2fb;color:#241334;border:1px solid #4f008c26}
+.ak-scope .ak-chat.ak-chat--sales .akg-composer input:focus{outline:2px solid #4f008c;outline-offset:0;background:#fff}
+.ak-scope .ak-chat.ak-chat--sales .akg-composer>button{background:#f7f2fb;color:#4f008c;border:1px solid #4f008c26}
+.ak-scope .ak-chat.ak-chat--sales .akg-composer>#akg-send{background:#4f008c;color:#fff;border-color:#4f008c}
+.ak-scope .ak-chat.ak-chat--sales .akg-composer>#akg-send:disabled{background:#e9e1f1;color:#4f008c80;border-color:transparent}
+/* old welcome classes, if shown */
+.ak-scope .ak-chat.ak-chat--sales .stc-conversation-welcome h2{color:#4f008c}
+.ak-scope .ak-chat.ak-chat--sales .stc-conversation-shortcuts button{color:#4f008c}
+
+.ak-scope .ak-pitch{margin:10px 0 0;padding:10px 12px;border-radius:12px;background:#f7f2fb;color:#4f008c;font-size:13px;font-weight:600;line-height:1.5}
+
+/* "your stc AI assistant": lowercase except AI */
+.ak-scope .ak-answer-label small,.ak-scope .ak-chat.ak-chat--sales .ak-answer-label small,.stc-cw-eyebrow,.stc-idle-eyebrow{text-transform:none!important;letter-spacing:0!important;font-size:11.5px!important}
+
+/* timed-out and review screens: modest heading size inside the chat window */
+.ak-scope .ak-chat .ak-expired,.ak-scope .ak-chat .ak-review{margin:24px auto!important;padding:20px 16px!important;max-width:360px}
+.ak-scope .ak-chat .ak-expired h2,.ak-scope .ak-chat .ak-review h2,.ak-scope .ak-chat .ak-review h3{font-size:20px!important;line-height:1.3!important;letter-spacing:-.01em!important;font-weight:800!important;color:#310055!important;margin:0 0 6px!important}
+.ak-scope .ak-chat .ak-expired>svg{width:30px!important;height:30px!important;margin-bottom:10px!important}
+.ak-scope .ak-chat .ak-expired p,.ak-scope .ak-chat .ak-review p{font-size:13.5px!important;line-height:1.5!important;margin:8px 0 18px!important;color:#6d6378!important}
+.ak-scope .ak-chat .ak-expired .ak-primary{color:#fff!important}

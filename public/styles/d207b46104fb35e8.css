@@ -1,0 +1,12 @@
+@media only screen and (max-width: 600px) {
+  .quickLinks ul { width: min(80rem, 100%); margin-inline: auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(8rem, 1fr)); justify-content: center; gap: 2rem; list-style: none; padding-left: 0px !important; }
+}
+.quickLinks ul { width: min(80rem, 100%); margin-inline: auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr)); justify-content: center; gap: 2rem; list-style: none; }
+.quickLinks ul li { max-width: 12rem; justify-self: center; display: grid; grid-template: "icon" "line" "dot" "title" "descr" 1fr; place-items: flex-start center; text-align: center; transition: 0.2s ease-in-out; }
+.quickLinks ul li:hover { cursor: pointer; transform: translateY(-5px); }
+.quickLinks ul li .icon { grid-area: icon; width: 8rem; aspect-ratio: 1 / 1; display: grid; place-items: center; color: rgb(255, 255, 255); font-size: 2.5rem; border-radius: 50%; background: rgb(243, 243, 241); }
+.quickLinks ul li .title { grid-area: title; margin-block: 1rem; font-size: 16px; font-weight: 500; text-align: center; text-decoration: none; color: rgb(29, 37, 45); }
+.credits { position: fixed; bottom: 1rem; right: 1rem; }
+.credits a { color: var(--color); }
+.icon img { width: 60px; }
+.quickLinks a { text-decoration: none; }

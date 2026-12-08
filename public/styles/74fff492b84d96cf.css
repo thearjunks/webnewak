@@ -1,0 +1,38 @@
+.StcWeightedText-styles__shop-container___2-ij5 { margin: 0px auto; padding: 0px 20px; }
+@media (min-width: 768px) {
+  .StcWeightedText-styles__shop-container___2-ij5 { max-width: 585px; }
+}
+@media (min-width: 992px) {
+  .StcWeightedText-styles__shop-container___2-ij5 { max-width: 800px; }
+}
+@media (min-width: 1200px) {
+  .StcWeightedText-styles__shop-container___2-ij5 { max-width: 870px; }
+}
+.StcWeightedText-styles__columnLayoutWrapper___1aGYj { justify-content: center; display: flex; gap: 40px; }
+@media (max-width: 767px) {
+  .StcWeightedText-styles__columnLayoutWrapper___1aGYj { display: inherit; }
+}
+.StcWeightedText-styles__columnSectionWrapper___3euED { display: flex; padding: 0px 30px; }
+@media (max-width: 767px) {
+  .StcWeightedText-styles__columnSectionWrapper___3euED { display: block; }
+}
+.StcWeightedText-styles__columnLeftSectionWidth___3UQo9 { flex: 1 1 0%; }
+@media (max-width: 767px) {
+  .StcWeightedText-styles__columnLeftSectionWidth___3UQo9 { display: block; }
+}
+.StcWeightedText-styles__columnRightSectionWidth___1_ANs { flex: 0 0 400px; }
+@media (max-width: 767px) {
+  .StcWeightedText-styles__columnRightSectionWidth___1_ANs { display: block; }
+}
+.StcWeightedText-styles__columnLayoutLeftContainer___13Sji { width: 50%; display: inline-block; vertical-align: top; position: sticky; top: 10%; margin: 30px 0px; }
+@media (max-width: 767px) {
+  .StcWeightedText-styles__columnLayoutLeftContainer___13Sji { width: auto; display: unset; vertical-align: unset; position: unset; top: unset; }
+}
+.StcWeightedText-styles__columnLayoutRightContainer___LoTnn { display: inline-block; margin: 30px 0px; }
+@media (max-width: 767px) {
+  .StcWeightedText-styles__columnLayoutRightContainer___LoTnn { display: unset; width: auto; }
+}
+.StcWeightedText-styles__pre___3pYh1 { white-space: pre-wrap; }
+.StcWeightedText-styles__bold___20xmX, .StcWeightedText-styles__boldfont___3SDtq { font-weight: bold; }
+.StcWeightedText-styles__active___3cDF4 { color: rgb(255, 55, 94); }
+.StcWeightedText-styles__roamingOperators___3XB7g { display: block; }

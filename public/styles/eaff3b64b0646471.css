@@ -1,0 +1,31 @@
+iframe#StockQuoteID { height: 35px !important; }
+@media only screen and (max-width: 600px) {
+  .AnnualReportsContainer .customCTA { width: 20rem !important; }
+  .AnnualReportsContainer .reportRow img { width: 200px; }
+}
+.AnnualReportsContainers_row { display: flex; }
+.AnnualReportsContainers_column { width: 100%; }
+.reportRow { display: flex; margin-top: 2rem; }
+.AnnualReportsContainer_column a { text-decoration: none; }
+.AnnualReportsContainer_card_textContainer p { color: rgb(255, 255, 255); }
+.AnnualReportsContainer_card_textContainer h3 { margin-bottom: 1rem; }
+@media screen and (max-width: 768px) {
+  .AnnualReportsContainer_heading p { font-size: 38px !important; font-weight: 400; }
+}
+.AnnualReportsContainer_column { width: 100%; padding: 0px 10px; }
+.AnnualReportsContainer_row::after { content: ""; display: table; clear: both; }
+.AnnualReportsContainer { margin-top: 10px; }
+@media screen and (max-width: 768px) {
+  .AnnualReportsContainer_column { margin-top: 30px; width: 100%; display: block; }
+  .AnnualReportsContainers_row { display: block !important; }
+}
+.customCTAContainer { margin-top: 1rem; }
+.AnnualReportsContainer .customCTA { padding-left: 30px; padding-right: 30px; font-weight: 500; font-size: 17px; letter-spacing: 0.5px; line-height: normal; border-radius: 2px; width: 25rem; background-color: rgb(255, 55, 94); color: rgb(255, 255, 255); height: 55px; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; cursor: pointer; }
+@media screen and (max-width: 600px) {
+  .AnnualReportsContainer_column { margin-top: 30px; width: 100%; display: block; }
+  .AnnualReportsContainers_column { margin-top: 3rem !important; }
+}
+.downloadLink { color: rgb(255, 55, 94); text-decoration: none; }
+.downloadLink::after { content: ""; position: relative; background-image: url("/media/cws/sites/stckw/1602653026147/arrow.svg"); background-repeat: no-repeat; width: 12px; height: 15px; top: 2px; display: inline-block; margin-left: 5px; z-index: 10; background-position: center center; }
+.reportColumnText { padding-left: 2rem; position: relative; top: 25%; }
+.reportColumnText h3 { font-size: 32px; }

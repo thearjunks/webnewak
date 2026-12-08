@@ -1,0 +1,20 @@
+.baityProduct { margin: 40px auto; padding: 20px; max-width: 2000px; font-family: "Segoe UI", sans-serif; direction: rtl; text-align: right; }
+.baityProduct_row { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; justify-items: stretch; }
+.productCard { background: rgb(255, 255, 255); border-radius: 16px; box-shadow: rgba(0, 0, 0, 0.08) 0px 8px 20px; transition: transform 0.3s, box-shadow 0.3s; overflow: hidden; padding: 24px; display: flex; flex-direction: column; height: 100%; }
+.productCard:hover { transform: translateY(-6px); box-shadow: rgba(0, 0, 0, 0.15) 0px 12px 30px; }
+.productCard__imageWrapper { text-align: center; margin-bottom: 20px; }
+.productCard__img { max-width: 100%; height: auto; object-fit: contain; }
+.productCardHeading h5 { font-size: 20px; font-weight: 600; margin-bottom: 12px; color: rgb(79, 0, 140); }
+.productCard__desc { font-size: 15px; color: rgb(85, 85, 85); margin-bottom: 16px; line-height: 1.6; min-height: 60px; }
+.productCard__title { font-size: 16px; font-weight: 600; color: rgb(51, 51, 51); margin-bottom: 10px; }
+.bulleted-list { list-style-type: none !important; padding-left: 0px; }
+.bulleted-list li { margin-bottom: 5px; line-height: 30px; font-size: 16px; }
+.bulleted-list li::before { content: ""; position: relative; background-image: url("/media/cws/sites/stckw/1602653026147/arrow.svg"); background-repeat: no-repeat; width: 12px; height: 15px; top: 2px; display: inline-block; margin-left: 5px; z-index: 10; transform: rotate(180deg); background-position: center center; }
+.customCTA { margin-top: auto; display: inline-block; padding: 12px 24px; font-size: 15px; background-color: rgb(255, 55, 94); color: rgb(255, 255, 255); border-width: medium; border-style: none; border-color: currentcolor; border-image: none; border-radius: 6px; cursor: pointer; text-decoration: none; transition: background 0.3s; align-self: flex-end; }
+.customCTA:hover { background-color: rgb(230, 46, 82); }
+@media (max-width: 768px) {
+  .baityProduct { padding: 12px; }
+  .baityProduct_row { grid-template-columns: 1fr; }
+  .productCard { padding: 20px; margin-bottom: 16px; }
+  .customCTA { width: 100%; text-align: center; align-self: center; }
+}

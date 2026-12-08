@@ -1,0 +1,41 @@
+.StcLocationSearch-styles__shop-container___2lZTY { margin: 0px auto; padding: 0px 20px; }
+@media (min-width: 768px) {
+  .StcLocationSearch-styles__shop-container___2lZTY { max-width: 585px; }
+}
+@media (min-width: 992px) {
+  .StcLocationSearch-styles__shop-container___2lZTY { max-width: 800px; }
+}
+@media (min-width: 1200px) {
+  .StcLocationSearch-styles__shop-container___2lZTY { max-width: 870px; }
+}
+.StcLocationSearch-styles__columnLayoutWrapper___3_Drp { justify-content: center; display: flex; gap: 40px; }
+@media (max-width: 767px) {
+  .StcLocationSearch-styles__columnLayoutWrapper___3_Drp { display: inherit; }
+}
+.StcLocationSearch-styles__columnSectionWrapper___2hFmm { display: flex; padding: 0px 30px; }
+@media (max-width: 767px) {
+  .StcLocationSearch-styles__columnSectionWrapper___2hFmm { display: block; }
+}
+.StcLocationSearch-styles__columnLeftSectionWidth___nu4TH { flex: 1 1 0%; }
+@media (max-width: 767px) {
+  .StcLocationSearch-styles__columnLeftSectionWidth___nu4TH { display: block; }
+}
+.StcLocationSearch-styles__columnRightSectionWidth___RcrqX { flex: 0 0 400px; }
+@media (max-width: 767px) {
+  .StcLocationSearch-styles__columnRightSectionWidth___RcrqX { display: block; }
+}
+.StcLocationSearch-styles__columnLayoutLeftContainer___2ej_e { width: 50%; display: inline-block; vertical-align: top; position: sticky; top: 10%; margin: 30px 0px; }
+@media (max-width: 767px) {
+  .StcLocationSearch-styles__columnLayoutLeftContainer___2ej_e { width: auto; display: unset; vertical-align: unset; position: unset; top: unset; }
+}
+.StcLocationSearch-styles__columnLayoutRightContainer___EfLGy { display: inline-block; margin: 30px 0px; }
+@media (max-width: 767px) {
+  .StcLocationSearch-styles__columnLayoutRightContainer___EfLGy { display: unset; width: auto; }
+}
+.StcLocationSearch-styles__inputWrapper___AEuo5 { align-items: center; display: flex; padding-left: 15px; padding-right: 15px; border: 1px solid rgb(142, 154, 160); border-radius: 2px; height: 50px; background-color: rgb(255, 255, 255); }
+.StcLocationSearch-styles__icon___2c-1h { height: 24px; width: 24px; color: rgb(142, 154, 160); margin: 0px 15px 0px 0px; order: 1; }
+html[dir="rtl"] .StcLocationSearch-styles__icon___2c-1h { margin: 0px 0px 0px 15px; }
+.StcLocationSearch-styles__input___FEEfl { background-color: rgba(0, 0, 0, 0); border-width: medium; border-style: none; border-color: currentcolor; border-image: none; color: rgb(29, 37, 45); flex: 1 1 0%; font-size: 14px; letter-spacing: 0.5px; line-height: 22px; order: 2; outline: none; }
+html[dir="rtl"] .StcLocationSearch-styles__input___FEEfl { letter-spacing: 0px; }
+.StcLocationSearch-styles__input___FEEfl::placeholder { color: rgb(142, 154, 160); }
+.StcLocationSearch-styles__list___1VlF7 { list-style-type: none; margin: 0px; padding: 0px; background-color: rgb(255, 255, 255); }

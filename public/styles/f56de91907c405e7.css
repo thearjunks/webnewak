@@ -1,0 +1,14 @@
+.banner-wrapper { width: 100%; margin: 0px auto !important; }
+.banner-desktop { display: block; }
+.banner-desktop .banner-container { background-image: url("/media/cws/sites/stckw/1602669213527/Qitaf-main-desktop-banner-ar.avif"); background-size: 100% 100%; background-repeat: no-repeat; background-position: center center; border-radius: 15px; color: rgb(29, 37, 45); margin-top: 45px; padding: 0px 0px 60px 76px; text-align: left; height: 400px !important; }
+.banner-content { padding: 100px 0px; width: 600px; }
+.banner-title { font-size: 38px; margin: 0px 0px 10px; color: rgb(29, 37, 45); font-weight: 500; line-height: 48px; padding-top: 20px; }
+.banner-subtitle { font-size: 18px; line-height: 1.5; color: rgb(29, 37, 45); }
+.banner-mobile { display: none; }
+.banner-mobile .banner-container { background-image: url("/media/cws/sites/stckw/1602669214001/Qitaf-main-mobile-banner-ar.avif"); background-size: cover; background-repeat: no-repeat; background-position: center center; border-radius: 15px; padding: 40px 15px; text-align: left; margin-top: 20px; color: rgb(29, 37, 45); }
+.banner-mobile .banner-title { font-size: 24px; margin-bottom: 10px; line-height: 1.4; font-weight: 500; }
+.banner-mobile .banner-subtitle { font-size: 16px; line-height: 1.5; }
+@media (max-width: 768px) {
+  .banner-desktop { display: none; }
+  .banner-mobile { display: block; }
+}

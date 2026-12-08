@@ -1,0 +1,36 @@
+.StcTooltip-styles__shop-container___2Kdg6 { margin: 0px auto; padding: 0px 20px; }
+@media (min-width: 768px) {
+  .StcTooltip-styles__shop-container___2Kdg6 { max-width: 585px; }
+}
+@media (min-width: 992px) {
+  .StcTooltip-styles__shop-container___2Kdg6 { max-width: 800px; }
+}
+@media (min-width: 1200px) {
+  .StcTooltip-styles__shop-container___2Kdg6 { max-width: 870px; }
+}
+.StcTooltip-styles__columnLayoutWrapper___2uunD { justify-content: center; display: flex; gap: 40px; }
+@media (max-width: 767px) {
+  .StcTooltip-styles__columnLayoutWrapper___2uunD { display: inherit; }
+}
+.StcTooltip-styles__columnSectionWrapper___hY-P9 { display: flex; padding: 0px 30px; }
+@media (max-width: 767px) {
+  .StcTooltip-styles__columnSectionWrapper___hY-P9 { display: block; }
+}
+.StcTooltip-styles__columnLeftSectionWidth___MIlTA { flex: 1 1 0%; }
+@media (max-width: 767px) {
+  .StcTooltip-styles__columnLeftSectionWidth___MIlTA { display: block; }
+}
+.StcTooltip-styles__columnRightSectionWidth___3YwXI { flex: 0 0 400px; }
+@media (max-width: 767px) {
+  .StcTooltip-styles__columnRightSectionWidth___3YwXI { display: block; }
+}
+.StcTooltip-styles__columnLayoutLeftContainer___1hYeq { width: 50%; display: inline-block; vertical-align: top; position: sticky; top: 10%; margin: 30px 0px; }
+@media (max-width: 767px) {
+  .StcTooltip-styles__columnLayoutLeftContainer___1hYeq { width: auto; display: unset; vertical-align: unset; position: unset; top: unset; }
+}
+.StcTooltip-styles__columnLayoutRightContainer___2MN94 { display: inline-block; margin: 30px 0px; }
+@media (max-width: 767px) {
+  .StcTooltip-styles__columnLayoutRightContainer___2MN94 { display: unset; width: auto; }
+}
+.StcTooltip-styles__text___jsJja { font-weight: 400; font-size: 12px; line-height: 19px; letter-spacing: 0.5px; text-align: center; width: 200px; bottom: 100%; left: -95px; background: rgb(29, 37, 45); border-radius: 2px; padding: 10px; color: rgb(255, 255, 255); visibility: hidden; }
+html[dir="rtl"] .StcTooltip-styles__text___jsJja { letter-spacing: 0px; }

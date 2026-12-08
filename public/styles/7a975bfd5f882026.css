@@ -1,0 +1,38 @@
+.StcScreenHeader-styles__shop-container___1jENG { margin: 0px auto; padding: 0px 20px; }
+@media (min-width: 768px) {
+  .StcScreenHeader-styles__shop-container___1jENG { max-width: 585px; }
+}
+@media (min-width: 992px) {
+  .StcScreenHeader-styles__shop-container___1jENG { max-width: 800px; }
+}
+@media (min-width: 1200px) {
+  .StcScreenHeader-styles__shop-container___1jENG { max-width: 870px; }
+}
+.StcScreenHeader-styles__columnLayoutWrapper___yTl9s { justify-content: center; display: flex; gap: 40px; }
+@media (max-width: 767px) {
+  .StcScreenHeader-styles__columnLayoutWrapper___yTl9s { display: inherit; }
+}
+.StcScreenHeader-styles__columnSectionWrapper___24E3K { display: flex; padding: 0px 30px; }
+@media (max-width: 767px) {
+  .StcScreenHeader-styles__columnSectionWrapper___24E3K { display: block; }
+}
+.StcScreenHeader-styles__columnLeftSectionWidth___2phkf { flex: 1 1 0%; }
+@media (max-width: 767px) {
+  .StcScreenHeader-styles__columnLeftSectionWidth___2phkf { display: block; }
+}
+.StcScreenHeader-styles__columnRightSectionWidth___1EmBP { flex: 0 0 400px; }
+@media (max-width: 767px) {
+  .StcScreenHeader-styles__columnRightSectionWidth___1EmBP { display: block; }
+}
+.StcScreenHeader-styles__columnLayoutLeftContainer___2R00i { width: 50%; display: inline-block; vertical-align: top; position: sticky; top: 10%; margin: 30px 0px; }
+@media (max-width: 767px) {
+  .StcScreenHeader-styles__columnLayoutLeftContainer___2R00i { width: auto; display: unset; vertical-align: unset; position: unset; top: unset; }
+}
+.StcScreenHeader-styles__columnLayoutRightContainer___NUTR_ { display: inline-block; margin: 30px 0px; }
+@media (max-width: 767px) {
+  .StcScreenHeader-styles__columnLayoutRightContainer___NUTR_ { display: unset; width: auto; }
+}
+.StcScreenHeader-styles__wrapper___2B3AV { height: 74px; align-items: center; display: flex; justify-content: space-between; padding-left: 20px; padding-right: 20px; }
+.StcScreenHeader-styles__icon___30FcV { height: 24px; width: 24px; color: rgb(79, 0, 140); transform: unset; }
+html[dir="rtl"] .StcScreenHeader-styles__icon___30FcV { transform: rotate(180deg); }
+.StcScreenHeader-styles__title___LWfwL { font-size: 16px; font-weight: 500; color: rgb(29, 37, 45); }

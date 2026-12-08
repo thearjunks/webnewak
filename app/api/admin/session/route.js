@@ -1,0 +1,5 @@
+import {apiError,cookieToken,jsonResponse,loginSupport,logoutSupport,rateLimit,readJson,sessionCookie,supportConfigured,supportSession} from "../../../lib/support-store";
+export const runtime="nodejs";
+export async function GET(request){try{return jsonResponse({configured:supportConfigured(),user:supportSession(cookieToken(request))});}catch(error){return apiError(error);}}
+export async function POST(request){try{const body=await readJson(request,2048);rateLimit(request,"admin-login",20,600000);rateLimit(request,"admin-login:"+String(body.name).slice(0,80).toLowerCase(),8,600000);const session=loginSupport(body.name,body.password);return jsonResponse({user:session.user},200,{"Set-Cookie":sessionCookie(session.token,request)});}catch(error){return apiError(error);}}
+export async function DELETE(request){try{await readJson(request,128);logoutSupport(cookieToken(request));return jsonResponse({ok:true},200,{"Set-Cookie":sessionCookie("",request,true)});}catch(error){return apiError(error);}}

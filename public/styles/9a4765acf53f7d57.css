@@ -1,0 +1,6 @@
+.ak101-video-section { width: 100%; margin: 0px 0px 24px; }
+.ak101-video-frame { position: relative; width: 100%; height: 0px; padding-bottom: 56.25%; }
+.ak101-video-frame iframe { position: absolute; top: 0px; left: 0px; display: block; border: 0px; width: 100% !important; height: 100% !important; min-height: 0px !important; }
+@media (max-width: 800px) {
+  .ak101-video-section { margin-bottom: 32px; }
+}

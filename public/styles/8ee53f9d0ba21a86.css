@@ -1,0 +1,25 @@
+.DeviceDekstopView-styles__stickyFooterContainer { position: sticky; bottom: 0px; left: 0px; right: 0px; z-index: 100; width: 100%; background-color: rgb(255, 255, 255); box-shadow: rgba(0, 0, 0, 0.1) 0px -2px 10px; }
+@media (max-width: 767px) {
+  .DeviceDekstopView-styles__stickyFooterContainer { z-index: 1002; }
+}
+.DeviceDekstopView-styles__stickyFooterWrapper { margin: 0px auto; width: 100%; }
+@media (min-width: 768px) {
+  .DeviceDekstopView-styles__stickyFooterWrapper { padding: 0px 20px; }
+}
+@media (max-width: 767px) {
+  .DeviceDekstopView-styles__stickyFooterWrapper { max-width: 100%; }
+}
+.DeviceDekstopView-styles__stickyFooter { pointer-events: auto; z-index: 10; }
+.DeviceDekstopView-styles__stickyFooter .rootContainer { width: 100% !important; }
+.DeviceDekstopView-styles__productImage { cursor: pointer; padding: 20px; border-radius: 5px; display: block; text-align: center; height: 64vh !important; width: 100% !important; }
+.DeviceDekstopView-styles__img { width: auto; border-radius: 5px; padding: 20px; height: 100% !important; }
+@media (max-width: 767px) {
+  .DeviceDekstopView-styles__img { height: 45vh !important; }
+}
+@media (min-width: 768px) and (max-width: 1199px) {
+  .DeviceDekstopView-styles__img { height: 50vh !important; }
+}
+.DeviceDekstopView-styles__thumbnailWrap { display: flex; flex-flow: wrap; align-items: flex-start; justify-content: center; gap: 21px; cursor: pointer; }
+.DeviceDekstopView-styles__thumbnailBorder { width: 90px; height: 100px; border-radius: 5px; border: 1px solid rgb(221, 224, 226); }
+.DeviceDekstopView-styles__thumbnailSelectedBorder { width: auto; height: auto; border-radius: 5px; border: 1px solid rgb(79, 0, 140); }
+.DeviceDekstopView-styles__thumbnail { margin-top: 10px; margin-left: -5px; height: 80px !important; width: 100px !important; }

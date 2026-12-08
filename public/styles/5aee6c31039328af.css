@@ -1,0 +1,61 @@
+.StcButtonWithRadiusIcon-styles__shop-container___1SgB1 { margin: 0px auto; padding: 0px 20px; }
+@media (min-width: 768px) {
+  .StcButtonWithRadiusIcon-styles__shop-container___1SgB1 { max-width: 585px; }
+}
+@media (min-width: 992px) {
+  .StcButtonWithRadiusIcon-styles__shop-container___1SgB1 { max-width: 800px; }
+}
+@media (min-width: 1200px) {
+  .StcButtonWithRadiusIcon-styles__shop-container___1SgB1 { max-width: 870px; }
+}
+.StcButtonWithRadiusIcon-styles__columnLayoutWrapper___V1UFv { justify-content: center; display: flex; gap: 40px; }
+@media (max-width: 767px) {
+  .StcButtonWithRadiusIcon-styles__columnLayoutWrapper___V1UFv { display: inherit; }
+}
+.StcButtonWithRadiusIcon-styles__columnSectionWrapper___2ILEa { display: flex; padding: 0px 30px; }
+@media (max-width: 767px) {
+  .StcButtonWithRadiusIcon-styles__columnSectionWrapper___2ILEa { display: block; }
+}
+.StcButtonWithRadiusIcon-styles__columnLeftSectionWidth___2BhTW { flex: 1 1 0%; }
+@media (max-width: 767px) {
+  .StcButtonWithRadiusIcon-styles__columnLeftSectionWidth___2BhTW { display: block; }
+}
+.StcButtonWithRadiusIcon-styles__columnRightSectionWidth___1vECa { flex: 0 0 400px; }
+@media (max-width: 767px) {
+  .StcButtonWithRadiusIcon-styles__columnRightSectionWidth___1vECa { display: block; }
+}
+.StcButtonWithRadiusIcon-styles__columnLayoutLeftContainer___3dTkn { width: 50%; display: inline-block; vertical-align: top; position: sticky; top: 10%; margin: 30px 0px; }
+@media (max-width: 767px) {
+  .StcButtonWithRadiusIcon-styles__columnLayoutLeftContainer___3dTkn { width: auto; display: unset; vertical-align: unset; position: unset; top: unset; }
+}
+.StcButtonWithRadiusIcon-styles__columnLayoutRightContainer___34w4m { display: inline-block; margin: 30px 0px; }
+@media (max-width: 767px) {
+  .StcButtonWithRadiusIcon-styles__columnLayoutRightContainer___34w4m { display: unset; width: auto; }
+}
+.StcButtonWithRadiusIcon-styles__buttonContainer___lbM4X { width: auto; height: 50px; padding: 10px 20px; gap: 10px; align-items: center; display: flex; justify-content: center; flex-direction: row; border-radius: 30px; background: rgb(255, 255, 255); }
+@media only screen and (max-width: 768px) {
+  .StcButtonWithRadiusIcon-styles__buttonContainer___lbM4X { gap: 10px; padding: 10px 15px; }
+}
+@media (max-width: 991px) {
+  .StcButtonWithRadiusIcon-styles__buttonContainer___lbM4X { height: 38px; }
+}
+.StcButtonWithRadiusIcon-styles__icon___2284T { height: 20px; width: 20px; }
+@media (max-width: 767px) {
+  .StcButtonWithRadiusIcon-styles__icon___2284T { width: 16px !important; height: 16px !important; }
+}
+.StcButtonWithRadiusIcon-styles__buttonContainer___lbM4X:hover .StcButtonWithRadiusIcon-styles__icon___2284T { color: rgb(255, 255, 255); }
+.StcButtonWithRadiusIcon-styles__buttonContainer___lbM4X:hover { background: linear-gradient(264.71deg, rgb(135, 54, 196) 2.11%, rgb(79, 0, 140) 58.87%); fill: rgb(255, 255, 255) !important; stroke: rgb(255, 255, 255) !important; }
+.StcButtonWithRadiusIcon-styles__buttonIconsContainer___4I7Bo { display: flex; flex-direction: row; gap: 30px; }
+@media only screen and (max-width: 992px) {
+  .StcButtonWithRadiusIcon-styles__buttonIconsContainer___4I7Bo { flex-wrap: wrap; justify-content: center; gap: 10px; }
+  .StcButtonWithRadiusIcon-styles__buttonIconsContainer___4I7Bo > * { width: 48%; }
+}
+.StcButtonWithRadiusIcon-styles__text___2HPBK { font-weight: 400; font-size: 19px; line-height: 30px; letter-spacing: 0.5px; color: rgb(29, 37, 45); }
+html[dir="rtl"] .StcButtonWithRadiusIcon-styles__text___2HPBK { letter-spacing: 0px; }
+@media only screen and (max-width: 768px) {
+  .StcButtonWithRadiusIcon-styles__text___2HPBK { font-weight: 400; font-size: 16px; letter-spacing: 0.5px; line-height: 22px; text-align: center; }
+  html[dir="rtl"] .StcButtonWithRadiusIcon-styles__text___2HPBK { letter-spacing: 0px; }
+}
+.StcButtonWithRadiusIcon-styles__text___2HPBK:hover, .StcButtonWithRadiusIcon-styles__buttonContainer___lbM4X:hover .StcButtonWithRadiusIcon-styles__text___2HPBK { color: rgb(255, 255, 255) !important; }
+.StcButtonWithRadiusIcon-styles__iconContainer___2IqWO { display: flex; align-items: center; }
+.StcButtonWithRadiusIcon-styles__iconContainer___2IqWO :hover { color: rgb(255, 255, 255); }

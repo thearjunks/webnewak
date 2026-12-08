@@ -1,0 +1,12 @@
+.StcBannerImage-module-scss-module__YOBiMa__wrapper { background-repeat: no-repeat; background-size: cover; height: 300px; }
+@media only screen and (max-width: 768px) {
+  .StcBannerImage-module-scss-module__YOBiMa__wrapper { background-size: 100% 100%; }
+}
+.StcBannerImage-module-scss-module__YOBiMa__width_1350 { width: 1350px; }
+.StcBannerImage-module-scss-module__YOBiMa__fullWidth { width: 100%; height: 25vw; }
+@media (max-width: 767px) {
+  .StcBannerImage-module-scss-module__YOBiMa__fullWidth { height: 25vh; }
+}
+@media (min-width: 768px) and (max-width: 1199px) {
+  .StcBannerImage-module-scss-module__YOBiMa__fullWidth { height: 25vh; }
+}

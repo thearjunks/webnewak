@@ -1,0 +1,15 @@
+.RamadanCard__btn { margin-top: 10px; display: block; width: 160px; padding: 1rem; font-size: 18px; text-align: center; color: rgb(255, 255, 255); background-color: rgb(255, 55, 94); border-width: medium; border-style: none; border-color: currentcolor; border-image: none; border-radius: 0.4rem; transition: 0.2s; cursor: pointer; }
+.StcB2CHTML-module-scss-module__XrCWRG__StcCwsArticleCaseStudy button { font-weight: 500; }
+.bulleted-list li { line-height: 30px; letter-spacing: 0.5px; font-size: 19px; }
+.hero-video__section { position: relative; width: 100%; margin: 0px auto; }
+.hero-video__section::after { content: ""; display: table; clear: both; }
+.hero-video__wrapper { position: relative; float: left; width: 60%; }
+.hero-video__wrapper-inner { padding-top: 56.25%; }
+.hero-video__wrapper iframe { position: absolute; top: 0px; left: 0px; width: 100%; height: 100%; }
+.hero-video__text { position: absolute; top: 0px; right: 0px; bottom: 0px; width: 40%; padding: 20px; }
+.hero-video__text h4, .hero-video__text-headline { font-size: 24px; font-weight: 700; margin: 0px 0px 20px; }
+.hero-video__text p, .hero-video__text-bodycopy { font-size: 16px; margin: 0px; }
+@media screen and (max-width: 800px) {
+  .hero-video__section > div { width: 100%; }
+  .hero-video__text { position: relative; float: left; top: auto; right: auto; bottom: auto; margin-top: 20px; padding: 20px; border-left: 0px; }
+}

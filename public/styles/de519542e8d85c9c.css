@@ -1,0 +1,26 @@
+.StcDisclosure-styles__stickyFooterContainer { position: sticky; bottom: 0px; left: 0px; right: 0px; z-index: 100; width: 100%; background-color: rgb(255, 255, 255); box-shadow: rgba(0, 0, 0, 0.1) 0px -2px 10px; }
+@media (max-width: 767px) {
+  .StcDisclosure-styles__stickyFooterContainer { z-index: 1002; }
+}
+.StcDisclosure-styles__stickyFooterWrapper { margin: 0px auto; width: 100%; }
+@media (min-width: 768px) {
+  .StcDisclosure-styles__stickyFooterWrapper { padding: 0px 20px; }
+}
+@media (max-width: 767px) {
+  .StcDisclosure-styles__stickyFooterWrapper { max-width: 100%; }
+}
+.StcDisclosure-styles__stickyFooter { pointer-events: auto; z-index: 10; }
+.StcDisclosure-styles__stickyFooter .rootContainer { width: 100% !important; }
+.StcDisclosure-styles__root { display: flex; padding: 20px 0px 20px 20px; border-radius: 5px; border: 1px solid rgb(221, 224, 226); height: 100%; gap: 15px; }
+html[dir="rtl"] .StcDisclosure-styles__root { padding-right: 20px; }
+html[dir="rtl"] .StcDisclosure-styles__root { padding-left: 0px; }
+.StcDisclosure-styles__root .StcDisclosure-styles__btn { border-radius: 5px; align-self: flex-start; padding: 0px 15px; font-size: 12px; height: 30px; width: auto; border-width: 1px; }
+.StcDisclosure-styles__content { align-items: flex-start; display: flex; justify-content: center; flex-direction: column; gap: 15px; width: 100%; }
+.StcDisclosure-styles__date { font-family: STCForward, Roboto, Arial, sans-serif; font-weight: 500; font-size: 12px; letter-spacing: 0.5px; color: rgb(142, 154, 160); line-height: 15px; }
+html[dir="rtl"] .StcDisclosure-styles__date { letter-spacing: 0px; }
+.StcDisclosure-styles__iconWrapper { padding: 30px; }
+.StcDisclosure-styles__icon { height: 24px; width: 24px; cursor: pointer; display: block; }
+.StcDisclosure-styles__infoTitle { font-family: STCForward, Roboto, Arial, sans-serif; font-weight: 400; font-size: 19px; letter-spacing: 0.5px; line-height: 30px; white-space: normal; }
+html[dir="rtl"] .StcDisclosure-styles__infoTitle { letter-spacing: 0px; }
+.StcDisclosure-styles__infoDescription { font-size: 14px; letter-spacing: 0.5px; line-height: 30px; font-weight: normal; }
+html[dir="rtl"] .StcDisclosure-styles__infoDescription { letter-spacing: 0px; }

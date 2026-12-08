@@ -1,0 +1,74 @@
+.StcEstoreDevicePriceFooter-styles__shop-container { margin: 0px auto; padding: 0px 20px; }
+@media (min-width: 768px) {
+  .StcEstoreDevicePriceFooter-styles__shop-container { max-width: 585px; }
+}
+@media (min-width: 992px) {
+  .StcEstoreDevicePriceFooter-styles__shop-container { max-width: 800px; }
+}
+@media (min-width: 1200px) {
+  .StcEstoreDevicePriceFooter-styles__shop-container { max-width: 870px; }
+}
+.StcEstoreDevicePriceFooter-styles__columnLayoutWrapper { justify-content: center; display: flex; gap: 40px; }
+@media (max-width: 767px) {
+  .StcEstoreDevicePriceFooter-styles__columnLayoutWrapper { display: inherit; }
+}
+.StcEstoreDevicePriceFooter-styles__columnSectionWrapper { display: flex; padding: 0px 30px; }
+@media (max-width: 767px) {
+  .StcEstoreDevicePriceFooter-styles__columnSectionWrapper { display: block; }
+}
+.StcEstoreDevicePriceFooter-styles__columnLeftSectionWidth { flex: 1 1 0%; }
+@media (max-width: 767px) {
+  .StcEstoreDevicePriceFooter-styles__columnLeftSectionWidth { display: block; }
+}
+.StcEstoreDevicePriceFooter-styles__columnRightSectionWidth { flex: 0 0 400px; }
+@media (max-width: 767px) {
+  .StcEstoreDevicePriceFooter-styles__columnRightSectionWidth { display: block; }
+}
+.StcEstoreDevicePriceFooter-styles__columnLayoutLeftContainer { width: 50%; display: inline-block; vertical-align: top; position: sticky; top: 10%; margin: 30px 0px; }
+@media (max-width: 767px) {
+  .StcEstoreDevicePriceFooter-styles__columnLayoutLeftContainer { width: auto; display: unset; vertical-align: unset; position: unset; top: unset; }
+}
+.StcEstoreDevicePriceFooter-styles__columnLayoutRightContainer { display: inline-block; margin: 30px 0px; }
+@media (max-width: 767px) {
+  .StcEstoreDevicePriceFooter-styles__columnLayoutRightContainer { display: unset; width: auto; }
+}
+.StcEstoreDevicePriceFooter-styles__stickyFooterContainer { position: sticky; bottom: 0px; left: 0px; right: 0px; z-index: 100; width: 100%; background-color: rgb(255, 255, 255); box-shadow: rgba(0, 0, 0, 0.1) 0px -2px 10px; }
+@media (max-width: 767px) {
+  .StcEstoreDevicePriceFooter-styles__stickyFooterContainer { z-index: 1002; }
+}
+.StcEstoreDevicePriceFooter-styles__stickyFooterWrapper { margin: 0px auto; width: 100%; }
+@media (min-width: 768px) {
+  .StcEstoreDevicePriceFooter-styles__stickyFooterWrapper { padding: 0px 20px; }
+}
+@media (max-width: 767px) {
+  .StcEstoreDevicePriceFooter-styles__stickyFooterWrapper { max-width: 100%; }
+}
+.StcEstoreDevicePriceFooter-styles__stickyFooter { pointer-events: auto; z-index: 10; }
+.StcEstoreDevicePriceFooter-styles__stickyFooter .rootContainer { width: 100% !important; }
+.StcEstoreDevicePriceFooter-styles__root { height: 156px; gap: 20px; display: flex; flex-direction: column; position: sticky; background-color: rgb(255, 255, 255); z-index: 9; }
+@media (max-width: 767px) {
+  .StcEstoreDevicePriceFooter-styles__root { gap: 15px; padding: 15px; }
+}
+.StcEstoreDevicePriceFooter-styles__priceContainer { display: flex; flex-direction: column; gap: 5px; }
+.StcEstoreDevicePriceFooter-styles__amountWrapper { display: flex; align-items: center; justify-content: center; flex-direction: row; }
+.StcEstoreDevicePriceFooter-styles__priceBlock { display: flex; align-items: baseline; flex-direction: row; margin-bottom: 5px; }
+html[dir="rtl"] .StcEstoreDevicePriceFooter-styles__priceBlock { flex-direction: row-reverse; }
+.StcEstoreDevicePriceFooter-styles__currency { font-family: STCForward, Roboto, Arial, sans-serif; font-weight: 500; font-size: 14px; letter-spacing: 1px; line-height: 19px; color: rgb(29, 37, 45); margin: 0px 5px; }
+html[dir="rtl"] .StcEstoreDevicePriceFooter-styles__currency { letter-spacing: 0px; }
+.StcEstoreDevicePriceFooter-styles__amount { font-family: STCForward, Roboto, Arial, sans-serif; font-weight: 500; font-size: 24px; line-height: 32px; letter-spacing: 0.5px; color: rgb(29, 37, 45); padding-left: inherit; }
+html[dir="rtl"] .StcEstoreDevicePriceFooter-styles__amount { letter-spacing: 0px; }
+html[dir="rtl"] .StcEstoreDevicePriceFooter-styles__amount { padding-left: 7px; }
+.StcEstoreDevicePriceFooter-styles__priceperMonth { font-family: STCForward, Roboto, Arial, sans-serif; font-weight: 400; font-size: 14px; letter-spacing: 0.5px; line-height: 22px !important; }
+html[dir="rtl"] .StcEstoreDevicePriceFooter-styles__priceperMonth { letter-spacing: 0px; }
+.StcEstoreDevicePriceFooter-styles__amountSubTitle { display: flex; align-items: center; justify-content: center; flex-direction: row; font-family: STCForward, Roboto, Arial, sans-serif; font-weight: 400; font-size: 14px; letter-spacing: 0.5px; line-height: 100%; }
+html[dir="rtl"] .StcEstoreDevicePriceFooter-styles__amountSubTitle { letter-spacing: 0px; }
+.StcEstoreDevicePriceFooter-styles__btnWrapper { display: flex; align-items: center; justify-content: center; flex-direction: row; width: 100%; }
+.StcEstoreDevicePriceFooter-styles__adavancePaymentLabel { display: flex; align-items: center; justify-content: center; flex-direction: row; font-family: STCForward, Roboto, Arial, sans-serif; font-weight: 400; font-size: 10px; letter-spacing: 0.5px; line-height: 100%; color: rgb(142, 154, 160); }
+html[dir="rtl"] .StcEstoreDevicePriceFooter-styles__adavancePaymentLabel { letter-spacing: 0px; }
+.StcEstoreDevicePriceFooter-styles__button { border-radius: 5px !important; padding: 12px 20px !important; width: 100% !important; height: 48px !important; }
+@media (min-width: 768px) {
+  .StcEstoreDevicePriceFooter-styles__button { width: auto; flex: 1 1 0%; }
+}
+@media (max-width: 767px) {
+  .StcEstoreDevicePriceFooter-styles__button { max-width: 100%; flex: 1 1 0%; }
+}

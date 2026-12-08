@@ -1,0 +1,64 @@
+.StcBranchDiscoveryMap-styles__shop-container___1tmJl { margin: 0px auto; padding: 0px 20px; }
+@media (min-width: 768px) {
+  .StcBranchDiscoveryMap-styles__shop-container___1tmJl { max-width: 585px; }
+}
+@media (min-width: 992px) {
+  .StcBranchDiscoveryMap-styles__shop-container___1tmJl { max-width: 800px; }
+}
+@media (min-width: 1200px) {
+  .StcBranchDiscoveryMap-styles__shop-container___1tmJl { max-width: 870px; }
+}
+.StcBranchDiscoveryMap-styles__columnLayoutWrapper___dzrZT { justify-content: center; display: flex; gap: 40px; }
+@media (max-width: 767px) {
+  .StcBranchDiscoveryMap-styles__columnLayoutWrapper___dzrZT { display: inherit; }
+}
+.StcBranchDiscoveryMap-styles__columnSectionWrapper___3g0-t { display: flex; padding: 0px 30px; }
+@media (max-width: 767px) {
+  .StcBranchDiscoveryMap-styles__columnSectionWrapper___3g0-t { display: block; }
+}
+.StcBranchDiscoveryMap-styles__columnLeftSectionWidth___2uwHw { flex: 1 1 0%; }
+@media (max-width: 767px) {
+  .StcBranchDiscoveryMap-styles__columnLeftSectionWidth___2uwHw { display: block; }
+}
+.StcBranchDiscoveryMap-styles__columnRightSectionWidth___2Q-ra { flex: 0 0 400px; }
+@media (max-width: 767px) {
+  .StcBranchDiscoveryMap-styles__columnRightSectionWidth___2Q-ra { display: block; }
+}
+.StcBranchDiscoveryMap-styles__columnLayoutLeftContainer___2Clbw { width: 50%; display: inline-block; vertical-align: top; position: sticky; top: 10%; margin: 30px 0px; }
+@media (max-width: 767px) {
+  .StcBranchDiscoveryMap-styles__columnLayoutLeftContainer___2Clbw { width: auto; display: unset; vertical-align: unset; position: unset; top: unset; }
+}
+.StcBranchDiscoveryMap-styles__columnLayoutRightContainer___2XvYt { display: inline-block; margin: 30px 0px; }
+@media (max-width: 767px) {
+  .StcBranchDiscoveryMap-styles__columnLayoutRightContainer___2XvYt { display: unset; width: auto; }
+}
+.StcBranchDiscoveryMap-styles__wrapper___pm0XH { padding-bottom: 45px; width: 100%; }
+.StcBranchDiscoveryMap-styles__map___UhPbe { position: relative; width: 100%; height: 600px; }
+@media (min-width: 768px) {
+  .StcBranchDiscoveryMap-styles__map___UhPbe { height: 765px; }
+}
+.StcBranchDiscoveryMap-styles__userLocation___AOpt3 { align-items: center; display: flex; justify-content: center; height: 48px; width: 48px; position: absolute; bottom: 84px; right: 30px; background-color: rgb(255, 255, 255); border-radius: 50%; box-shadow: rgba(0, 0, 0, 0.2) 0px 1px 5px 0px; }
+.StcBranchDiscoveryMap-styles__userLocationIcon___16Ir9 { height: 34px; width: 34px; color: rgb(79, 0, 140); }
+.StcBranchDiscoveryMap-styles__locationSearch___SSZgr { position: absolute; right: 30px; top: 40px; width: 340px; }
+.StcBranchDiscoveryMap-styles__cardHeaderIcon___vvTDI { height: 40px; width: 40px; border-radius: 5px; display: flex; justify-content: center; align-items: center; background: rgb(243, 243, 241); }
+.StcBranchDiscoveryMap-styles__cardHeaderIcon___vvTDI svg path { stroke-width: 0.1px; stroke: rgb(79, 0, 140) !important; fill: rgb(79, 0, 140) !important; }
+.StcBranchDiscoveryMap-styles__storeCard___3bdPv { position: absolute; padding: 20px 15px; top: calc(50% + 20px); left: 50%; transform: translateX(-50%); background-color: rgb(255, 255, 255); width: 335px; box-shadow: rgba(0, 0, 0, 0.2) 0px 1px 5px 0px; border-radius: 5px; }
+.StcBranchDiscoveryMap-styles__storeCardHeader___lf7ud { display: flex; width: 100%; color: rgb(29, 37, 45); font-size: 16px; font-weight: 500; line-height: 24px; margin-bottom: 10px; gap: 15px; }
+.StcBranchDiscoveryMap-styles__storeCardHeaderContent___3o5Dq { display: flex; width: 100%; justify-content: space-between; }
+.StcBranchDiscoveryMap-styles__storeCardHeaderText___1acmG { display: flex; flex-direction: column; }
+.StcBranchDiscoveryMap-styles__storeCardHeaderLabel___39WYQ { font-weight: 500; font-size: 14px; line-height: 22px; letter-spacing: 0.5px; }
+html[dir="rtl"] .StcBranchDiscoveryMap-styles__storeCardHeaderLabel___39WYQ { letter-spacing: 0px; }
+.StcBranchDiscoveryMap-styles__storeCardHeaderSubLabel___35Uw1 { font-size: 12px; letter-spacing: 0.5px; line-height: 19px; font-weight: 500; color: rgb(142, 154, 160); }
+html[dir="rtl"] .StcBranchDiscoveryMap-styles__storeCardHeaderSubLabel___35Uw1 { letter-spacing: 0px; }
+.StcBranchDiscoveryMap-styles__cardCallIconWrapper___1gi95 { display: flex; gap: 15px; padding-top: 3px; }
+.StcBranchDiscoveryMap-styles__cardCallIconWrapper___1gi95 svg path { stroke-width: 0.1px; stroke: rgb(255, 55, 94) !important; fill: rgb(255, 55, 94) !important; }
+.StcBranchDiscoveryMap-styles__storeCardCallicon___2BNvb { cursor: pointer; width: 16px !important; height: 16px !important; }
+.StcBranchDiscoveryMap-styles__storeCardShareicon___3y1l9 { cursor: pointer; width: 20px !important; height: 20px !important; }
+.StcBranchDiscoveryMap-styles__storeCardBody___3kO6N { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; }
+.StcBranchDiscoveryMap-styles__storeCardBody___3kO6N svg path { stroke-width: 0.5px; stroke: rgb(255, 55, 94) !important; fill: rgb(255, 55, 94) !important; }
+.StcBranchDiscoveryMap-styles__storeCardBodyLabel___36uVn { display: flex; gap: 7px; align-items: flex-start; }
+.StcBranchDiscoveryMap-styles__storeCardClockIcon___3Eibm { width: 16px; height: 14px; }
+.StcBranchDiscoveryMap-styles__storeCardMarkerIcon___31S1C { width: 16px; height: 16px; }
+.StcBranchDiscoveryMap-styles__storeCardBodyText___3hvnW { font-weight: 400; font-size: 12px; letter-spacing: 0.5px; line-height: 15px; width: 100%; }
+html[dir="rtl"] .StcBranchDiscoveryMap-styles__storeCardBodyText___3hvnW { letter-spacing: 0px; }
+.StcBranchDiscoveryMap-styles__storeCardFooter___2E7lC { align-items: center; display: flex; padding: 10px 20px 0px; gap: 40px; }

@@ -1,0 +1,10 @@
+.StcCardDevice-styles__rowTop__3AVqM { margin-top: 10px; background-color: rgb(255, 255, 255); padding-top: 10px; }
+.StcCardDevice-styles__row__TYuHI { justify-content: space-between; color: rgb(0, 0, 0); width: 100%; background-color: rgb(255, 255, 255); white-space: nowrap; display: block !important; }
+.StcCardDevice-styles__row__TYuHI span { max-width: 230px; overflow: hidden; text-overflow: ellipsis; }
+.StcCardDevice-styles__colorIconsList__GZZKq { margin: 0px; list-style: none; display: flex; background-color: rgb(255, 255, 255); padding: 5px 0px; width: 100%; }
+@media only screen and (min-width: 1200px) {
+  .StcGrid-styles__root__2Tq6m { row-gap: 30px !important; }
+}
+@media only screen and (min-width: 1200px) {
+  .grid { padding-left: 60px !important; }
+}

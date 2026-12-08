@@ -1,0 +1,27 @@
+.StcExchange_row { display: flex; justify-content: left; }
+.StcExchange_card { display: flex; flex-direction: column; justify-content: space-between; border-radius: 5px; height: 125px; width: 180px; padding: 18px 15px; text-align: center; }
+.StcExchange_column a { text-decoration: none; }
+.StcExchange_card img { width: 80px; margin-bottom: 1rem; }
+.StcExchange_card span { font-weight: 600; color: rgb(255, 55, 94); }
+.StcExchange_card_textContainer { text-align: center; color: rgb(29, 37, 45); }
+.StcExchange_card_imgContainer { text-align: center; display: flex; justify-content: center; }
+.StcExchange_card_imgContainer img { max-width: 10rem; width: 5rem; }
+.StcExchange_card_textContainer h3 { margin-bottom: 1rem; }
+@media screen and (max-width: 768px) {
+  .StcExchange_heading p { font-size: 38px !important; font-weight: 400; }
+}
+.StcExchange_column { float: left; width: 100%; margin-top: 30px; }
+.StcExchange_row::after { content: ""; display: table; clear: both; }
+.cardContent { margin-top: 2rem; }
+.bulleted-list { padding-left: 10px; }
+.bulleted-list li, .cardContent p { font-size: 16px; }
+.customCTA { padding-left: 30px; padding-right: 30px; font-weight: 500; font-size: 17px; letter-spacing: 0.5px; line-height: normal; border-radius: 2px; width: 15rem; background-color: rgb(255, 55, 94); color: rgb(255, 255, 255); height: 55px; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; cursor: pointer; }
+@media screen and (max-width: 768px) {
+  .StcExchange_row { display: block; }
+  .StcExchange_card { width: 100%; }
+}
+@media screen and (max-width: 600px) {
+  .StcExchange_row { display: block; }
+  .StcExchange_column { width: 90%; display: block; margin-bottom: 20px; }
+}
+.stc { margin-left: 5px; margin-right: 5px; color: rgb(79, 0, 140); }

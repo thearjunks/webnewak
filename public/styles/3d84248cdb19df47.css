@@ -1,0 +1,80 @@
+.close-btn { width: 100%; height: 50px; background: red; color: rgb(255, 255, 255); font: 20px Arial; text-align: center; border: 1px solid rgba(0, 0, 0, 0.15); display: block; position: absolute; left: 0px; right: 0px; bottom: 0px; }
+.close-icon-container { position: fixed; bottom: 55px; right: 25px; z-index: 999; }
+.close-icon-container { padding: 10px; }
+.close-icon-container .close-icon { background: white; border-radius: 25px; padding: 1px; display: inline-block; height: 22px; width: 22px; cursor: pointer; stroke: rgb(79, 0, 140); }
+.close-icon-container .close-icon .circle { opacity: 0.1; }
+.close-icon-container .close-icon .progress { opacity: 0; stroke-dasharray: 0, 120; transition: 0.5s cubic-bezier(0.165, 0.775, 0.145, 1.02); }
+.close-icon-container:hover .close-icon .progress { opacity: 1; stroke-dasharray: 25, 120; }
+.close-icon-container .close-icon:hover .progress { opacity: 1; stroke-dasharray: 90, 120; }
+.close-icon-container .close-icon:active .progress, .close-icon-container .close-icon.clicked .progress { stroke-dasharray: 120, 120; }
+.close-icon-container .close-icon.clicked .progress { opacity: 1; }
+.chat_trigger { cursor: pointer; padding-bottom: 15px; }
+@keyframes effect { 
+  20%, 100% { width: 60px; height: 60px; font-size: 30px; }
+  0%, 10% { width: 65px; height: 65px; font-size: 35px; }
+  5% { width: 60px; height: 60px; font-size: 30px; }
+}
+.i-embedded-chat_open { position: fixed; border: 0px; overflow: hidden; width: 350px; height: 450px; display: block !important; z-index: 999997 !important; bottom: 0px !important; right: 0px !important; margin-right: 2px !important; }
+.fab_btn_img { width: 25px; }
+.fac_icon { width: 35px; margin-right: 5px; }
+body[dir="rtl"] .fac_icon, html[dir="rtl"] .fac_icon { margin-right: 0px; margin-left: 5px; }
+.reduceHeight { height: 130px !important; top: -140px !important; }
+.fac a { text-decoration: none; }
+.fac span { margin-top: 8px; font-size: 14px; }
+:root { --background: #4f008c; --icon-color: #344955; --width: 50px; --height: 50px; --border-radius: 100%; }
+.wrapper { z-index: 999; border-radius: var(--border-radius); justify-content: center; align-items: center; margin-top: 6rem; bottom: 20px; position: fixed; right: 50px; }
+.wrapper .fab_btn { background: rgb(255, 55, 94); width: 60px; height: 60px; position: relative; z-index: 3; border-radius: var(--border-radius); box-shadow: rgba(0, 0, 0, 0.4) 0px 2px 4px; display: flex; justify-content: center; align-items: center; animation: 5s ease-in 0s infinite normal none running effect; }
+.wrapper .fab_btn i { color: rgb(255, 255, 255); }
+.wrapper .fac { min-width: 110px; bottom: 100px; right: 1px; padding: 1.5rem 1.5em 1.5rem 1.5rem; height: 150px; border-radius: 8px; position: absolute; background: rgb(255, 255, 255); z-index: 2; box-shadow: rgba(0, 0, 0, 0.4) 0px 2px 4px; opacity: 0; top: -110px; display: flex; flex-direction: column; justify-content: space-around; transition: opacity 0.2s ease-in, top 0.2s ease-in, width 0.1s ease-in; }
+.wrapper .fac a, .wrapper .fac button { opacity: 0.8; color: rgb(0, 0, 0); display: flex; font-weight: 400; }
+.wrapper .fac a:hover, .wrapper .fac button:hover { transition: 0.2s; opacity: 1; }
+.wrapper input { height: 100%; width: 100%; border-radius: var(--border-radius); cursor: pointer; position: absolute; z-index: 5; opacity: 0; }
+.wrapper input:checked ~ .fab_btn { animation: 0.4s ease-out 0s 1 normal forwards running fab-animation; }
+.wrapper input:checked ~ .fac { height: 200px; top: -210px; min-width: 170px; padding: 1.5em; right: 1px; animation: 0.4s ease-out 0.1s 1 normal forwards running fac-animation; opacity: 1; visibility: visible; }
+.wrapper input:not(:checked) ~ .fac { opacity: 0; visibility: hidden; }
+body[dir="rtl"] .wrapper, html[dir="rtl"] .wrapper { left: 50px; right: unset; }
+body[dir="rtl"] .i-embedded-chat, html[dir="rtl"] .i-embedded-chat { left: 0px; right: unset !important; }
+body[dir="rtl"] .close-icon-container, html[dir="rtl"] .close-icon-container { left: 25px; right: unset; }
+body[dir="rtl"] .wrapper input:checked ~ .fac, html[dir="rtl"] .wrapper input:checked ~ .fac, body[dir="rtl"] .wrapper .fac, html[dir="rtl"] .wrapper .fac { right: unset; left: 1px; }
+@keyframes fab-animation { 
+  0% { transform: rotate(0deg) scale(1); }
+  20% { transform: rotate(60deg) scale(0.93); }
+  55% { transform: rotate(35deg) scale(0.97); }
+  80% { transform: rotate(48deg) scale(0.94); }
+  100% { transform: rotate(45deg) scale(0.95); }
+}
+@keyframes fab-animation-reverse { 
+  0% { transform: rotate(45deg) scale(0.95); }
+  20% { transform: rotate(-15deg); }
+  55% { transform: rotate(10deg); }
+  80% { transform: rotate(-3deg); }
+  100% { transform: rotate(0deg) scale(1); }
+}
+@keyframes fac-animation { 
+  0% { transform: scale(1, 1); }
+  33% { transform: scale(0.95, 1.05); }
+  66% { transform: scale(1.05, 0.95); }
+  100% { transform: scale(1, 1); }
+}
+.fac a { font-size: 1.2rem; }
+@media only screen and (max-width: 768px) {
+  .wrapper .fab_btn { background: none; box-shadow: none; }
+  .wrapper input:checked ~ .fab_btn { animation: unset; }
+  .wrapper input:checked ~ .fac { visibility: hidden; }
+}
+@media only screen and (max-width: 1200px) {
+  .wrapper { right: 25px; }
+  body[dir="rtl"] .wrapper, html[dir="rtl"] .wrapper { left: 25px; }
+  body[dir="rtl"] .close-icon-container, html[dir="rtl"] .close-icon-container { left: 0px; }
+  .close-icon-container { right: 0px; }
+}
+.d-none { display: none !important; }
+iframe#wbe-sdw-bot { right: 50px; }
+body[dir="rtl"] iframe#wbe-sdw-bot, html[dir="rtl"] iframe#wbe-sdw-bot { right: unset; left: 50px; }
+body[dir="rtl"] .wcp-container, html[dir="rtl"] .wcp-container { right: unset; left: 10px; }
+@media only screen and (max-width: 1200px) {
+  iframe#wbe-sdw-bot { right: 25px; }
+  body[dir="rtl"] iframe#wbe-sdw-bot, html[dir="rtl"] iframe#wbe-sdw-bot { right: unset; left: 25px; }
+}
+#wbe-sdw-bot { display: none; }
+#wbe-sdw-bot.d-block { display: block; }

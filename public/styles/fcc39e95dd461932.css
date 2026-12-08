@@ -1,0 +1,36 @@
+.StcB2cPaymentChannel-module-scss-module__DGOLJW__modalContent { padding-top: 43px; }
+.StcB2cPaymentChannel-module-scss-module__DGOLJW__modalContent h4 { margin: 0px; font-size: 24px; font-weight: 700; line-height: 32px; }
+.StcB2cPaymentChannel-module-scss-module__DGOLJW__modalContent .StcB2cPaymentChannel-module-scss-module__DGOLJW__radioWrapper { margin-left: -25px; padding: 25px 0px; display: flex; }
+@media (max-width: 767px) {
+  .StcB2cPaymentChannel-module-scss-module__DGOLJW__modalContent .StcB2cPaymentChannel-module-scss-module__DGOLJW__radioWrapper { margin-left: 0px; }
+}
+.StcB2cPaymentChannel-module-scss-module__DGOLJW__modalContent .StcB2cPaymentChannel-module-scss-module__DGOLJW__radioWrapper > label { margin: 25px; }
+.StcB2cPaymentChannel-module-scss-module__DGOLJW__modalContent .StcB2cPaymentChannel-module-scss-module__DGOLJW__radioWrapper > label:last-child { margin-right: 25px; }
+@media (max-width: 767px) {
+  .StcB2cPaymentChannel-module-scss-module__DGOLJW__modalContent .StcB2cPaymentChannel-module-scss-module__DGOLJW__radioWrapper > label { width: 100%; margin-left: 0px; margin-right: 0px; }
+  .StcB2cPaymentChannel-module-scss-module__DGOLJW__modalContent .StcB2cPaymentChannel-module-scss-module__DGOLJW__radioWrapper > label:last-child { margin-right: 0px; }
+}
+.StcB2cPaymentChannel-module-scss-module__DGOLJW__modalDescription { margin: 9px 0px 16px; }
+.StcB2cPaymentChannel-module-scss-module__DGOLJW__button { width: 271px; }
+@media (max-width: 767px) {
+  .StcB2cPaymentChannel-module-scss-module__DGOLJW__button { width: 100%; }
+}
+.StcB2cPaymentChannel-module-scss-module__DGOLJW__cardIcon { width: 48px !important; height: 48px !important; }
+.StcB2cPaymentChannel-module-scss-module__DGOLJW__inputLabel { display: flex; }
+.StcInfoCard-module-scss-module__mSU_AW__root { background-color: rgb(243, 243, 241); flex-direction: column; height: 380px; padding: 30px 13px 46px 30px; display: flex; position: relative; }
+@media only screen and (max-width: 1085px) and (min-width: 992px) {
+  .StcInfoCard-module-scss-module__mSU_AW__root { height: 415px; }
+  .StcInfoCard-module-scss-module__mSU_AW__root .StcInfoCard-module-scss-module__mSU_AW__infoTitle { margin-top: 20px; }
+}
+@media only screen and (max-width: 780px) and (min-width: 767px) {
+  .StcInfoCard-module-scss-module__mSU_AW__root .StcInfoCard-module-scss-module__mSU_AW__infoTitle { margin-top: 20px; }
+}
+@media only screen and (max-width: 780px) {
+  .StcInfoCard-module-scss-module__mSU_AW__root { height: 390px; }
+  .StcInfoCard-module-scss-module__mSU_AW__root .StcInfoCard-module-scss-module__mSU_AW__infoTitle { margin-top: 20px; }
+}
+.StcInfoCard-module-scss-module__mSU_AW__icon { color: rgb(79, 0, 140); }
+.StcInfoCard-module-scss-module__mSU_AW__infoTitle { margin-top: 40px; font-size: 24px; font-weight: 500; }
+.StcInfoCard-module-scss-module__mSU_AW__infoDescription { letter-spacing: 0.5px; margin-top: 20px; font-size: 19px; font-weight: 400; line-height: 30px; }
+[dir="rtl"] .StcInfoCard-module-scss-module__mSU_AW__infoDescription { letter-spacing: 0px; }
+.StcInfoCard-module-scss-module__mSU_AW__btn { align-self: flex-start; margin-top: 33px; position: absolute; bottom: 20px; }

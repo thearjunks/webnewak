@@ -1,0 +1,32 @@
+.StcTerms_row { display: flex; justify-content: center; }
+.StcTerms_heading { font-size: 42px; margin-bottom: 1rem; color: rgb(29, 37, 45); }
+.StcTerms_column a { text-decoration: none; }
+.StcTerms_card:hover { transform: scale(1.05); }
+.StcTerms_card_textContainer { text-align: center; color: rgb(29, 37, 45); }
+.StcTerms_card_imgContainer { text-align: center; display: flex; justify-content: center; }
+.StcTerms_card_imgContainer img { max-width: 10rem; width: 5rem; }
+.StcTerms_card_textContainer h3 { margin-bottom: 1rem; }
+@media screen and (max-width: 768px) {
+  .StcTerms_heading p { font-size: 38px !important; font-weight: 400; }
+}
+.StcTerms_column { float: left; width: 100%; padding: 0px 30px; margin-top: 30px; }
+.StcTerms_row::after { content: ""; display: table; clear: both; }
+.StcTerms_card { box-shadow: rgba(0, 0, 0, 0.1) 5px 5px 20px 7px, rgba(0, 0, 0, 0.1) -5px -5px 30px 7px; padding: 3rem; text-align: center; border-radius: 6px; background-color: rgb(79, 0, 140); transition: 0.4s; height: 180px; }
+.StcTerms_card:hover { transform: scale(0.9, 0.9); background: rgb(255, 55, 94); box-shadow: rgba(0, 0, 0, 0.1) 5px 5px 20px 7px, rgba(0, 0, 0, 0.1) -5px -5px 30px 7px; }
+.cardContent { margin-top: 2rem; }
+.bulleted-list { padding-left: 10px; list-style-type: none; }
+.bulleted-list li { margin-bottom: 5px; line-height: 25px; }
+.bulleted-list li::before { content: ""; position: relative; background-image: url("/media/cws/sites/stckw/1602653026147/arrow.svg"); background-repeat: no-repeat; width: 12px; height: 15px; top: 2px; display: inline-block; margin-right: 5px; z-index: 10; background-position: center center; }
+.bulleted-list ul li { background-image: url("/media/cws/sites/stckw/1602653026147/arrow.svg"); background-repeat: no-repeat; }
+.cardContent p { font-size: 16px; }
+.customCTA { padding-left: 30px; padding-right: 30px; font-weight: 500; font-size: 17px; letter-spacing: 0.5px; line-height: normal; border-radius: 2px; width: 15rem; background-color: rgb(255, 55, 94); color: rgb(255, 255, 255); height: 55px; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; cursor: pointer; }
+.cardContent span { color: rgb(79, 0, 140); font-weight: 500; margin-right: 5px; }
+.cardContent p { padding-left: 25px; }
+@media screen and (max-width: 768px) {
+  .StcTerms_column { width: 100%; display: block; margin-bottom: 20px; }
+  .StcTerms_row { display: block; }
+}
+@media screen and (max-width: 600px) {
+  .StcTerms_column { width: 90%; display: block; margin-bottom: 20px; }
+}
+strong { margin-left: 5px; margin-right: 5px; }

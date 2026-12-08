@@ -1,0 +1,22 @@
+.quarterlyContainer { background-image: url("/media/cws/sites/stckw/1602658597994/Financial-Reports-IR-Overlay.webp"); background-position: center center; background-repeat: no-repeat; background-attachment: fixed; background-size: cover; background-color: rgb(70, 70, 70); border-radius: 15px; }
+.quarterlyTitle { color: rgb(255, 255, 255); font-size: 30px; text-decoration: underline; }
+.quarterlyDiv { padding-top: 50px; padding-bottom: 50px; width: 100%; }
+.quarterlyContent { text-align: center; }
+.quarterlySub-title { font-size: 24px; color: rgb(255, 255, 255); font-weight: 500; margin-top: 30px; }
+.quarterlyCardsTitle h5 { color: rgb(255, 255, 255); font-size: 19px; }
+.quarterlyCardsRow { display: flex; justify-content: center; }
+.quarterlyCard { width: 250px; transition: 0.3s ease-in-out; }
+.quarterlyCardsIcon img { width: 48px; }
+.quarterlyCardsRow { margin-top: 2rem; margin-bottom: 2rem; }
+.quarterlyCard:hover { cursor: pointer; transform: translateY(-5px); }
+.quarterlyCard:hover h5 { text-decoration: underline; }
+.customCTAWhite { padding-left: 30px; padding-right: 30px; font-weight: 500; font-size: 17px; letter-spacing: 0.5px; line-height: normal; border-radius: 2px; width: 20rem; background-color: rgb(255, 255, 255); color: rgb(255, 55, 94); height: 55px; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; cursor: pointer; }
+.customCTAWhite::after { content: ""; position: relative; background-image: url("/media/cws/sites/stckw/1602653026147/arrow.svg"); background-repeat: no-repeat; width: 12px; height: 15px; top: 2px; display: inline-block; margin-left: 5px; z-index: 10; background-position: center center; transition: transform 0.3s ease-out; }
+.customCTAWhite:hover::after { transform: translateX(5px); }
+@media only screen and (max-width: 767px) {
+  .quarterlyContainer { background-image: url("/media/cws/sites/stckw/1602658597994/Financial-Reports-IR-Overlay.webp"); }
+}
+@media only screen and (max-width: 600px) {
+  .quarterlyCardsRow { display: block !important; }
+  .quarterlyCard { width: 100%; margin-top: 2rem; }
+}

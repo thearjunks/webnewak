@@ -1,0 +1,295 @@
+/* =========================================================
+   AK-home2 · "Launchpad + Explore hub" layout
+   Same sections as AK-home1, arranged to cut scrolling:
+   one launch screen, then a sticky tab hub for everything else.
+   stc palette only: purple #4f008c, deep purple #24003f, coral #ff375e, lilac #f6f1fa.
+   ========================================================= */
+
+/* ---------- 1 · Launchpad ---------- */
+.akh2 .akh2-launch{position:relative;overflow:hidden;padding:28px 0 72px;background:radial-gradient(70% 120% at 0% 0%,#6a12b0 0%,transparent 60%),radial-gradient(60% 90% at 100% 10%,#ff375e2e 0%,transparent 55%),var(--purple-900)}
+.akh2 .akh2-launch:before{content:"";position:absolute;width:640px;height:640px;left:-220px;bottom:-420px;border-radius:50%;border:1px solid #ffffff14;pointer-events:none}
+.akh2-launch-grid{position:relative;display:grid;grid-template-columns:minmax(0,1.62fr) minmax(340px,1fr);gap:20px;align-items:stretch}
+.akh2-launch-grid>*{min-width:0}
+
+/* Campaign carousel as a card */
+.akh2 .akh2-hero .akh-hero{height:100%;display:flex;flex-direction:column;padding:28px 28px 0;border-radius:20px;background:linear-gradient(140deg,#5c0aa6 0%,var(--purple) 45%,#3a0068 100%);box-shadow:0 30px 60px #0b001680}
+.akh2 .akh2-hero .akh-hero .akh-shell{width:auto;margin:0}
+.akh2 .akh2-hero .akh-hero-grid{flex:1;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);gap:26px}
+.akh2 .akh2-hero .akh-hero .akh-hero-title{margin:14px 0 12px;font-size:clamp(30px,3.1vw,46px)}
+.akh2 .akh2-hero .akh-hero-copy>p:not(.akh-hero-eyebrow){margin-bottom:22px;font-size:15px;line-height:1.55;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.akh2 .akh2-hero .akh-hero-ctas .akh-btn{min-height:44px;padding:0 18px;font-size:14px}
+.akh2 .akh2-hero .akh-hero-art{border-radius:14px;box-shadow:0 20px 40px #12002266}
+.akh2 .akh2-hero .akh-hero-bar{gap:18px;padding:22px 0 18px}
+.akh2 .akh2-hero .akh-hero-tabs button{font-size:12px}
+.akh2 .akh2-hero .akh-hero-controls button{width:38px;height:38px}
+.akh2 .akh2-hero .akh-hero-deco{display:none}
+
+/* Command card: pay, recharge or ask stc AI without leaving the first screen */
+.akh2-cmd{display:flex;flex-direction:column;padding:10px;border-radius:20px;background:#fff;box-shadow:0 30px 60px #0b001680}
+.akh2-cmd-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;padding:4px;border-radius:14px;background:var(--purple-50)}
+.akh2-cmd-tabs button{display:flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 8px;border:0;border-radius:11px;background:none;color:var(--purple);font:inherit;font-size:14px;font-weight:700;cursor:pointer;transition:background .2s,color .2s}
+.akh2-cmd-tabs button svg{width:18px;height:18px;flex-shrink:0}
+.akh2-cmd-tabs button:hover{background:#fff}
+.akh2-cmd-tabs button[aria-selected=true]{background:var(--purple);color:#fff;box-shadow:0 6px 16px #4f008c40}
+.akh2-cmd-body{flex:1;display:flex;flex-direction:column;animation:akh2-in .3s ease}
+.akh2-cmd .akh-pay{flex:1;padding:18px 14px 10px;border:0;box-shadow:none;border-radius:0}
+.akh2-cmd .akh-pay-head{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.akh2-cmd .akh-pay>[role=tablist]{display:none}
+.akh2-cmd .akh-pay form>label{margin-top:0}
+.akh2-cmd .akh-chips{gap:8px}
+.akh2-cmd .akh-ai{flex:1;margin-top:10px;padding:24px 22px;border-radius:14px}
+.akh2-cmd .akh-ai h2{margin:14px 0 8px;font-size:24px}
+.akh2-cmd .akh-ai>p{font-size:14px}
+.akh2-cmd .akh-ai form{margin-top:18px}
+.akh2-cmd .akh-ai-suggest{margin:20px 0}
+.akh2-cmd .akh-ai-ideas a{padding:8px 12px;font-size:13px}
+
+/* Quick actions sit on the launchpad edge */
+.akh2 .akh-qa{margin-top:-48px;background:linear-gradient(transparent 48px,#fff 48px)}
+
+/* ---------- 2 · Explore hub ---------- */
+.akh2-explore{padding:56px 0 24px;background:#fff}
+.akh2-explore-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap;margin-bottom:22px}
+.akh2-explore-head h2{margin:0;font-size:clamp(28px,3vw,40px);line-height:1.1}
+.akh2-explore-head>p{max-width:460px;margin:0;color:var(--muted);font-size:15px;line-height:1.55}
+
+.akh2-bar-wrap{position:sticky;top:0;z-index:40;padding:10px 0;background:#fff;border-bottom:1px solid var(--line)}
+.akh2-bar{display:grid;grid-template-columns:repeat(11,minmax(0,1fr));gap:6px}
+.akh2-bar button{position:relative;display:flex;align-items:center;gap:10px;min-width:0;padding:10px 10px;border:1px solid var(--line);border-radius:14px;background:#fff;color:var(--ink);font:inherit;text-align:start;cursor:pointer;transition:border-color .2s,background .2s,transform .2s,box-shadow .2s}
+.akh2-bar-ico{display:grid;place-items:center;flex-shrink:0;width:34px;height:34px;border-radius:10px;background:var(--purple-50);color:var(--purple);transition:background .2s,color .2s}
+.akh2-bar-ico svg{width:18px;height:18px}
+.akh2-bar-txt{display:grid;min-width:0}
+.akh2-bar-txt strong{overflow:hidden;font-size:13.5px;line-height:1.2;white-space:nowrap;text-overflow:ellipsis}
+.akh2-bar-txt small{overflow:hidden;color:var(--muted);font-size:11.5px;white-space:nowrap;text-overflow:ellipsis}
+.akh2-bar button:hover{border-color:#cdb4e2;transform:translateY(-1px)}
+.akh2-bar button[aria-selected=true]{border-color:var(--purple);background:var(--purple);color:#fff;box-shadow:0 10px 24px #4f008c33}
+.akh2-bar button[aria-selected=true] .akh2-bar-ico{background:#ffffff26;color:#fff}
+.akh2-bar button[aria-selected=true] small{color:#e3d2f0}
+.akh2-bar button[aria-selected=true]:after{content:"";position:absolute;left:50%;bottom:-7px;width:12px;height:12px;background:var(--purple);transform:translateX(-50%) rotate(45deg);border-radius:2px}
+.akh2-bar button:focus-visible{outline:2px solid var(--purple);outline-offset:2px}
+
+/* Panels reuse the AK-home1 sections, made tighter */
+.akh2-panel{animation:akh2-in .35s ease}
+.akh2-panel[hidden]{display:none}
+.akh2-panel>.akh-section,.akh2-panel>section{padding:36px 0}
+.akh2-panel .akh-head{margin-bottom:22px}
+.akh2-panel [id]{scroll-margin-top:110px}
+.akh2-panel>.akh-own{padding-top:36px}
+.akh2-panel>.akh-banner{padding:0 0 36px}
+/* Dark sections become rounded feature cards inside the hub */
+.akh2-panel>.akh-internet,.akh2-panel>.akh-appx{width:min(var(--shell),calc(100% - 64px));margin:32px auto;padding:48px;border-radius:24px}
+.akh2-panel>.akh-internet>.akh-shell,.akh2-panel>.akh-appx>.akh-shell{width:100%}
+
+/* Pager keeps people moving to the next topic */
+.akh2-pager{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:8px 0 24px;border-top:1px solid var(--line)}
+.akh2-pager-btn{display:inline-flex;align-items:center;gap:12px;min-height:56px;padding:8px 16px;border:1px solid var(--line);border-radius:14px;background:#fff;color:var(--ink);font:inherit;text-align:start;cursor:pointer;transition:all .2s}
+.akh2-pager-btn.is-next{text-align:end}
+.akh2-pager-btn span{display:grid}
+.akh2-pager-btn small{color:var(--muted);font-size:12px}
+.akh2-pager-btn strong{font-size:15px}
+.akh2-pager-btn svg{width:18px;color:var(--purple)}
+.akh2-pager-btn:hover{border-color:var(--purple);background:var(--purple-50)}
+.akh2-pager-btn.is-next{background:var(--purple);border-color:var(--purple);color:#fff}
+.akh2-pager-btn.is-next small{color:#e3d2f0}
+.akh2-pager-btn.is-next svg{color:#fff}
+.akh2-pager-btn.is-next:hover{background:var(--purple-700)}
+.akh2-dots{display:flex;gap:6px}
+.akh2-dots i{width:6px;height:6px;border-radius:6px;background:#d9cde4;transition:all .25s}
+.akh2-dots i.is-on{width:22px;background:var(--coral)}
+
+@keyframes akh2-in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1240px){
+ .akh2-bar{display:flex;overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:none;padding-bottom:8px;margin-bottom:-8px}
+ .akh2-bar::-webkit-scrollbar{display:none}
+ .akh2-bar button{flex:0 0 auto;min-width:150px;scroll-snap-align:start}
+}
+@media (max-width:1100px){
+ .akh2-launch-grid{grid-template-columns:minmax(0,1fr)}
+ .akh2-cmd{max-width:none}
+}
+@media (max-width:767px){
+ .akh2 .akh2-launch{padding:16px 0 64px}
+ .akh2 .akh2-hero .akh-hero{padding:20px 18px 0;border-radius:16px}
+ .akh2 .akh2-hero .akh-hero-grid{grid-template-columns:minmax(0,1fr);gap:16px}
+ .akh2 .akh2-hero .akh-hero .akh-hero-title{font-size:30px}
+ .akh2-cmd{border-radius:16px;padding:8px}
+ .akh2-cmd-tabs button{min-height:42px;font-size:13px;gap:6px}
+ .akh2-cmd-tabs button svg{width:16px;height:16px}
+ .akh2-explore{padding:36px 0 16px}
+ .akh2-explore-head{margin-bottom:14px}
+ .akh2-explore-head>p{font-size:14px}
+ .akh2-bar-wrap{padding:8px 0}
+ .akh2-bar{gap:6px;margin-inline:-16px;padding-inline:16px;scroll-padding-inline:16px}
+ .akh2-bar button{min-width:0;padding:6px 12px 6px 6px;border-radius:40px;gap:8px}
+ .akh2-bar-ico{width:30px;height:30px;border-radius:50%}
+ .akh2-bar-ico svg{width:16px;height:16px}
+ .akh2-bar-txt small{display:none}
+ .akh2-bar button[aria-selected=true]:after{display:none}
+ .akh2-panel>.akh-section,.akh2-panel>section{padding:24px 0}
+ .akh2-panel>.akh-internet,.akh2-panel>.akh-appx{width:auto;margin:16px;padding:28px 0;border-radius:18px}
+ .akh2-panel>.akh-internet>.akh-shell,.akh2-panel>.akh-appx>.akh-shell{width:calc(100% - 32px)}
+ .akh2-panel [id]{scroll-margin-top:70px}
+ .akh2-pager-btn{min-height:50px;padding:6px 12px}
+ .akh2-pager-btn small{display:none}
+ .akh2-dots{display:none}
+}
+@media (prefers-reduced-motion:reduce){.akh2-panel,.akh2-cmd-body{animation:none}.akh2-bar button{transition:none}}
+
+/* ---------- Refinements ---------- */
+/* Topic tiles: icon on top so every label reads in full */
+.akh2-bar button{flex-direction:column;align-items:center;justify-content:center;gap:6px;padding:12px 6px 10px;text-align:center}
+.akh2-bar-txt{justify-items:center}
+.akh2-bar-txt strong{font-size:13px}
+.akh2-bar-txt small{font-size:11px}
+/* Section headings are smaller inside the hub: the tab already says where you are */
+.akh2-panel>section:not(.akh-appx):not(.akh-internet):not(.akh-banner){background:transparent}
+.akh2-panel>.akh-internet{background:var(--purple-900)}
+.akh2-panel .akh-head h2,.akh2-panel .akh-own .akh-head h2{font-size:clamp(24px,2.4vw,32px)!important;line-height:1.15}
+.akh2-panel .akh-head .akh-lead{font-size:15px}
+.akh2-panel .akh-internet h2{font-size:clamp(26px,2.6vw,36px)}
+.akh2-panel .akh-appx h2{font-size:clamp(26px,2.5vw,36px)!important}
+.akh2-panel .akh-appx-stage{height:520px}
+.akh2-panel .akh-appx-stats{margin-top:28px}
+.akh2-explore{background:linear-gradient(#fff 0,#fff 260px,var(--bg-soft) 260px)}
+.akh2-explore-head,.akh2-bar-wrap{background-color:#fff}
+@media (max-width:1240px){.akh2-bar button{min-width:118px}}
+@media (max-width:767px){
+ .akh2-bar button{flex-direction:row;padding:6px 12px 6px 6px;min-width:0}
+ .akh2-explore-head>p{display:none}
+ .akh2-explore{background:linear-gradient(#fff 0,#fff 150px,var(--bg-soft) 150px)}
+ .akh2 .akh2-hero .akh-hero-art{aspect-ratio:auto;height:190px}
+ .akh2 .akh2-hero .akh-hero-art img{object-fit:cover;object-position:center 30%}
+ .akh2 .akh2-hero .akh-hero-copy>p:not(.akh-hero-eyebrow){-webkit-line-clamp:2;margin-bottom:16px}
+ .akh2 .akh2-hero .akh-hero .akh-hero-title{font-size:28px;margin:10px 0 8px}
+ .akh2 .akh2-hero .akh-hero-bar{padding:16px 0 14px}
+ .akh2-panel .akh-head h2{font-size:24px!important}
+ .akh2-panel .akh-head .akh-lead{font-size:14px}
+ .akh2-panel .akh-appx-stage{height:430px}
+}
+.akh2-panel .akh-appx-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.akh2-panel .akh-appx-copy{min-width:0}@media (max-width:1023px){.akh2-panel .akh-appx-grid{grid-template-columns:minmax(0,1fr)}}
+@media (min-width:768px){
+ .akh2-panel .akh-appx-stage{overflow:hidden;border-radius:20px}
+ .akh2-panel .akh-appx-shot{width:240px;transform:translateX(calc(var(--off) * 96px)) rotateY(calc(var(--off) * -18deg)) scale(calc(1 - (var(--off) * var(--off)) * .07))}
+}
+.akh2-bar button[data-tab="customize"] .akh2-bar-ico{background:var(--coral);color:#fff}@media (min-width:1241px){.akh2-bar-txt strong{font-size:12.5px}}
+
+/* =========================================================
+   Oct 27 fixes: lighter, calmer, consistent
+   ========================================================= */
+/* One corner radius for every button: the brand --r (5px). Round icon buttons stay round. */
+.akh2 :is(.akh-btn,.akh-customize-launch,.akh-compare-launch,.akh-customize-btn,.akh-hub-more,.akh2-pager-btn,.akh2-cmd-tabs button,.akh2-bar button,.akh-tabs button,.akh-chips button,.akh-budget button,.akh-appx-tabs button,.akh-who button,.akh-tour-chapters button,.akh-zone-row button,.akh-bundle-code button,.akh-qa-hero-go){border-radius:var(--r)!important}
+.akh2 .akh2-cmd-tabs{border-radius:calc(var(--r) + 4px)}
+
+/* More breathing room between blocks, fewer competing shadows */
+.akh2 .akh2-launch{padding-bottom:80px}
+.akh2 .akh2-hero .akh-hero,.akh2-cmd{box-shadow:0 16px 40px #0b001647}
+.akh2-explore-head{margin-bottom:28px}
+.akh2-panel>.akh-section,.akh2-panel>section{padding:44px 0}
+.akh2-panel{animation:akh2-fade .2s ease}
+@keyframes akh2-fade{from{opacity:0}to{opacity:1}}
+@media (max-width:767px){.akh2-panel>.akh-section,.akh2-panel>section{padding:28px 0}}
+
+/* Phones: fewer things floating over the content */
+@media (max-width:767px){
+ .akh2 .ak-launcher{width:52px;height:52px;min-width:0;padding:0!important;justify-content:center;border-radius:50%!important}
+ .akh2 .ak-launcher>strong,.akh2 .ak-launcher>svg{display:none}
+ .akh2 .akh-tour-invite{grid-template-columns:auto 1fr;gap:6px 12px;padding:12px 14px;right:80px;width:auto}
+ .akh2 .akh-tour-invite p{display:none}
+ .akh2 .akh-top{bottom:84px}
+}
+
+/* ---------- Grouped topic menu (4 groups instead of 11 tiles) ---------- */
+.akh2-bar-wrap{padding:10px 0}
+.akh2-groupbar{position:relative}
+.akh2-groups{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.akh2-group{position:relative;min-width:0}
+.akh2-group-btn{display:flex;align-items:center;gap:12px;width:100%;min-height:56px;padding:8px 14px 8px 8px;border:1px solid var(--line);border-radius:var(--r);background:#fff;color:var(--ink);font:inherit;text-align:start;cursor:pointer;transition:border-color .2s,background .2s,color .2s}
+.akh2-group-btn:hover{border-color:#cdb4e2;background:var(--purple-50)}
+.akh2-group-ico{display:grid;place-items:center;flex-shrink:0;width:38px;height:38px;border-radius:var(--r);background:var(--purple-50);color:var(--purple);transition:background .2s,color .2s}
+.akh2-group-ico svg{width:19px;height:19px}
+.akh2-group-txt{display:grid;flex:1;min-width:0}
+.akh2-group-txt strong{overflow:hidden;font-size:15.5px;line-height:1.25;white-space:nowrap;text-overflow:ellipsis}
+.akh2-group-txt small{overflow:hidden;color:var(--muted);font-size:12px;line-height:1.3;white-space:nowrap;text-overflow:ellipsis}
+.akh2-group-txt .sm{display:none}
+.akh2-chev{display:grid;place-items:center;flex-shrink:0;width:20px;height:20px;transition:transform .2s}
+.akh2-chev svg{width:18px;height:18px}
+.akh2-group.is-open .akh2-chev{transform:rotate(180deg)}
+.akh2-group.is-on .akh2-group-btn{border-color:var(--purple);background:var(--purple);color:#fff}
+.akh2-group.is-on .akh2-group-ico{background:#ffffff26;color:#fff}
+.akh2-group.is-on .akh2-group-txt small{color:#e3d2f0}
+.akh2-group-btn:focus-visible{outline:2px solid var(--purple);outline-offset:2px}
+
+.akh2-menu{position:absolute;z-index:60;top:calc(100% + 8px);left:0;min-width:100%;width:max-content;max-width:min(360px,calc(100vw - 32px));padding:6px;border:1px solid var(--line);border-radius:calc(var(--r) + 5px);background:#fff;box-shadow:0 18px 44px #24004029;animation:akh2-drop .16s ease}
+.akh2-group:last-child .akh2-menu{left:auto;right:0}
+.akh2-menu button{display:flex;align-items:center;gap:12px;width:100%;padding:10px 12px;border:0;border-radius:var(--r);background:none;color:var(--ink);font:inherit;text-align:start;cursor:pointer}
+.akh2-menu button:hover,.akh2-menu button:focus-visible{background:var(--purple-50);outline:none}
+.akh2-menu button[aria-current=true]{background:var(--purple-50)}
+.akh2-menu-ico{display:grid;place-items:center;flex-shrink:0;width:34px;height:34px;border-radius:var(--r);background:var(--purple-50);color:var(--purple)}
+.akh2-menu button:hover .akh2-menu-ico,.akh2-menu button[aria-current=true] .akh2-menu-ico{background:#fff}
+.akh2-menu-ico svg{width:17px;height:17px}
+.akh2-menu-txt{display:grid;flex:1;min-width:0}
+.akh2-menu-txt strong{font-size:14.5px;line-height:1.25}
+.akh2-menu-txt small{color:var(--muted);font-size:12px}
+.akh2-menu-on{display:grid;place-items:center;color:var(--purple)}
+.akh2-menu-on svg{width:18px;height:18px}
+@keyframes akh2-drop{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+
+@media (max-width:767px){
+ .akh2-bar-wrap{padding:8px 0}
+ .akh2-groups{gap:6px}
+ .akh2-group{position:static}
+ .akh2-group-btn{flex-direction:column;justify-content:center;gap:4px;min-height:64px;padding:8px 4px 6px;text-align:center}
+ .akh2-group-ico{width:30px;height:30px}
+ .akh2-group-ico svg{width:16px;height:16px}
+ .akh2-group-txt{justify-items:center}
+ .akh2-group-txt .lg{display:none}
+ .akh2-group-txt .sm{display:inline}
+ .akh2-group-txt strong{font-size:12.5px}
+ .akh2-group-txt small,.akh2-chev{display:none}
+ .akh2-menu{left:0;right:0;width:auto;max-width:none;top:calc(100% + 6px)}
+ .akh2-group:last-child .akh2-menu{left:0}
+ .akh2-menu button{padding:12px}
+}
+@media (prefers-reduced-motion:reduce){.akh2-menu,.akh2-chev{animation:none;transition:none}}
+
+/* ---------- Command card: one Pay bill / Recharge tab + Ask stc AI ---------- */
+.akh2 .akh2-cmd-tabs{grid-template-columns:repeat(2,minmax(0,1fr))}
+
+/* ---------- Quick actions: one row of 4 cards ---------- */
+.akh2 .akh-qa .akh-qa-card.is-row{grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.akh2 .akh-qa-card.is-row .akh-qa-track{display:contents}
+.akh2 .akh-qa-card.is-row .akh-qa-hero{gap:14px;padding:18px 20px}
+.akh2 .akh-qa-card.is-row .akh-qa-hero-copy strong{font-size:20px}
+.akh2 .akh-qa-card.is-row .akh-qa-hero-copy em{font-size:13.5px}
+.akh2 .akh-qa-card.is-row .akh-qa-track a{flex-direction:column;align-items:flex-start;justify-content:space-between;gap:14px;padding:18px 20px;border-radius:var(--r-card)}
+.akh2 .akh-qa-card.is-row .akh-qa-ico{width:46px;height:46px;border-radius:var(--r)}
+.akh2 .akh-qa-card.is-row .akh-qa-txt strong{font-size:17px}
+.akh2 .akh-qa-card.is-row .akh-qa-txt small{font-size:13px;white-space:normal}
+.akh2 .akh-qa-card.is-row .akh-qa-track a>svg{opacity:1;transform:none;margin-inline-start:0;color:var(--purple);width:18px}
+.akh2 .akh-qa-card.is-row .akh-qa-dots{display:none}
+@media (max-width:1023px){.akh2 .akh-qa .akh-qa-card.is-row{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:767px){
+ .akh2 .akh-qa .akh-qa-card.is-row{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+ .akh2 .akh-qa-card.is-row .akh-qa-hero{grid-column:1/-1;flex-direction:row;align-items:center;padding:14px}
+ .akh2 .akh-qa-card.is-row .akh-qa-hero-copy strong{font-size:18px}
+ .akh2 .akh-qa-card.is-row .akh-qa-track a{gap:8px;padding:12px 10px}
+ .akh2 .akh-qa-card.is-row .akh-qa-ico{width:36px;height:36px}
+ .akh2 .akh-qa-card.is-row .akh-qa-txt strong{font-size:13.5px}
+ .akh2 .akh-qa-card.is-row .akh-qa-txt small,.akh2 .akh-qa-card.is-row .akh-qa-track a>svg{display:none}
+}
+/* Amount chips in one tidy row (3 + 3 on phones); shorter quick-action cards */
+.akh2 .akh2-cmd .akh-chips{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px}
+.akh2 .akh2-cmd .akh-chips button{padding:0 4px;min-width:0}
+.akh2 .akh-qa-card.is-row .akh-qa-hero-copy em{display:none}
+.akh2 .akh-qa-card.is-row .akh-qa-hero:after{width:150px;height:150px;right:-60px;bottom:-70px}
+@media (max-width:767px){.akh2 .akh2-cmd .akh-chips{grid-template-columns:repeat(3,minmax(0,1fr))}}
+/* Keep the inner padding of the dark rounded cards (mystc app, Home internet) */
+@media (min-width:768px){.akh2-panel>.akh-internet,.akh2-panel>.akh-appx{padding:48px}}
+@media (max-width:767px){.akh2-panel>.akh-internet,.akh2-panel>.akh-appx{padding:28px 0}}
+@media (max-width:767px){.akh2-panel .akh-appx-tabs{scroll-padding-inline:16px}}
+/* Sits right under the sticky header */
+.akh2-bar-wrap{top:var(--akh-head,0px)}
+.akh2-panel [id]{scroll-margin-top:calc(var(--akh-head,84px) + var(--akh2-bar,76px) + 12px)}
+/* the stc AI greeting pill shows on phones too (compact, see ak-bot.css) */

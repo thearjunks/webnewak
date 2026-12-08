@@ -1,0 +1,4 @@
+.akcontainer { margin: 15px auto auto; padding: 20px; border-radius: 15px; }
+@media (max-width: 768px) {
+  h2 { font-size: 28px; line-height: 120% !important; }
+}

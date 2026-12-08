@@ -1,0 +1,13 @@
+#myTable { border-collapse: collapse; width: 100%; font-size: 18px; margin-top: 2rem; }
+#myInput { width: 100%; font-size: 18px; padding: 20px 20px 20px 60px; border-width: medium medium 1px; border-style: none none solid; border-color: currentcolor currentcolor rgb(221, 221, 221); border-image: none; margin-bottom: 12px; color: rgb(255, 255, 255); background: url("/Search-icon-white.svg") 20px 18px no-repeat rgb(0, 196, 140); }
+#myInput::placeholder { color: rgb(255, 255, 255); }
+#myTable td, #myTable th { text-align: center; padding: 12px; }
+#myTable tr { border-bottom: 1px solid rgb(221, 221, 221); }
+#myTable tr:nth-child(2n+1) { background: rgb(243, 243, 241); }
+#myTable th { background-color: rgb(79, 0, 140); color: rgb(255, 255, 255); padding: 20px; font-weight: 500; }
+#myInput:focus { outline: 0px; }
+.searchContainer { background-color: rgb(0, 196, 140); padding: 20px; }
+@media only screen and (max-width: 600px) {
+  #myTable { border-collapse: collapse; width: 100%; font-size: 18px; margin-top: 2rem; display: block; overflow-x: scroll; }
+}
+.bulleted-list li { line-height: 30px; letter-spacing: 0.5px; font-size: 19px; }

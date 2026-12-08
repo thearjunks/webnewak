@@ -1,0 +1,6 @@
+.StcCwsTitle_titleContainer__DZrpH { display: none; }
+.StcPlanList_wrapper_1350__cdIv_ {
+  margin: 0px auto !important;
+  & .plan-section { scroll-margin-top: 100px; }
+  & #plans::before { content: ""; display: block; height: 100px; margin-top: -100px; visibility: hidden; }
+}

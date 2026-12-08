@@ -1,0 +1,6 @@
+import {apiError,createSupportTicket,jsonResponse,rateLimit,readJson} from "../../lib/support-store";
+import {handoffSupportTicket} from "../../lib/stc-integrations";
+import {recordOperationalEvent} from "../../lib/operational-monitor";
+import {conversationOwner} from "../../lib/conversation-store";
+export const runtime="nodejs";
+export async function POST(request){try{const body=await readJson(request);rateLimit(request,"support",12);const owner=conversationOwner(request),result=createSupportTicket(body,{receiptOwner:owner.id});let handoff={status:"local",externalCaseId:null};try{handoff=await handoffSupportTicket({ticket:result.ticket,request:body});}catch(error){handoff={status:"pending",externalCaseId:null};await recordOperationalEvent("crm_handoff_failed",{ticketId:result.ticket.id,status:error.status||0});}await recordOperationalEvent(result.replayed?"support_ticket_replayed":"support_ticket_created",{ticketId:result.ticket.id,handoff:handoff.status});return jsonResponse({ticket:result.ticket,handoff},result.replayed?200:201,owner.cookie?{"Set-Cookie":owner.cookie}:{});}catch(error){await recordOperationalEvent("support_request_failed",{status:error.status||500});return apiError(error);}}

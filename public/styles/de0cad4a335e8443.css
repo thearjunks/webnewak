@@ -1,0 +1,19 @@
+.StcDrawer-module-scss-module__kZrSua__wrapper { z-index: 999; width: 100vw; height: 100%; position: fixed; top: 0px; left: 0px; overflow: hidden; }
+@media (max-width: 767px) {
+  .StcDrawer-module-scss-module__kZrSua__wrapper { width: 100%; }
+}
+.StcDrawer-module-scss-module__kZrSua__overlay { opacity: 0; background-color: rgba(29, 37, 45, 0.7); width: 100%; height: 100%; transition: opacity 0.2s ease-in-out 0.12s; }
+.StcDrawer-module-scss-module__kZrSua__overlayShown { opacity: 1; }
+.StcDrawer-module-scss-module__kZrSua__drawer { background-color: rgb(255, 255, 255); width: 404px; height: 100%; transition: transform 0.2s ease-in-out 0.12s; position: absolute; top: 0px; right: 0px; }
+html[dir="rtl"] .StcDrawer-module-scss-module__kZrSua__drawer { right: unset; }
+.StcDrawer-module-scss-module__kZrSua__drawer { left: unset; }
+html[dir="rtl"] .StcDrawer-module-scss-module__kZrSua__drawer { left: 0px; }
+.StcDrawer-module-scss-module__kZrSua__drawer { transform: translate(100%); }
+html[dir="rtl"] .StcDrawer-module-scss-module__kZrSua__drawer { transform: translate(-100%); }
+.StcDrawer-module-scss-module__kZrSua__drawerShown, html[dir="rtl"] .StcDrawer-module-scss-module__kZrSua__drawerShown { transform: translate(0px, 0px); }
+@media (max-width: 767px) {
+  .StcDrawer-module-scss-module__kZrSua__drawer { width: 100%; }
+}
+@media only screen and (max-width: 767px) and (min-width: 600px) {
+  .StcDrawer-module-scss-module__kZrSua__drawer { width: 420px; }
+}

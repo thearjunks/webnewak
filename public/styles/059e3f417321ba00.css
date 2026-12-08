@@ -1,0 +1,50 @@
+.StcCwsGrid-styles__shop-container___eFxDm { margin: 0px auto; padding: 0px 20px; }
+@media (min-width: 768px) {
+  .StcCwsGrid-styles__shop-container___eFxDm { max-width: 585px; }
+}
+@media (min-width: 992px) {
+  .StcCwsGrid-styles__shop-container___eFxDm { max-width: 800px; }
+}
+@media (min-width: 1200px) {
+  .StcCwsGrid-styles__shop-container___eFxDm { max-width: 870px; }
+}
+.StcCwsGrid-styles__columnLayoutWrapper___1c9kw { justify-content: center; display: flex; gap: 40px; }
+@media (max-width: 767px) {
+  .StcCwsGrid-styles__columnLayoutWrapper___1c9kw { display: inherit; }
+}
+.StcCwsGrid-styles__columnSectionWrapper___2N19n { display: flex; padding: 0px 30px; }
+@media (max-width: 767px) {
+  .StcCwsGrid-styles__columnSectionWrapper___2N19n { display: block; }
+}
+.StcCwsGrid-styles__columnLeftSectionWidth___3gyZx { flex: 1 1 0%; }
+@media (max-width: 767px) {
+  .StcCwsGrid-styles__columnLeftSectionWidth___3gyZx { display: block; }
+}
+.StcCwsGrid-styles__columnRightSectionWidth___1vmIN { flex: 0 0 400px; }
+@media (max-width: 767px) {
+  .StcCwsGrid-styles__columnRightSectionWidth___1vmIN { display: block; }
+}
+.StcCwsGrid-styles__columnLayoutLeftContainer___1JQuK { width: 50%; display: inline-block; vertical-align: top; position: sticky; top: 10%; margin: 30px 0px; }
+@media (max-width: 767px) {
+  .StcCwsGrid-styles__columnLayoutLeftContainer___1JQuK { width: auto; display: unset; vertical-align: unset; position: unset; top: unset; }
+}
+.StcCwsGrid-styles__columnLayoutRightContainer___37s2N { display: inline-block; margin: 30px 0px; }
+@media (max-width: 767px) {
+  .StcCwsGrid-styles__columnLayoutRightContainer___37s2N { display: unset; width: auto; }
+}
+.StcCwsGrid-styles__wrapper___1unj9 { padding-bottom: 45px; }
+@media only screen and (min-width: 1200px) {
+  .StcCwsGrid-styles__wrapper___1unj9 { padding-bottom: 95px; }
+}
+.StcCwsGrid-styles__wrapper___1unj9.StcCwsGrid-styles__greyBg___Sjw3U { background-color: rgb(243, 243, 241); }
+.StcCwsGrid-styles__innerGrid___2ZC7i { row-gap: 20px; }
+@media only screen and (min-width: 768px) {
+  .StcCwsGrid-styles__innerGrid___2ZC7i { row-gap: 30px; }
+}
+@media only screen and (min-width: 1200px) {
+  .StcCwsGrid-styles__innerGrid___2ZC7i { row-gap: 30px; }
+}
+.StcCwsGrid-styles__loader___16DE9 { margin-top: 74px; }
+@media (min-width: 768px) {
+  .StcCwsGrid-styles__loader___16DE9 { margin-top: 44px; }
+}

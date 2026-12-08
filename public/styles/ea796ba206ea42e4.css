@@ -1,0 +1,39 @@
+.StcInput-styles__shop-container___1FQcr { margin: 0px auto; padding: 0px 20px; }
+@media (min-width: 768px) {
+  .StcInput-styles__shop-container___1FQcr { max-width: 585px; }
+}
+@media (min-width: 992px) {
+  .StcInput-styles__shop-container___1FQcr { max-width: 800px; }
+}
+@media (min-width: 1200px) {
+  .StcInput-styles__shop-container___1FQcr { max-width: 870px; }
+}
+.StcInput-styles__columnLayoutWrapper___29tF7 { justify-content: center; display: flex; gap: 40px; }
+@media (max-width: 767px) {
+  .StcInput-styles__columnLayoutWrapper___29tF7 { display: inherit; }
+}
+.StcInput-styles__columnSectionWrapper___3k7j_ { display: flex; padding: 0px 30px; }
+@media (max-width: 767px) {
+  .StcInput-styles__columnSectionWrapper___3k7j_ { display: block; }
+}
+.StcInput-styles__columnLeftSectionWidth___1Fayq { flex: 1 1 0%; }
+@media (max-width: 767px) {
+  .StcInput-styles__columnLeftSectionWidth___1Fayq { display: block; }
+}
+.StcInput-styles__columnRightSectionWidth___1LRLG { flex: 0 0 400px; }
+@media (max-width: 767px) {
+  .StcInput-styles__columnRightSectionWidth___1LRLG { display: block; }
+}
+.StcInput-styles__columnLayoutLeftContainer___11b96 { width: 50%; display: inline-block; vertical-align: top; position: sticky; top: 10%; margin: 30px 0px; }
+@media (max-width: 767px) {
+  .StcInput-styles__columnLayoutLeftContainer___11b96 { width: auto; display: unset; vertical-align: unset; position: unset; top: unset; }
+}
+.StcInput-styles__columnLayoutRightContainer___3pqSH { display: inline-block; margin: 30px 0px; }
+@media (max-width: 767px) {
+  .StcInput-styles__columnLayoutRightContainer___3pqSH { display: unset; width: auto; }
+}
+.StcInput-styles__input___3ly7h { font-weight: 400; font-size: 16px; letter-spacing: 0.5px; background: none; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; color: rgb(29, 37, 45); line-height: 1em; outline: none; transition: color 200ms ease-in-out; }
+html[dir="rtl"] .StcInput-styles__input___3ly7h { letter-spacing: 0px; }
+.StcInput-styles__touched___A9GYH:focus { color: rgb(79, 0, 140); }
+.StcInput-styles__touched___A9GYH.StcInput-styles__error___2Q7Tf { color: rgb(200, 0, 37); }
+.StcInput-styles__touched___A9GYH.StcInput-styles__valid___2A1zJ { color: rgb(0, 196, 140); }

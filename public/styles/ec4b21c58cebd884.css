@@ -1,0 +1,42 @@
+.StcCwsEmbedIframe-styles__shop-container___2xYSc { margin: 0px auto; padding: 0px 20px; }
+@media (min-width: 768px) {
+  .StcCwsEmbedIframe-styles__shop-container___2xYSc { max-width: 585px; }
+}
+@media (min-width: 992px) {
+  .StcCwsEmbedIframe-styles__shop-container___2xYSc { max-width: 800px; }
+}
+@media (min-width: 1200px) {
+  .StcCwsEmbedIframe-styles__shop-container___2xYSc { max-width: 870px; }
+}
+.StcCwsEmbedIframe-styles__columnLayoutWrapper___3qiTH { justify-content: center; display: flex; gap: 40px; }
+@media (max-width: 767px) {
+  .StcCwsEmbedIframe-styles__columnLayoutWrapper___3qiTH { display: inherit; }
+}
+.StcCwsEmbedIframe-styles__columnSectionWrapper___1YH1W { display: flex; padding: 0px 30px; }
+@media (max-width: 767px) {
+  .StcCwsEmbedIframe-styles__columnSectionWrapper___1YH1W { display: block; }
+}
+.StcCwsEmbedIframe-styles__columnLeftSectionWidth___2_7p0 { flex: 1 1 0%; }
+@media (max-width: 767px) {
+  .StcCwsEmbedIframe-styles__columnLeftSectionWidth___2_7p0 { display: block; }
+}
+.StcCwsEmbedIframe-styles__columnRightSectionWidth___21Pmh { flex: 0 0 400px; }
+@media (max-width: 767px) {
+  .StcCwsEmbedIframe-styles__columnRightSectionWidth___21Pmh { display: block; }
+}
+.StcCwsEmbedIframe-styles__columnLayoutLeftContainer___AKEEJ { width: 50%; display: inline-block; vertical-align: top; position: sticky; top: 10%; margin: 30px 0px; }
+@media (max-width: 767px) {
+  .StcCwsEmbedIframe-styles__columnLayoutLeftContainer___AKEEJ { width: auto; display: unset; vertical-align: unset; position: unset; top: unset; }
+}
+.StcCwsEmbedIframe-styles__columnLayoutRightContainer___2F3KX { display: inline-block; margin: 30px 0px; }
+@media (max-width: 767px) {
+  .StcCwsEmbedIframe-styles__columnLayoutRightContainer___2F3KX { display: unset; width: auto; }
+}
+.StcCwsEmbedIframe-styles__content___2RQ_T { margin: auto; width: 100%; }
+.StcCwsEmbedIframe-styles__title___1Jfz1 { margin-top: 44px; color: rgb(29, 37, 45); }
+.StcCwsEmbedIframe-styles__description___vT9yl { margin-top: 5px; color: rgb(29, 37, 45); }
+@media (min-width: 768px) {
+  .StcCwsEmbedIframe-styles__description___vT9yl { margin-top: 10px; }
+}
+.StcCwsEmbedIframe-styles__iframe___2a4D6 { width: 100%; margin: 0px auto; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; }
+.StcCwsEmbedIframe-styles__banner___3mQMR { background-color: rgb(79, 0, 140); height: 90px; align-items: center; margin-bottom: 90px; box-sizing: border-box; }

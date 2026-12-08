@@ -1,0 +1,11 @@
+node_modules/
+.next/
+out/
+reference/
+*.log
+.env*
+!.env.example
+public/fonts/
+private/
+data/ai/*.sqlite
+data/ai/*.sqlite.building

@@ -1,0 +1,80 @@
+.StcTextInput-styles__shop-container___15o33 { margin: 0px auto; padding: 0px 20px; }
+@media (min-width: 768px) {
+  .StcTextInput-styles__shop-container___15o33 { max-width: 585px; }
+}
+@media (min-width: 992px) {
+  .StcTextInput-styles__shop-container___15o33 { max-width: 800px; }
+}
+@media (min-width: 1200px) {
+  .StcTextInput-styles__shop-container___15o33 { max-width: 870px; }
+}
+.StcTextInput-styles__columnLayoutWrapper___2LjjW { justify-content: center; display: flex; gap: 40px; }
+@media (max-width: 767px) {
+  .StcTextInput-styles__columnLayoutWrapper___2LjjW { display: inherit; }
+}
+.StcTextInput-styles__columnSectionWrapper___2v9sM { display: flex; padding: 0px 30px; }
+@media (max-width: 767px) {
+  .StcTextInput-styles__columnSectionWrapper___2v9sM { display: block; }
+}
+.StcTextInput-styles__columnLeftSectionWidth___2-FtJ { flex: 1 1 0%; }
+@media (max-width: 767px) {
+  .StcTextInput-styles__columnLeftSectionWidth___2-FtJ { display: block; }
+}
+.StcTextInput-styles__columnRightSectionWidth___MquVp { flex: 0 0 400px; }
+@media (max-width: 767px) {
+  .StcTextInput-styles__columnRightSectionWidth___MquVp { display: block; }
+}
+.StcTextInput-styles__columnLayoutLeftContainer___29v2J { width: 50%; display: inline-block; vertical-align: top; position: sticky; top: 10%; margin: 30px 0px; }
+@media (max-width: 767px) {
+  .StcTextInput-styles__columnLayoutLeftContainer___29v2J { width: auto; display: unset; vertical-align: unset; position: unset; top: unset; }
+}
+.StcTextInput-styles__columnLayoutRightContainer___1X1lc { display: inline-block; margin: 30px 0px; }
+@media (max-width: 767px) {
+  .StcTextInput-styles__columnLayoutRightContainer___1X1lc { display: unset; width: auto; }
+}
+.StcTextInput-styles__label___1-Mht { position: relative; align-items: center; display: flex; padding-top: 40px; padding-bottom: 5px; border-bottom: 1px solid rgba(0, 0, 0, 0); width: 100%; }
+.StcTextInput-styles__icon___26sbl { order: 1; }
+.StcTextInput-styles__input___2VVZP { order: 2; max-width: 100%; }
+.StcTextInput-styles__toggle___32RQh { order: 3; height: 25px !important; }
+.StcTextInput-styles__icon___26sbl { margin: 0px 8px 0px 0px; color: rgb(29, 37, 45); transition: color 200ms ease-in-out; }
+html[dir="rtl"] .StcTextInput-styles__icon___26sbl { margin: 0px 0px 0px 8px; }
+.StcTextInput-styles__iconCWS___4N4Gm { height: 20px; width: 20px; min-width: 20px; }
+.StcTextInput-styles__iconBig___1kD83 { height: 25px; width: 25px; min-width: 25px; }
+.StcTextInput-styles__iconCustom___2oHz7 { height: 45px; width: 45px; min-width: 45px; position: absolute; right: unset; left: -7px; }
+html[dir="rtl"] .StcTextInput-styles__iconCustom___2oHz7 { right: -7px; }
+html[dir="rtl"] .StcTextInput-styles__iconCustom___2oHz7 { left: unset; }
+.StcTextInput-styles__input___2VVZP { flex: 1 1 0%; }
+.StcTextInput-styles__inputBig___3doDV:not(#StcTextInput-styles______2_rWl) { font-size: 24px; line-height: 32px; font-weight: 500; }
+.StcTextInput-styles__inputCustom___AqfAN { font-size: 24px; line-height: 32px; font-weight: 500; text-indent: 40px; }
+.StcTextInput-styles__empty___3sYrR { flex: 1 1 0%; }
+.StcTextInput-styles__placeholder___cO0W2 { pointer-events: none; position: absolute; top: 13px; left: 0px; right: unset; line-height: 2em; color: rgb(142, 154, 160); transition: top 200ms ease-in-out, left 200ms ease-in-out, font-size 200ms ease-in-out, color 200ms ease-in-out; }
+html[dir="rtl"] .StcTextInput-styles__placeholder___cO0W2 { left: unset; }
+html[dir="rtl"] .StcTextInput-styles__placeholder___cO0W2 { right: 0px; }
+.StcTextInput-styles__placeholderBig___2Ztul { font-weight: 400; font-size: 16px; line-height: 26px; letter-spacing: 0.5px; }
+html[dir="rtl"] .StcTextInput-styles__placeholderBig___2Ztul { letter-spacing: 0px; }
+.StcTextInput-styles__input___2VVZP.StcTextInput-styles__empty___3sYrR:not(:focus) ~ .StcTextInput-styles__placeholder___cO0W2 { top: 42px; font-weight: 400; font-size: 16px; line-height: 26px; letter-spacing: 0.5px; }
+html[dir="rtl"] .StcTextInput-styles__input___2VVZP.StcTextInput-styles__empty___3sYrR:not(:focus) ~ .StcTextInput-styles__placeholder___cO0W2 { letter-spacing: 0px; }
+.StcTextInput-styles__input___2VVZP.StcTextInput-styles__empty___3sYrR:not(:focus) ~ .StcTextInput-styles__placeholder___cO0W2.StcTextInput-styles__hasIcon___1GzIa { left: 24px; right: unset; }
+html[dir="rtl"] .StcTextInput-styles__input___2VVZP.StcTextInput-styles__empty___3sYrR:not(:focus) ~ .StcTextInput-styles__placeholder___cO0W2.StcTextInput-styles__hasIcon___1GzIa { left: unset; }
+html[dir="rtl"] .StcTextInput-styles__input___2VVZP.StcTextInput-styles__empty___3sYrR:not(:focus) ~ .StcTextInput-styles__placeholder___cO0W2.StcTextInput-styles__hasIcon___1GzIa { right: 24px; }
+.StcTextInput-styles__input___2VVZP.StcTextInput-styles__empty___3sYrR:not(:focus) ~ .StcTextInput-styles__placeholder___cO0W2.StcTextInput-styles__hasBigIcon___2sKty, .StcTextInput-styles__input___2VVZP.StcTextInput-styles__empty___3sYrR:not(:focus) ~ .StcTextInput-styles__placeholder___cO0W2.StcTextInput-styles__hasCWSIcon___vaCPJ { left: 33px; right: unset; }
+html[dir="rtl"] .StcTextInput-styles__input___2VVZP.StcTextInput-styles__empty___3sYrR:not(:focus) ~ .StcTextInput-styles__placeholder___cO0W2.StcTextInput-styles__hasBigIcon___2sKty, html[dir="rtl"] .StcTextInput-styles__input___2VVZP.StcTextInput-styles__empty___3sYrR:not(:focus) ~ .StcTextInput-styles__placeholder___cO0W2.StcTextInput-styles__hasCWSIcon___vaCPJ { left: unset; }
+html[dir="rtl"] .StcTextInput-styles__input___2VVZP.StcTextInput-styles__empty___3sYrR:not(:focus) ~ .StcTextInput-styles__placeholder___cO0W2.StcTextInput-styles__hasBigIcon___2sKty, html[dir="rtl"] .StcTextInput-styles__input___2VVZP.StcTextInput-styles__empty___3sYrR:not(:focus) ~ .StcTextInput-styles__placeholder___cO0W2.StcTextInput-styles__hasCWSIcon___vaCPJ { right: 33px; }
+.StcTextInput-styles__input___2VVZP.StcTextInput-styles__empty___3sYrR:not(:focus) ~ .StcTextInput-styles__placeholder___cO0W2.StcTextInput-styles__hasCustomIcon___2WAqv { left: 45px; right: unset; }
+html[dir="rtl"] .StcTextInput-styles__input___2VVZP.StcTextInput-styles__empty___3sYrR:not(:focus) ~ .StcTextInput-styles__placeholder___cO0W2.StcTextInput-styles__hasCustomIcon___2WAqv { left: unset; }
+html[dir="rtl"] .StcTextInput-styles__input___2VVZP.StcTextInput-styles__empty___3sYrR:not(:focus) ~ .StcTextInput-styles__placeholder___cO0W2.StcTextInput-styles__hasCustomIcon___2WAqv { right: 45px; }
+.StcTextInput-styles__input___2VVZP.StcTextInput-styles__empty___3sYrR:not(:focus) ~ .StcTextInput-styles__placeholderBig___2Ztul { font-weight: 400; font-size: 19px; line-height: 30px; letter-spacing: 0.5px; top: 45px; }
+html[dir="rtl"] .StcTextInput-styles__input___2VVZP.StcTextInput-styles__empty___3sYrR:not(:focus) ~ .StcTextInput-styles__placeholderBig___2Ztul { letter-spacing: 0px; }
+.StcTextInput-styles__underline___XL91l { position: absolute; left: 0px; bottom: -1px; height: 1px; width: 100%; background-color: rgb(142, 154, 160); transition: background-color 200ms ease-in-out; }
+.StcTextInput-styles__input___2VVZP:focus ~ .StcTextInput-styles__icon___26sbl { color: rgb(79, 0, 140); }
+.StcTextInput-styles__input___2VVZP:focus ~ .StcTextInput-styles__underline___XL91l { background-color: rgb(79, 0, 140); }
+.StcTextInput-styles__input___2VVZP.StcTextInput-styles__errored___5eQZP ~ .StcTextInput-styles__underline___XL91l { background-color: rgb(200, 0, 37); }
+.StcTextInput-styles__error___2otNV { padding: 11px 0px 9px; font-weight: 400; font-size: 12px; letter-spacing: 0.5px; line-height: 1em; color: rgb(200, 0, 37); display: flex; }
+html[dir="rtl"] .StcTextInput-styles__error___2otNV { letter-spacing: 0px; }
+.StcTextInput-styles__linkURL___2BU4l { font-weight: 600; font-size: 12px; letter-spacing: 0.5px; text-decoration: underline; color: rgb(79, 0, 140); }
+input::-webkit-outer-spin-button, input::-webkit-inner-spin-button { appearance: none; margin: 0px; }
+input[type="number"] { }
+.StcTextInput-styles__rightIcon___17vZ7 { color: rgb(29, 37, 45); transition: color 200ms ease-in-out; min-width: 25px; height: 40px; width: 15px; }
+.StcTextInput-styles__rightIconTooltip___3AvH_ { position: absolute; right: 0px; left: unset; }
+html[dir="rtl"] .StcTextInput-styles__rightIconTooltip___3AvH_ { right: unset; }
+html[dir="rtl"] .StcTextInput-styles__rightIconTooltip___3AvH_ { left: 0px; }

@@ -1,0 +1,72 @@
+.StcB2cPurchaseOptions-styles__shop-container { margin: 0px auto; padding: 0px 20px; }
+@media (min-width: 768px) {
+  .StcB2cPurchaseOptions-styles__shop-container { max-width: 585px; }
+}
+@media (min-width: 992px) {
+  .StcB2cPurchaseOptions-styles__shop-container { max-width: 800px; }
+}
+@media (min-width: 1200px) {
+  .StcB2cPurchaseOptions-styles__shop-container { max-width: 870px; }
+}
+.StcB2cPurchaseOptions-styles__columnLayoutWrapper { justify-content: center; display: flex; gap: 40px; }
+@media (max-width: 767px) {
+  .StcB2cPurchaseOptions-styles__columnLayoutWrapper { display: inherit; }
+}
+.StcB2cPurchaseOptions-styles__columnSectionWrapper { display: flex; padding: 0px 30px; }
+@media (max-width: 767px) {
+  .StcB2cPurchaseOptions-styles__columnSectionWrapper { display: block; }
+}
+.StcB2cPurchaseOptions-styles__columnLeftSectionWidth { flex: 1 1 0%; }
+@media (max-width: 767px) {
+  .StcB2cPurchaseOptions-styles__columnLeftSectionWidth { display: block; }
+}
+.StcB2cPurchaseOptions-styles__columnRightSectionWidth { flex: 0 0 400px; }
+@media (max-width: 767px) {
+  .StcB2cPurchaseOptions-styles__columnRightSectionWidth { display: block; }
+}
+.StcB2cPurchaseOptions-styles__columnLayoutLeftContainer { width: 50%; display: inline-block; vertical-align: top; position: sticky; top: 10%; margin: 30px 0px; }
+@media (max-width: 767px) {
+  .StcB2cPurchaseOptions-styles__columnLayoutLeftContainer { width: auto; display: unset; vertical-align: unset; position: unset; top: unset; }
+}
+.StcB2cPurchaseOptions-styles__columnLayoutRightContainer { display: inline-block; margin: 30px 0px; }
+@media (max-width: 767px) {
+  .StcB2cPurchaseOptions-styles__columnLayoutRightContainer { display: unset; width: auto; }
+}
+.StcB2cPurchaseOptions-styles__stickyFooterContainer { position: sticky; bottom: 0px; left: 0px; right: 0px; z-index: 100; width: 100%; background-color: rgb(255, 255, 255); box-shadow: rgba(0, 0, 0, 0.1) 0px -2px 10px; }
+@media (max-width: 767px) {
+  .StcB2cPurchaseOptions-styles__stickyFooterContainer { z-index: 1002; }
+}
+.StcB2cPurchaseOptions-styles__stickyFooterWrapper { margin: 0px auto; width: 100%; }
+@media (min-width: 768px) {
+  .StcB2cPurchaseOptions-styles__stickyFooterWrapper { padding: 0px 20px; }
+}
+@media (max-width: 767px) {
+  .StcB2cPurchaseOptions-styles__stickyFooterWrapper { max-width: 100%; }
+}
+.StcB2cPurchaseOptions-styles__stickyFooter { pointer-events: auto; z-index: 10; }
+.StcB2cPurchaseOptions-styles__stickyFooter .rootContainer { width: 100% !important; }
+.StcB2cPurchaseOptions-styles__error { font-size: 18px; font-weight: 500; letter-spacing: 0.5px; line-height: 22px; color: rgb(255, 55, 94); padding: 30px; }
+html[dir="rtl"] .StcB2cPurchaseOptions-styles__error { letter-spacing: 0px; }
+.StcB2cPurchaseOptions-styles__message { font-size: 18px; font-weight: 400; letter-spacing: 0.5px; line-height: 22px; display: block; }
+html[dir="rtl"] .StcB2cPurchaseOptions-styles__message { letter-spacing: 0px; }
+.StcB2cPurchaseOptions-styles__placeholderHeader { display: flex; justify-content: flex-start; padding-bottom: 5px; padding-top: 35px; gap: 25px; }
+.StcB2cPurchaseOptions-styles__root { display: flex; flex-direction: column; }
+@media screen and (min-width: 1200px) {
+  .StcB2cPurchaseOptions-styles__root { width: 350px; }
+}
+.StcB2cPurchaseOptions-styles__title { font-family: STCForward, Roboto, Arial, sans-serif; font-size: 19px; letter-spacing: 0.5px; margin-top: 30px; font-weight: 500 !important; line-height: 30px !important; }
+html[dir="rtl"] .StcB2cPurchaseOptions-styles__title { letter-spacing: 0px; }
+.StcB2cPurchaseOptions-styles__tabWrapperClass { padding: 0px !important; margin: 20px 0px !important; }
+.StcB2cPurchaseOptions-styles__tabContainerClass { border-top-width: medium !important; border-top-style: none !important; border-top-color: currentcolor !important; }
+.StcB2cPurchaseOptions-styles__customTabList { width: 150px !important; height: 42px !important; }
+.StcB2cPurchaseOptions-styles__bottomSepreator { margin-top: 28px !important; margin-bottom: 28px !important; }
+.StcB2cPurchaseOptions-styles__requestCallBackBtn { border-radius: 5px !important; width: 100% !important; margin-bottom: 30px !important; }
+@media (max-width: 767px) {
+  .StcB2cPurchaseOptions-styles__requestCallBackBtn { width: auto !important; margin: auto !important; }
+}
+.StcB2cPurchaseOptions-styles__zeedTitleWrapper { margin: 20px 0px; }
+.StcB2cPurchaseOptions-styles__zeedTitle { font-family: STCForward, Roboto, Arial, sans-serif; font-weight: 500; font-size: 14px; line-height: 22px; letter-spacing: 0.5px; }
+html[dir="rtl"] .StcB2cPurchaseOptions-styles__zeedTitle { letter-spacing: 0px; }
+.StcB2cPurchaseOptions-styles__zeedSubTitle { font-family: STCForward, Roboto, Arial, sans-serif; font-weight: 400; font-size: 14px; line-height: 22px; letter-spacing: 0.5px; }
+html[dir="rtl"] .StcB2cPurchaseOptions-styles__zeedSubTitle { letter-spacing: 0px; }
+.StcB2cPurchaseOptions-styles__loadMore { margin: auto; }

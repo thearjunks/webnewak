@@ -1,0 +1,11 @@
+.GNLChooseLineTypeScreen-module-scss-module__x72aeq__root { padding: 20px; }
+.GNLChooseLineTypeScreen-module-scss-module__x72aeq__title { font-size: 24px; font-family: var(--font-stcforward),roboto,arial,sans-serif; letter-spacing: 0.5px; margin-bottom: 10px; font-weight: 700; line-height: 32px; }
+html[dir="rtl"] .GNLChooseLineTypeScreen-module-scss-module__x72aeq__title { letter-spacing: 0px; }
+.GNLChooseLineTypeScreen-module-scss-module__x72aeq__description { letter-spacing: 0.5px; margin-bottom: 50px; font-size: 16px; font-weight: 400; line-height: 19px; font-family: var(--font-stcforward),roboto,arial,sans-serif !important; }
+html[dir="rtl"] .GNLChooseLineTypeScreen-module-scss-module__x72aeq__description { letter-spacing: 0px; }
+.GNLChooseLineTypeScreen-module-scss-module__x72aeq__planGroupWrapper { margin-bottom: 40px; }
+.GNLChooseLineTypeScreen-module-scss-module__x72aeq__planGroup { letter-spacing: 0.5px; margin-bottom: 10px; font-size: 14px; font-weight: 500; line-height: 19px; }
+html[dir="rtl"] .GNLChooseLineTypeScreen-module-scss-module__x72aeq__planGroup { letter-spacing: 0px; }
+.GNLChooseLineTypeScreen-module-scss-module__x72aeq__listItem { background: rgb(246, 242, 249); border: 1px solid rgba(79, 0, 140, 0.2); border-radius: 10px; margin-bottom: 10px; padding: 15px; }
+.GNLChooseLineTypeScreen-module-scss-module__x72aeq__icon { width: 21px !important; height: 25px !important; }
+.GNLChooseLineTypeScreen-module-scss-module__x72aeq__subTitleLabel { text-transform: unset !important; }

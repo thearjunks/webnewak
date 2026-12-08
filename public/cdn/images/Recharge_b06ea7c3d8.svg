@@ -1,0 +1,26 @@
+<svg width="40" height="51" viewBox="0 0 40 51" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g opacity="0.99998" clip-path="url(#clip0_2894_1030)">
+<path d="M23.55 46.5646H1.95996V7.90459C1.95996 5.17459 4.17996 2.95459 6.90996 2.95459H23.55C26.28 2.95459 28.5 5.17459 28.5 7.90459V41.6146C28.5 44.3446 26.28 46.5646 23.55 46.5646Z" stroke="#4F008C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M28.0901 12.3146H2.37012" stroke="#4F008C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M2.37012 39.6646H11.6301" stroke="#4F008C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M10.79 7.50464H19.67" stroke="#FF375E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M18.8398 39.6646H28.0898" stroke="#4F008C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M14.1201 39.5345H16.3501" stroke="#FF375E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<mask id="mask0_2894_1030" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="22" y="18" width="19" height="20">
+<path d="M40.5 18.9546V36.9546H23V18.9546H40.5Z" fill="white" stroke="white"/>
+</mask>
+<g mask="url(#mask0_2894_1030)">
+<path d="M36.35 35.1246C37.26 35.1246 38 34.3846 38 33.4746V21.2146C38 20.3046 37.26 19.5646 36.35 19.5646H17.61C16.7 19.5646 15.96 20.3046 15.96 21.2146V35.1246H36.36H36.35Z" stroke="#4F008C" stroke-miterlimit="10"/>
+<path d="M16.23 22.8546H37.72" stroke="#4F008C" stroke-miterlimit="10"/>
+<path d="M16.23 25.6146H37.72" stroke="#4F008C" stroke-miterlimit="10"/>
+<path d="M30.29 29.8146H36.6" stroke="#FF375E" stroke-miterlimit="10"/>
+<path d="M28.8799 31.7545H36.5999" stroke="#4F008C" stroke-miterlimit="10"/>
+</g>
+<path d="M21 16.9546V36.9546" stroke="#FF375E" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<defs>
+<clipPath id="clip0_2894_1030">
+<rect width="40" height="50" fill="white" transform="translate(0 0.45459)"/>
+</clipPath>
+</defs>
+</svg>

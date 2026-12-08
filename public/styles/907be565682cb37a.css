@@ -1,0 +1,21 @@
+.RamadanCardContainer { display: flex; place-content: center; padding: 1rem; }
+@media only screen and (max-width: 600px) {
+  .RamadanCard__img { height: auto; }
+}
+@media (max-width: 60em) {
+  .RamadanCardContainer { padding: 3rem; }
+}
+.RamadanCardGrid { display: grid; width: 46rem; gap: 2rem; grid-template-columns: repeat(auto-fit, minmax(22rem, 1fr)); align-items: start; }
+@media (max-width: 60em) {
+  .RamadanCardGrid { gap: 3rem; }
+}
+.RamadanCardGrid__item { background-color: rgb(255, 255, 255); border-radius: 0.4rem; overflow: hidden; box-shadow: rgba(0, 0, 0, 0.1) 0px 3rem 6rem; cursor: pointer; transition: 0.2s; }
+.RamadanCardGrid__item:hover { transform: translateY(-0.5%); box-shadow: rgba(0, 0, 0, 0.2) 0px 4rem 8rem; }
+.RamadanCard__img { display: block; width: 100%; height: 18rem; }
+.RamadanCard__content { padding: 2rem 1rem; }
+.RamadanCard__header { font-size: 21px; font-weight: 500; color: rgb(29, 37, 45); }
+.RamadanCard__text { font-size: 16px; color: rgb(29, 37, 45); }
+.RamadanCard__btn { margin-top: 10px; display: block; width: 100%; padding: 1rem; font-size: 18px; text-align: center; color: rgb(255, 255, 255); background-color: rgb(255, 55, 94); border-width: medium; border-style: none; border-color: currentcolor; border-image: none; border-radius: 0.4rem; transition: 0.2s; cursor: pointer; }
+.RamadanCard__btn span { margin-left: 1rem; transition: 0.2s; }
+.RamadanCard__btn:active, .RamadanCard__btn:hover { background-color: rgb(221, 52, 87); }
+.RamadanCard__btn:active span, .RamadanCard__btn:hover span { margin-left: 1.5rem; }

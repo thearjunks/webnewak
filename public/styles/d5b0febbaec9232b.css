@@ -1,0 +1,61 @@
+.StcCwsLinkBanner-styles__shop-container___23gOn { margin: 0px auto; padding: 0px 20px; }
+@media (min-width: 768px) {
+  .StcCwsLinkBanner-styles__shop-container___23gOn { max-width: 585px; }
+}
+@media (min-width: 992px) {
+  .StcCwsLinkBanner-styles__shop-container___23gOn { max-width: 800px; }
+}
+@media (min-width: 1200px) {
+  .StcCwsLinkBanner-styles__shop-container___23gOn { max-width: 870px; }
+}
+.StcCwsLinkBanner-styles__columnLayoutWrapper___2wsEs { justify-content: center; display: flex; gap: 40px; }
+@media (max-width: 767px) {
+  .StcCwsLinkBanner-styles__columnLayoutWrapper___2wsEs { display: inherit; }
+}
+.StcCwsLinkBanner-styles__columnSectionWrapper___33whX { display: flex; padding: 0px 30px; }
+@media (max-width: 767px) {
+  .StcCwsLinkBanner-styles__columnSectionWrapper___33whX { display: block; }
+}
+.StcCwsLinkBanner-styles__columnLeftSectionWidth___FF-OA { flex: 1 1 0%; }
+@media (max-width: 767px) {
+  .StcCwsLinkBanner-styles__columnLeftSectionWidth___FF-OA { display: block; }
+}
+.StcCwsLinkBanner-styles__columnRightSectionWidth___2b7hk { flex: 0 0 400px; }
+@media (max-width: 767px) {
+  .StcCwsLinkBanner-styles__columnRightSectionWidth___2b7hk { display: block; }
+}
+.StcCwsLinkBanner-styles__columnLayoutLeftContainer___23m7V { width: 50%; display: inline-block; vertical-align: top; position: sticky; top: 10%; margin: 30px 0px; }
+@media (max-width: 767px) {
+  .StcCwsLinkBanner-styles__columnLayoutLeftContainer___23m7V { width: auto; display: unset; vertical-align: unset; position: unset; top: unset; }
+}
+.StcCwsLinkBanner-styles__columnLayoutRightContainer___1dKFy { display: inline-block; margin: 30px 0px; }
+@media (max-width: 767px) {
+  .StcCwsLinkBanner-styles__columnLayoutRightContainer___1dKFy { display: unset; width: auto; }
+}
+.StcCwsLinkBanner-styles__container___2txb5 { position: relative; width: 100%; display: flex; flex-direction: column; justify-content: flex-end; margin-bottom: 45px; background-size: 100% 100%; height: 420px !important; }
+@media only screen and (min-width: 768px) {
+  .StcCwsLinkBanner-styles__container___2txb5 { justify-content: center; height: 580px; }
+}
+@media only screen and (min-width: 1200px) {
+  .StcCwsLinkBanner-styles__container___2txb5 { margin-bottom: 45px; }
+}
+.StcCwsLinkBanner-styles__container___2txb5:last-of-type { margin-bottom: 0px; }
+@media (max-width: 767px) {
+  .StcCwsLinkBanner-styles__container___2txb5 { height: 90vw !important; }
+}
+@media (min-width: 768px) and (max-width: 1199px) {
+  .StcCwsLinkBanner-styles__container___2txb5 { height: 55vw !important; }
+}
+.StcCwsLinkBanner-styles__imageWrapper___2osEV { position: absolute; height: 100%; width: 100%; z-index: -1; background-size: 100% 100% !important; background-repeat: no-repeat !important; }
+.StcCwsLinkBanner-styles__imageWrapper___2osEV::after { position: absolute; top: 0px; left: 0px; height: 100%; width: 100%; content: ""; }
+.StcCwsLinkBanner-styles__textContainer___3CVp2 { align-items: flex-end; }
+.StcCwsLinkBanner-styles__textContainer___3CVp2.StcCwsLinkBanner-styles__left___Onu7P { align-items: flex-start; }
+.StcCwsLinkBanner-styles__title1___-njO4 { color: rgb(255, 255, 255); font-weight: 700; font-size: 56px; line-height: 68px; }
+.StcCwsLinkBanner-styles__title1___-njO4.StcCwsLinkBanner-styles__dark___3uV8C { color: rgb(29, 37, 45); }
+.StcCwsLinkBanner-styles__title2___26w5S { margin-bottom: 20px; color: rgb(255, 255, 255); font-weight: 700; font-size: 56px; line-height: 68px; }
+.StcCwsLinkBanner-styles__title2___26w5S.StcCwsLinkBanner-styles__dark___3uV8C { color: rgb(29, 37, 45); }
+.StcCwsLinkBanner-styles__description___1NHbY { max-width: 630px; margin-bottom: 20px; color: rgb(255, 255, 255); }
+.StcCwsLinkBanner-styles__linkWrapper___RNoIt { margin-bottom: 20px; max-width: 630px; }
+.StcCwsLinkBanner-styles__iconClass___3qhkI { height: 24px; width: 24px; }
+.StcCwsLinkBanner-styles__linkdetails___26-fl { font-weight: 500; font-size: 14px; line-height: 22px; letter-spacing: 0.5px; color: rgb(255, 255, 255); margin-right: 5px !important; }
+html[dir="rtl"] .StcCwsLinkBanner-styles__linkdetails___26-fl { letter-spacing: 0px; }

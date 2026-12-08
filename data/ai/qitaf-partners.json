@@ -1,0 +1,1266 @@
+{
+  "source": "https://www.stc.com.kw/en/qitaf-partners",
+  "capturedAt": "2026-10-21T09:33:01.873Z",
+  "categories": {
+    "en": {
+      "Entertainment": [
+        {
+          "name": "Fun Zone Park",
+          "description": "Entertainment and amusement parks",
+          "offer": "50% OFF",
+          "image": "/qitaf-partners/dab8fdebe9500de8.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602667565223/Artboard-1-copy-17.webp"
+        },
+        {
+          "name": "Grandcinemas",
+          "description": "Cinema and entertainment",
+          "offer": "Free ticket",
+          "image": "/qitaf-partners/9c699c50fc254530.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602667565337/Artboard-1-copy-18.webp"
+        },
+        {
+          "name": "The Museum",
+          "description": "Superheroes, anime and cartoon in one place.",
+          "offer": "30% OFF",
+          "image": "/qitaf-partners/552e7e15adc476fb.png",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602667680265/ChatGPT-Image-Sep-10,-2025,-10_48_28-AM.png"
+        },
+        {
+          "name": "Trampo",
+          "description": "Trampoline and activity parks",
+          "offer": "",
+          "image": "/qitaf-partners/bcea64ada68665b9.png",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602667679945/Trampo__2_-removebg-preview.png"
+        },
+        {
+          "name": "Waves",
+          "description": "Water sports and recreation",
+          "offer": "10% OFF",
+          "image": "/qitaf-partners/36eafd23adac41a7.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602667566232/Artboard-1-copy-25.webp"
+        },
+        {
+          "name": "National Geographic",
+          "description": "Entertainment and Amusement Parks",
+          "offer": "30% OFF",
+          "image": "/qitaf-partners/604dfeeaf5c9d121.jpg",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602669002161/National-Geographic.jpg"
+        },
+        {
+          "name": "Pokiddo",
+          "description": "Entertainment and Amusement Parks",
+          "offer": "50% OFF",
+          "image": "/qitaf-partners/9680981d3de83ce6.jpg",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602669036610/pokiddo.jpg"
+        },
+        {
+          "name": "HOX",
+          "description": "Entertainment and Amusement Parks",
+          "offer": "",
+          "image": "/qitaf-partners/9e86564835dc1fa8.jpg",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602670799588/HOX.jpg"
+        },
+        {
+          "name": "Dabdoob",
+          "description": "Entertainment and Amusement Parks",
+          "offer": "",
+          "image": "/qitaf-partners/fd1a44cfce580f20.jpg",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602670799966/Dabdoob.jpg"
+        },
+        {
+          "name": "AL SHAHEED ADVENTURES",
+          "description": "Entertainment and Amusement Parks",
+          "offer": "15% OFF",
+          "image": "/qitaf-partners/c8fa6ef37d18a6ab.png",
+          "sourceImage": "https://www.stc.com.kw/cdn/images/alshaheed_800x800_c604d55146.png",
+          "offers": [
+            {
+              "title": "Ice skating weekend 15%",
+              "points": 5,
+              "terms": "Multiple redemptions; each voucher is valid for one-time use. Enjoy 15% off one ice-skating ticket during weekends and enter the voucher code at checkout."
+            },
+            { "title": "Ice skating weekday 20%", "points": 5 },
+            { "title": "Snow fun weekday 20%", "points": 5 },
+            { "title": "Snow fun weekday 15%", "points": 5 },
+            { "title": "Sky diving weekdays 20%", "points": 5 }
+          ],
+          "merchantUrl": "https://alshaheadv.com/"
+        }
+      ],
+      "Travel and Transportation": [
+        {
+          "name": "Al Mosafer",
+          "description": "Travel and tourism",
+          "offer": "10% OFF",
+          "image": "/qitaf-partners/1c13a6d0bd2192cc.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602667570829/Artboard-1-copy-13.webp"
+        },
+        {
+          "name": "CAREEM",
+          "description": "Taxi and delivery services",
+          "offer": "20% OFF",
+          "image": "/qitaf-partners/7cd4394a3406ea5a.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602667570997/Artboard-1-copy-14.webp"
+        },
+        {
+          "name": "Yabeela Safra",
+          "description": "Travel and Tourism",
+          "offer": "11% OFF",
+          "image": "/qitaf-partners/58c7ef75f8f60922.jpg",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602669036645/Yabeelasafra.jpg"
+        },
+        {
+          "name": "OFFTO",
+          "description": "Travel and Tourism",
+          "offer": "18% OFF",
+          "image": "/qitaf-partners/7398d93dfefa33a0.jpg",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602670801170/OFF-TO-EN.jpg"
+        },
+        {
+          "name": "SWISS BELHOTEL",
+          "description": "Exclusive Hospitality and Guest Services",
+          "offer": "15% OFF",
+          "image": "/qitaf-partners/5c0d1cbfa60f32ad.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602673036823/swiss-belboutique.webp"
+        }
+      ],
+      "Food and Beverages": [
+        {
+          "name": "Calo",
+          "description": "Health food subscription services",
+          "offer": "15% OFF",
+          "image": "/qitaf-partners/a6495ffc1425b564.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602667570322/Artboard-1-copy-9.webp"
+        },
+        {
+          "name": "Deliveroo",
+          "description": "Food delivery",
+          "offer": "Discount",
+          "image": "/qitaf-partners/08ad7ea4484cdcc4.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602667571167/Artboard-1-copy-15.webp",
+          "offers": [
+            {
+              "title": "Voucher KD 2",
+              "points": 50,
+              "terms": "Redeem once every 30 days; each voucher is valid for one-time use. Get KD 2 off an order of at least KD 5. Valid for existing Deliveroo users only; enter the voucher code at checkout."
+            },
+            { "title": "New user KD 3", "points": 20 }
+          ],
+          "merchantUrl": "https://deliveroo.com.kw/en/"
+        },
+        {
+          "name": "Vapiano",
+          "description": "Casual dining – italian cuisine",
+          "offer": "15% OFF",
+          "image": "/qitaf-partners/679094cfbeed784e.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602667680775/Vapiano.webp"
+        },
+        {
+          "name": "Diet boutique",
+          "description": "Health food subscription services",
+          "offer": "15% OFF",
+          "image": "/qitaf-partners/79466023898d6044.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602669464702/diet-boutique.webp"
+        },
+        {
+          "name": "Macro",
+          "description": "Health Food Subscription Services",
+          "offer": "25% OFF",
+          "image": "/qitaf-partners/eee97b1e5074e576.png",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602669895354/thumbnail_marco_da679a6e4e.png"
+        },
+        {
+          "name": "Common eatery",
+          "description": "Health Food Subscription Services",
+          "offer": "15% OFF",
+          "image": "/qitaf-partners/10d8a13381b330c4.png",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602669895217/thumbnail_common_9a2b04f6cf.png"
+        },
+        {
+          "name": "Chicster",
+          "description": "Halal fried chicken restaurant",
+          "offer": "10% OFF",
+          "image": "/qitaf-partners/fb42191e23f24e8f.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602672582619/chicster.webp"
+        },
+        {
+          "name": "Trovami",
+          "description": "Italian traditional food",
+          "offer": "20% OFF",
+          "image": "/qitaf-partners/fcb9240339fa4f02.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602672582704/trovami.webp"
+        },
+        {
+          "name": "shrimpy",
+          "description": "Seafood restaurant",
+          "offer": "10% OFF",
+          "image": "/qitaf-partners/f1e71e60c25345a3.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602672582849/shrimpy.webp"
+        },
+        {
+          "name": "HBR",
+          "description": "Smashburger fast-casual concept",
+          "offer": "10% OFF",
+          "image": "/qitaf-partners/ea22518f59058822.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602672582924/hbr.webp"
+        },
+        {
+          "name": "GIA",
+          "description": "Mediterranean healthy café concept",
+          "offer": "10% OFF",
+          "image": "/qitaf-partners/794cf55ad4045793.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602672583087/gia.webp"
+        },
+        {
+          "name": "Circle",
+          "description": "Groceries and more",
+          "offer": "Discount",
+          "image": "/qitaf-partners/a42b1b20ac43adf4.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602672583196/circle.webp"
+        },
+        {
+          "name": "China Garden",
+          "description": "Chinese Comfort Food",
+          "offer": "10% OFF",
+          "image": "/qitaf-partners/ff442ec367596edc.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602673034198/en-china-garden.webp"
+        },
+        {
+          "name": "1222 Lounge",
+          "description": "Upscale Lounge Social Experience",
+          "offer": "20% OFF",
+          "image": "/qitaf-partners/0302fe4958eb9606.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602673034080/1222-lounge.webp"
+        },
+        {
+          "name": "Frank's",
+          "description": "Philly Cheesesteak Sandwiches",
+          "offer": "10% OFF",
+          "image": "/qitaf-partners/293b865d479ae61c.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602673035981/franks.webp"
+        },
+        {
+          "name": "Farm Brown",
+          "description": "Crispy Fried Chicken",
+          "offer": "15% OFF",
+          "image": "/qitaf-partners/0f67c44b4587cf85.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602673035553/farm-brown.webp"
+        },
+        {
+          "name": "The Noodle Bar",
+          "description": "Asian Noodle Bowls",
+          "offer": "15% OFF",
+          "image": "/qitaf-partners/d524ca65625c9f7c.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602673034318/noodle-bar.webp"
+        },
+        {
+          "name": "Tahina",
+          "description": "Modern Middle Eastern",
+          "offer": "15% OFF",
+          "image": "/qitaf-partners/57d12c0fc523b4df.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602673037101/tahina.webp"
+        },
+        {
+          "name": "Karak Cafeteria",
+          "description": "Karak Tea Café",
+          "offer": "15% OFF",
+          "image": "/qitaf-partners/84767f01975c2a13.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602673036241/karak-cafetaria.webp"
+        },
+        {
+          "name": "20 Grams",
+          "description": "Specialty Coffee Expertly Brewed",
+          "offer": "15% OFF",
+          "image": "/qitaf-partners/6b58fbb962d65cd2.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602673100564/20-grams.webp"
+        },
+        {
+          "name": "Illy Cafe",
+          "description": "Premium Coffee & Café",
+          "offer": "15% OFF",
+          "image": "/qitaf-partners/02501a4e97bcf4f7.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602673106672/illy-web1.webp"
+        },
+        {
+          "name": "Emirgan Sutis",
+          "description": "Turkish Cuisine & Café",
+          "offer": "15% OFF",
+          "image": "/qitaf-partners/9b210805b7db4c94.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602673107058/emirgan.webp"
+        },
+        {
+          "name": "Danish Bakery",
+          "description": "Bakery, Coffee & Pastries",
+          "offer": "15% OFF",
+          "image": "/qitaf-partners/44c48bae7805e543.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602673107822/danish-bakery.webp"
+        },
+        {
+          "name": "Damlooj Lounge",
+          "description": "Lounge Dining & Shisha",
+          "offer": "15% OFF",
+          "image": "/qitaf-partners/368bc5136fcd9a63.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602673108248/damlooj.webp"
+        },
+        {
+          "name": "Haagen-Dazs",
+          "description": "Gourmet Ice Cream Desserts",
+          "offer": "15% OFF",
+          "image": "/qitaf-partners/d70dca17c8ad88c4.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602673107368/dazs.webp"
+        },
+        {
+          "name": "Keeta",
+          "description": "Food delivery",
+          "offer": "",
+          "image": "/qitaf-partners/1fa4440d51ed6c5b.webp",
+          "sourceImage": "https://www.stc.com.kw/cdn/images/keeta_web_b3c50d6527.webp"
+        }
+      ],
+      "Online services and others": [
+        {
+          "name": "Floward",
+          "description": "Flowers and gifting",
+          "offer": "15% OFF",
+          "image": "/qitaf-partners/677e4120da622e64.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602667570663/Artboard-1-copy-12.webp"
+        },
+        {
+          "name": "Maison Des Fleurs",
+          "description": "Florist and luxury floral arrangements",
+          "offer": "10% OFF",
+          "image": "/qitaf-partners/71a2c9d051af8940.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602667565571/Artboard-1-copy-20.webp"
+        },
+        {
+          "name": "Oromo",
+          "description": "Coffee and beverages",
+          "offer": "20% OFF",
+          "image": "/qitaf-partners/4155ce499b466411.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602667565813/Artboard-1-copy-22.webp"
+        },
+        {
+          "name": "Petzone",
+          "description": "Pet supplies and services",
+          "offer": "10% OFF",
+          "image": "/qitaf-partners/b20e8e9aeceb0be0.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602667570484/Artboard-1-copy-10.webp"
+        },
+        {
+          "name": "Mawada",
+          "description": "Flowers and Gifting",
+          "offer": "15% OFF",
+          "image": "/qitaf-partners/b8854a0206e0c3f0.jpg",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602669082014/Mawada.jpg"
+        },
+        {
+          "name": "Mawqif",
+          "description": "Parking services",
+          "offer": "Free parking",
+          "image": "/qitaf-partners/41835adcd950034d.jpg",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602669081652/Mawqif.jpg"
+        },
+        {
+          "name": "WiBi",
+          "description": "Electronics and Gadgets",
+          "offer": "Discount",
+          "image": "/qitaf-partners/28122aefa7d17ec1.png",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602669081434/wibi.png"
+        },
+        {
+          "name": "FK Auto",
+          "description": "Car auto Parts",
+          "offer": "10% OFF",
+          "image": "/qitaf-partners/de736effb214565c.jpg",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602669081546/FK-Auto-Parts.jpg"
+        },
+        {
+          "name": "Motery",
+          "description": "End-to-End Automotive Marketplace",
+          "offer": "10% OFF",
+          "image": "/qitaf-partners/7f94ed9dce33e8b4.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602673036515/motery.webp"
+        },
+        {
+          "name": "Ask Basma",
+          "description": "Insurance Services",
+          "offer": "15% OFF",
+          "image": "/qitaf-partners/5b8033fa59cb88a4.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602673035498/ask-basma.webp"
+        },
+        {
+          "name": "noon",
+          "description": "Everyday Shopping Delivered",
+          "offer": "20% OFF",
+          "image": "/qitaf-partners/393bc867f8bdaa1b.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602673059982/noon-web.webp"
+        },
+        {
+          "name": "Tawseel",
+          "description": "Fast Reliable Delivery",
+          "offer": "10% OFF",
+          "image": "/qitaf-partners/e0325d866deddd6b.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602673060228/tawseel.webp"
+        },
+        {
+          "name": "Blink",
+          "description": "Gaming and Gadgets",
+          "offer": "20% OFF",
+          "image": "/qitaf-partners/8c31cd0cd5ec990c.jpg",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602669081771/Blink.jpg"
+        },
+        {
+          "name": "Brands for Less",
+          "description": "Online service",
+          "offer": "15% OFF",
+          "image": "/qitaf-partners/863a0841c082095b.webp",
+          "sourceImage": "https://www.stc.com.kw/cdn/images/brands_for_less_c81727688c.webp"
+        }
+      ],
+      "Shopping and Retail": [
+        {
+          "name": "AAW Furniture",
+          "description": "Home furniture and furnishings",
+          "offer": "5% OFF",
+          "image": "/qitaf-partners/a9c2bacaff648d48.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602667567096/Artboard-1-copy-30.webp"
+        },
+        {
+          "name": "FOOTLOCKER",
+          "description": "Sportswear and footwear retail",
+          "offer": "20% OFF",
+          "image": "/qitaf-partners/89416cadd58f788d.png",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602667565116/Footlocker-removebg-preview.png"
+        },
+        {
+          "name": "Intersport",
+          "description": "Sports equipment and apparel",
+          "offer": "5% OFF",
+          "image": "/qitaf-partners/abd6ed16c1feb5ea.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602667566376/Artboard-1-copy-26.webp"
+        },
+        {
+          "name": "Just clean",
+          "description": "Cleaning services marketplace",
+          "offer": "15% OFF",
+          "image": "/qitaf-partners/c86b531bee2545a6.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602667565453/Artboard-1-copy-19.webp"
+        },
+        {
+          "name": "JYSK",
+          "description": "Home furniture and decor",
+          "offer": "5% OFF",
+          "image": "/qitaf-partners/c78192ea1bff5d08.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602667566955/Artboard-1-copy-29.webp"
+        },
+        {
+          "name": "Lazyboy",
+          "description": "Recliners and home furniture",
+          "offer": "5% OFF",
+          "image": "/qitaf-partners/a3fbd82fb5a0e4d2.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602667567238/Artboard-1-copy-31.webp"
+        },
+        {
+          "name": "NEWBALANCE",
+          "description": "Sportswear and footwear retail",
+          "offer": "5% OFF",
+          "image": "/qitaf-partners/dc1de3df3a12aa77.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602667782135/Partner-logo_New%20Balance-225x225.webp"
+        },
+        {
+          "name": "SHEIN",
+          "description": "Online fashion retail",
+          "offer": "20% OFF",
+          "image": "/qitaf-partners/764430da385af3cd.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602667565949/Artboard-1-copy-23.webp"
+        },
+        {
+          "name": "The Athletes Foot",
+          "description": "Sports footwear and apparel retail",
+          "offer": "5% OFF",
+          "image": "/qitaf-partners/3bba6362a305a22c.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602667566619/Artboard-1-copy-27.webp"
+        },
+        {
+          "name": "FK Jewellers",
+          "description": "Jewelry and Watches",
+          "offer": "15% OFF",
+          "image": "/qitaf-partners/cf5d2e10e705e766.jpg",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602669082109/FK-Jewellers.jpg"
+        },
+        {
+          "name": "Centrepoint",
+          "description": "Multi-Brand Department Store",
+          "offer": "15% OFF",
+          "image": "/qitaf-partners/0d4c1334783cfdef.jpg",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602670908192/Centerpoint-en.jpg"
+        },
+        {
+          "name": "Max",
+          "description": "Value Fashion Retailer",
+          "offer": "15% OFF",
+          "image": "/qitaf-partners/086bdf830cf54f4c.jpg",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602670909405/Max-en.jpg"
+        },
+        {
+          "name": "Athleta",
+          "description": "Premium Activewear Brand",
+          "offer": "15% OFF",
+          "image": "/qitaf-partners/f4644276539378c1.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602673266908/athleta.webp"
+        },
+        {
+          "name": "Banana Republic",
+          "description": "Premium Fashion Retailer",
+          "offer": "15% OFF",
+          "image": "/qitaf-partners/01d6204216ebfd6a.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602673267071/banana-republic.webp"
+        },
+        {
+          "name": "Sam Edelman",
+          "description": "Fashion Footwear Brand",
+          "offer": "15% OFF",
+          "image": "/qitaf-partners/7bc18d05625e64f5.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602673267442/sam.webp"
+        },
+        {
+          "name": "Triumph",
+          "description": "Lingerie & Intimate Wear",
+          "offer": "15% OFF",
+          "image": "/qitaf-partners/fc8fe40839aacc0e.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602673267720/triumph.webp"
+        },
+        {
+          "name": "Falke",
+          "description": "premium socks & apparel",
+          "offer": "15% OFF",
+          "image": "/qitaf-partners/a86767042ab9743d.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602673268000/falke.webp"
+        },
+        {
+          "name": "DKNY",
+          "description": "contemporary fashion brand",
+          "offer": "15% OFF",
+          "image": "/qitaf-partners/9751ab90a4dc9b48.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602673268300/dkny.webp"
+        },
+        {
+          "name": "Cole Haan",
+          "description": "footwear & accessories",
+          "offer": "15% OFF",
+          "image": "/qitaf-partners/b4ef3d73beea9f18.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602673268566/cole-haan.webp"
+        },
+        {
+          "name": "Allbirds",
+          "description": "Sustainable footwear brand",
+          "offer": "15% OFF",
+          "image": "/qitaf-partners/205310e87209d519.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602673268852/all-birds.webp"
+        },
+        {
+          "name": "Comfort Zone",
+          "description": "Professional Skincare Solutions",
+          "offer": "15% OFF",
+          "image": "/qitaf-partners/cbf52e3650e48f76.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602673269158/comfort-zone.webp"
+        }
+      ],
+      "Health and beauty": [
+        {
+          "name": "AAW Pharmacies",
+          "description": "Pharmacy and Healthcare",
+          "offer": "5% OFF",
+          "image": "/qitaf-partners/1321203768466e4a.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602667779806/Partner-logo_pharma-225x225.webp"
+        },
+        {
+          "name": "Orange theory",
+          "description": "Fitness and Health Clubst",
+          "offer": "20% OFF",
+          "image": "/qitaf-partners/8d44dfeaed8c833e.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602667565691/Artboard-1-copy-21.webp"
+        },
+        {
+          "name": "Guinot Beauty Institute",
+          "description": "Beauty Services",
+          "offer": "20% OFF",
+          "image": "/qitaf-partners/072f43283a997960.jpg",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602670827910/Guinot.jpg"
+        },
+        {
+          "name": "Flare Fitness",
+          "description": "Fitness and Health Clubs",
+          "offer": "25% OFF",
+          "image": "/qitaf-partners/6975a7fd16dfa91f.jpg",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602670828859/Flare.jpg"
+        },
+        {
+          "name": "NOW Gym",
+          "description": "Fitness and Health Clubs",
+          "offer": "10% OFF",
+          "image": "/qitaf-partners/e17c4587d54748d2.jpg",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602670830074/nowgym.jpg"
+        },
+        {
+          "name": "Getcare",
+          "description": "Personal Care and Beauty Products",
+          "offer": "20% OFF",
+          "image": "/qitaf-partners/2d6ca76d0fdfc67a.png",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602670910169/getcare.png"
+        },
+        {
+          "name": "Arabia Insurance",
+          "description": "Comprehensive Insurance Solutions",
+          "offer": "10% OFF",
+          "image": "/qitaf-partners/45decc60dcd3f67d.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602673230065/ar-arab-insurance2.webp"
+        },
+        {
+          "name": "Hazel Salon",
+          "description": "Beauty Salon and Services",
+          "offer": "",
+          "image": "/qitaf-partners/146fd413b348c46b.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602673934631/en-hazel-qitaf1.webp"
+        },
+        {
+          "name": "Nail it",
+          "description": "Beauty and Health Care",
+          "offer": "15% OFF",
+          "image": "/qitaf-partners/2c09dde8ca1d03a4.webp",
+          "sourceImage": "https://www.stc.com.kw/cdn/images/nail_it_web_d32c821b5b.webp"
+        }
+      ]
+    },
+    "ar": {
+      "الترفيه": [
+        {
+          "name": "فن زون بارك",
+          "description": "متنزهات ترفيهية",
+          "offer": "50% خصم",
+          "image": "/qitaf-partners/dab8fdebe9500de8.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602667565223/Artboard-1-copy-17.webp"
+        },
+        {
+          "name": "جراند سينما",
+          "description": "سينما وترفيه",
+          "offer": "تذكرة مجانية",
+          "image": "/qitaf-partners/9c699c50fc254530.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602667565337/Artboard-1-copy-18.webp"
+        },
+        {
+          "name": "ذا ميوزيم",
+          "description": "أبطال خارقون وأنمي وكرتون في مكان واحد",
+          "offer": "30% خصم",
+          "image": "/qitaf-partners/552e7e15adc476fb.png",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602667680265/ChatGPT-Image-Sep-10,-2025,-10_48_28-AM.png"
+        },
+        {
+          "name": "ترامبو",
+          "description": "متنزهات الأنشطة والترامبولين",
+          "offer": "",
+          "image": "/qitaf-partners/bcea64ada68665b9.png",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602667679945/Trampo__2_-removebg-preview.png"
+        },
+        {
+          "name": "ويفز",
+          "description": "رياضات مائية وترفيهية",
+          "offer": "10% خصم",
+          "image": "/qitaf-partners/36eafd23adac41a7.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602667566232/Artboard-1-copy-25.webp"
+        },
+        {
+          "name": "National Geographic",
+          "description": "متنزهات ترفيهية",
+          "offer": "30% خصم",
+          "image": "/qitaf-partners/604dfeeaf5c9d121.jpg",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602669002161/National-Geographic.jpg"
+        },
+        {
+          "name": "Pokiddo",
+          "description": "متنزهات ترفيهية",
+          "offer": "50% خصم",
+          "image": "/qitaf-partners/9680981d3de83ce6.jpg",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602669036610/pokiddo.jpg"
+        },
+        {
+          "name": "HOX",
+          "description": "متنزهات ترفيهية",
+          "offer": "",
+          "image": "/qitaf-partners/9e86564835dc1fa8.jpg",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602670799588/HOX.jpg"
+        },
+        {
+          "name": "Dabdoob",
+          "description": "متنزهات ترفيهية",
+          "offer": "",
+          "image": "/qitaf-partners/fd1a44cfce580f20.jpg",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602670799966/Dabdoob.jpg"
+        },
+        {
+          "name": "الشهيد أدڤنتشرز",
+          "description": "متنزهات ترفيهية",
+          "offer": "15% خصم",
+          "image": "/qitaf-partners/63ef57e6519646d2.png",
+          "sourceImage": "https://www.stc.com.kw/cdn/images/alshaheed_800x800_ar_c9b01bdc02.png",
+          "offers": [
+            {
+              "title": "خصم 15% على التزلج في عطلة نهاية الأسبوع",
+              "points": 5,
+              "terms": "يمكن الاستبدال عدة مرات، وكل قسيمة صالحة للاستخدام مرة واحدة. احصل على خصم 15% على تذكرة تزلج واحدة خلال عطلة نهاية الأسبوع وأدخل رمز القسيمة عند الدفع."
+            },
+            { "title": "خصم 20% على التزلج خلال أيام الأسبوع", "points": 5 },
+            { "title": "خصم 20% على Snow Fun خلال أيام الأسبوع", "points": 5 },
+            { "title": "خصم 15% على Snow Fun خلال أيام الأسبوع", "points": 5 },
+            { "title": "خصم 20% على القفز المظلي خلال أيام الأسبوع", "points": 5 }
+          ],
+          "merchantUrl": "https://alshaheadv.com/"
+        }
+      ],
+      "السفر والمواصلات": [
+        {
+          "name": "المسافر",
+          "description": "سفر وسياحة",
+          "offer": "10% خصم",
+          "image": "/qitaf-partners/1c13a6d0bd2192cc.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602667570829/Artboard-1-copy-13.webp"
+        },
+        {
+          "name": "تطبيق كريم",
+          "description": "خدمات التوصيل والتاكسي",
+          "offer": "20% خصم",
+          "image": "/qitaf-partners/7cd4394a3406ea5a.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602667570997/Artboard-1-copy-14.webp"
+        },
+        {
+          "name": "Yabeela Safra",
+          "description": "سفر وسياحة",
+          "offer": "11% خصم",
+          "image": "/qitaf-partners/58c7ef75f8f60922.jpg",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602669036645/Yabeelasafra.jpg"
+        },
+        {
+          "name": "اوفتو",
+          "description": "السفر والمواصلات",
+          "offer": "18% خصم",
+          "image": "/qitaf-partners/b1fbbd1815afa93f.jpg",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602670803718/OFF-TO-AR.jpg"
+        },
+        {
+          "name": "SWISS BELHOTEL",
+          "description": "خدمات ضيافة حصرية للضيوف",
+          "offer": "15% خصم",
+          "image": "/qitaf-partners/5c0d1cbfa60f32ad.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602673036823/swiss-belboutique.webp"
+        }
+      ],
+      "المأكولات والمشروبات": [
+        {
+          "name": "تطبيق CALO",
+          "description": "خدمات الاشتراك في الوجبات الصحية",
+          "offer": "15% خصم",
+          "image": "/qitaf-partners/a6495ffc1425b564.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602667570322/Artboard-1-copy-9.webp"
+        },
+        {
+          "name": "ديليفرو",
+          "description": "توصيل الطعام",
+          "offer": "الخصم",
+          "image": "/qitaf-partners/08ad7ea4484cdcc4.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602667571167/Artboard-1-copy-15.webp",
+          "offers": [
+            {
+              "title": "قسيمة بقيمة 2 د.ك",
+              "points": 50,
+              "terms": "يمكن الاستبدال مرة كل 30 يوماً، وكل قسيمة صالحة للاستخدام مرة واحدة. احصل على خصم 2 د.ك عند طلب بقيمة 5 د.ك على الأقل. العرض لمستخدمي ديليفرو الحاليين فقط، وأدخل رمز القسيمة عند الدفع."
+            },
+            { "title": "3 د.ك للمستخدم الجديد", "points": 20 }
+          ],
+          "merchantUrl": "https://deliveroo.com.kw/en/"
+        },
+        {
+          "name": "فابيانو",
+          "description": "مطاعم إيطالية",
+          "offer": "15% خصم",
+          "image": "/qitaf-partners/679094cfbeed784e.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602667680775/Vapiano.webp"
+        },
+        {
+          "name": "Diet boutique",
+          "description": "خدمات الاشتراك في الوجبات الصحية",
+          "offer": "15% خصم",
+          "image": "/qitaf-partners/79466023898d6044.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602669464702/diet-boutique.webp"
+        },
+        {
+          "name": "Macro",
+          "description": "خدمات الاشتراك في الوجبات الصحية",
+          "offer": "25% خصم",
+          "image": "/qitaf-partners/eee97b1e5074e576.png",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602669895354/thumbnail_marco_da679a6e4e.png"
+        },
+        {
+          "name": "Common eatery",
+          "description": "خدمات الاشتراك في الوجبات الصحية",
+          "offer": "15% خصم",
+          "image": "/qitaf-partners/10d8a13381b330c4.png",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602669895217/thumbnail_common_9a2b04f6cf.png"
+        },
+        {
+          "name": "Chicster",
+          "description": "مطعم دجاج مقلي حلال",
+          "offer": "10% خصم",
+          "image": "/qitaf-partners/fb42191e23f24e8f.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602672582619/chicster.webp"
+        },
+        {
+          "name": "Trovami",
+          "description": "الأكل الإيطالي التقليدي",
+          "offer": "20% خصم",
+          "image": "/qitaf-partners/fcb9240339fa4f02.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602672582704/trovami.webp"
+        },
+        {
+          "name": "shrimpy",
+          "description": "مطعم مأكولات بحرية",
+          "offer": "10% خصم",
+          "image": "/qitaf-partners/f1e71e60c25345a3.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602672582849/shrimpy.webp"
+        },
+        {
+          "name": "HBR",
+          "description": "مفهوم برغر سماش سريع",
+          "offer": "10% خصم",
+          "image": "/qitaf-partners/ea22518f59058822.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602672582924/hbr.webp"
+        },
+        {
+          "name": "GIA",
+          "description": "كافيه صحي بطابع متوسطي",
+          "offer": "10% خصم",
+          "image": "/qitaf-partners/794cf55ad4045793.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602672583087/gia.webp"
+        },
+        {
+          "name": "Circle",
+          "description": "البقالة وأكثر",
+          "offer": "الخصم",
+          "image": "/qitaf-partners/a42b1b20ac43adf4.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602672583196/circle.webp"
+        },
+        {
+          "name": "تشاينا جاردن",
+          "description": "أكلات صينية",
+          "offer": "10% خصم",
+          "image": "/qitaf-partners/b9def5c983f60ff2.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602673034737/ar-china-garden.webp"
+        },
+        {
+          "name": "1222 Lounge",
+          "description": "تجربة اجتماعية لاونج راقية",
+          "offer": "20% خصم",
+          "image": "/qitaf-partners/0302fe4958eb9606.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602673034080/1222-lounge.webp"
+        },
+        {
+          "name": "فرانكس",
+          "description": "سندويشات فيلي تشيز ستيك",
+          "offer": "10% خصم",
+          "image": "/qitaf-partners/293b865d479ae61c.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602673035981/franks.webp"
+        },
+        {
+          "name": "فارم براون",
+          "description": "دجاج مقلي مقرمش",
+          "offer": "15% خصم",
+          "image": "/qitaf-partners/0f67c44b4587cf85.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602673035553/farm-brown.webp"
+        },
+        {
+          "name": "ذا نودل بار",
+          "description": "أطباق نودلز آسيوية",
+          "offer": "15% خصم",
+          "image": "/qitaf-partners/c4cbf0782c2fb443.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602673035201/ar-noodle-bar1.webp"
+        },
+        {
+          "name": "طحينة",
+          "description": "لقيمات شرق أوسطية عصرية",
+          "offer": "15% خصم",
+          "image": "/qitaf-partners/57d12c0fc523b4df.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602673037101/tahina.webp"
+        },
+        {
+          "name": "كرك كافيتيريا",
+          "description": "مقهى شاي كرك",
+          "offer": "15% خصم",
+          "image": "/qitaf-partners/84767f01975c2a13.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602673036241/karak-cafetaria.webp"
+        },
+        {
+          "name": "20 Grams",
+          "description": "قهوة مختصة محضرة باحتراف",
+          "offer": "15% خصم",
+          "image": "/qitaf-partners/6b58fbb962d65cd2.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602673100564/20-grams.webp"
+        },
+        {
+          "name": "قهوة ايلي",
+          "description": "قهوة مميزة ومقهى راقٍ",
+          "offer": "15% خصم",
+          "image": "/qitaf-partners/02501a4e97bcf4f7.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602673106672/illy-web1.webp"
+        },
+        {
+          "name": "إمرجان سوتيش",
+          "description": "مطعم ومقهى تركي أصيل",
+          "offer": "15% خصم",
+          "image": "/qitaf-partners/9b210805b7db4c94.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602673107058/emirgan.webp"
+        },
+        {
+          "name": "دانش بيكري",
+          "description": "مخبوزات وقهوة ومعجنات طازجة",
+          "offer": "15% خصم",
+          "image": "/qitaf-partners/44c48bae7805e543.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602673107822/danish-bakery.webp"
+        },
+        {
+          "name": "دملوج بيكري",
+          "description": "استراحة وطعام وشيشة راقية",
+          "offer": "15% OFF",
+          "image": "/qitaf-partners/368bc5136fcd9a63.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602673108248/damlooj.webp"
+        },
+        {
+          "name": "هاجن داز",
+          "description": "حلويات وآيس كريم فاخر",
+          "offer": "15% خصم",
+          "image": "/qitaf-partners/d70dca17c8ad88c4.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602673107368/dazs.webp"
+        },
+        {
+          "name": "Keeta",
+          "description": "توصيل الطعام",
+          "offer": "",
+          "image": "/qitaf-partners/1fa4440d51ed6c5b.webp",
+          "sourceImage": "https://www.stc.com.kw/cdn/images/keeta_web_b3c50d6527.webp"
+        }
+      ],
+      "الخدمات الإلكترونية وأخرى": [
+        {
+          "name": "فلاورد",
+          "description": "الزهور والهدايا",
+          "offer": "15% خصم",
+          "image": "/qitaf-partners/677e4120da622e64.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602667570663/Artboard-1-copy-12.webp"
+        },
+        {
+          "name": "Maison Des Fleurs",
+          "description": "محل زهور وتنسيقات زهور فاخرة",
+          "offer": "10% خصم",
+          "image": "/qitaf-partners/71a2c9d051af8940.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602667565571/Artboard-1-copy-20.webp"
+        },
+        {
+          "name": "اورومو",
+          "description": "قهوة ومشروبات",
+          "offer": "20% خصم",
+          "image": "/qitaf-partners/4155ce499b466411.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602667565813/Artboard-1-copy-22.webp"
+        },
+        {
+          "name": "بت زون",
+          "description": "مستلزمات وخدمات الحيوانات الأليفة",
+          "offer": "10% خصم",
+          "image": "/qitaf-partners/b20e8e9aeceb0be0.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602667570484/Artboard-1-copy-10.webp"
+        },
+        {
+          "name": "Mawada",
+          "description": "الزهور والهدايا",
+          "offer": "15% خصم",
+          "image": "/qitaf-partners/b8854a0206e0c3f0.jpg",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602669082014/Mawada.jpg"
+        },
+        {
+          "name": "Mawqif",
+          "description": "خدمات مواقف السيارات",
+          "offer": "مواقف مجانية",
+          "image": "/qitaf-partners/41835adcd950034d.jpg",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602669081652/Mawqif.jpg"
+        },
+        {
+          "name": "WiBi",
+          "description": "الإلكترونيات والأجهزة الذكية",
+          "offer": "الخصم",
+          "image": "/qitaf-partners/28122aefa7d17ec1.png",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602669081434/wibi.png"
+        },
+        {
+          "name": "FK Auto",
+          "description": "قطع غيار السيارات",
+          "offer": "10% خصم",
+          "image": "/qitaf-partners/de736effb214565c.jpg",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602669081546/FK-Auto-Parts.jpg"
+        },
+        {
+          "name": "موتري",
+          "description": "منصة متكاملة لخدمات السيارات",
+          "offer": "10% خصم",
+          "image": "/qitaf-partners/7f94ed9dce33e8b4.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602673036515/motery.webp"
+        },
+        {
+          "name": "Ask Basma",
+          "description": "خدمات التأمين",
+          "offer": "15% خصم",
+          "image": "/qitaf-partners/5b8033fa59cb88a4.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602673035498/ask-basma.webp"
+        },
+        {
+          "name": "نون",
+          "description": "توصيل احتياجاتك اليومية",
+          "offer": "20% خصم",
+          "image": "/qitaf-partners/393bc867f8bdaa1b.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602673059982/noon-web.webp"
+        },
+        {
+          "name": "Tawseel",
+          "description": "توصيل سريع موثوق",
+          "offer": "10% خصم",
+          "image": "/qitaf-partners/e0325d866deddd6b.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602673060228/tawseel.webp"
+        },
+        {
+          "name": "Blink",
+          "description": "الألعاب والإلكترونيات",
+          "offer": "20% خصم",
+          "image": "/qitaf-partners/8c31cd0cd5ec990c.jpg",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602669081771/Blink.jpg"
+        },
+        {
+          "name": "Brands for Less",
+          "description": "الخدمات الإلكترونية",
+          "offer": "15% خصم",
+          "image": "/qitaf-partners/863a0841c082095b.webp",
+          "sourceImage": "https://www.stc.com.kw/cdn/images/brands_for_less_c81727688c.webp"
+        }
+      ],
+      "التسوق والتجزئة": [
+        {
+          "name": "شركة علي عبدالوهاب المطوع للأثاث",
+          "description": "أثاث وتجهيزات منزلية",
+          "offer": "5% خصم",
+          "image": "/qitaf-partners/a9c2bacaff648d48.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602667567096/Artboard-1-copy-30.webp"
+        },
+        {
+          "name": "FOOTLOCKER",
+          "description": "بيع الملابس والأحذية الرياضية",
+          "offer": "20% خصم",
+          "image": "/qitaf-partners/89416cadd58f788d.png",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602667565116/Footlocker-removebg-preview.png"
+        },
+        {
+          "name": "Intersport",
+          "description": "معدات وملابس رياضية",
+          "offer": "5% خصم",
+          "image": "/qitaf-partners/abd6ed16c1feb5ea.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602667566376/Artboard-1-copy-26.webp"
+        },
+        {
+          "name": "جست كلين",
+          "description": "سوق خدمات التنظيف",
+          "offer": "15% خصم",
+          "image": "/qitaf-partners/c86b531bee2545a6.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602667565453/Artboard-1-copy-19.webp"
+        },
+        {
+          "name": "JYSK",
+          "description": "أثاث وديكور منزلي",
+          "offer": "5% خصم",
+          "image": "/qitaf-partners/c78192ea1bff5d08.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602667566955/Artboard-1-copy-29.webp"
+        },
+        {
+          "name": "ليز-ي-بوي",
+          "description": "كراسي استرخاء وأثاث منزلي",
+          "offer": "5% خصم",
+          "image": "/qitaf-partners/a3fbd82fb5a0e4d2.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602667567238/Artboard-1-copy-31.webp"
+        },
+        {
+          "name": "NEWBALANCE",
+          "description": "بيع الملابس والأحذية الرياضية",
+          "offer": "5% خصم",
+          "image": "/qitaf-partners/dc1de3df3a12aa77.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602667782135/Partner-logo_New%20Balance-225x225.webp"
+        },
+        {
+          "name": "شي إن",
+          "description": "تجارة الأزياء عبر الإنترنت",
+          "offer": "20% خصم",
+          "image": "/qitaf-partners/764430da385af3cd.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602667565949/Artboard-1-copy-23.webp"
+        },
+        {
+          "name": "The Athletes Foot",
+          "description": "بيع الأحذية والملابس الرياضية",
+          "offer": "5% خصم",
+          "image": "/qitaf-partners/3bba6362a305a22c.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602667566619/Artboard-1-copy-27.webp"
+        },
+        {
+          "name": "FK Jewellers",
+          "description": "المجوهرات والساعات",
+          "offer": "",
+          "image": "/qitaf-partners/cf5d2e10e705e766.jpg",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602669082109/FK-Jewellers.jpg"
+        },
+        {
+          "name": "Centrepoint",
+          "description": "متجر متعدد العلامات التجارية",
+          "offer": "15% خصم",
+          "image": "/qitaf-partners/13e0cd224240d7b2.jpg",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602670909055/Centerpoint-ar.jpg"
+        },
+        {
+          "name": "Max",
+          "description": "متجر أزياء بأسعار مناسبة",
+          "offer": "15% خصم",
+          "image": "/qitaf-partners/3a6195bf4efbf941.jpg",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602670909707/Max-ar.jpg"
+        },
+        {
+          "name": "أثليتا",
+          "description": "علامة ملابس رياضية متميزة",
+          "offer": "15% خصم",
+          "image": "/qitaf-partners/f4644276539378c1.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602673266908/athleta.webp"
+        },
+        {
+          "name": "بانانا ريبابليك",
+          "description": "علامة أزياء عصرية راقية",
+          "offer": "15% خصم",
+          "image": "/qitaf-partners/01d6204216ebfd6a.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602673267071/banana-republic.webp"
+        },
+        {
+          "name": "سام إيدلمان",
+          "description": "علامة أحذية عصرية",
+          "offer": "15% خصم",
+          "image": "/qitaf-partners/7bc18d05625e64f5.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602673267442/sam.webp"
+        },
+        {
+          "name": "تريومف",
+          "description": "الملابس الداخلية واللانجري",
+          "offer": "15% خصم",
+          "image": "/qitaf-partners/fc8fe40839aacc0e.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602673267720/triumph.webp"
+        },
+        {
+          "name": "فالكي",
+          "description": "جوارب وملابس عالية الجودة",
+          "offer": "15% خصم",
+          "image": "/qitaf-partners/a86767042ab9743d.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602673268000/falke.webp"
+        },
+        {
+          "name": "دي كيه إن واي",
+          "description": "علامة أزياء عصرية",
+          "offer": "15% خصم",
+          "image": "/qitaf-partners/9751ab90a4dc9b48.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602673268300/dkny.webp"
+        },
+        {
+          "name": "كول هان",
+          "description": "أحذية وإكسسوارات راقية",
+          "offer": "15% خصم",
+          "image": "/qitaf-partners/b4ef3d73beea9f18.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602673268566/cole-haan.webp"
+        },
+        {
+          "name": "أولبيردز",
+          "description": "علامة أحذية مستدامة",
+          "offer": "15% خصم",
+          "image": "/qitaf-partners/205310e87209d519.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602673268852/all-birds.webp"
+        },
+        {
+          "name": "كومفورت زون",
+          "description": "حلول العناية بالبشرة",
+          "offer": "15% خصم",
+          "image": "/qitaf-partners/cbf52e3650e48f76.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602673269158/comfort-zone.webp"
+        }
+      ],
+      "الصحة والجمال": [
+        {
+          "name": "صيدليات المطوع",
+          "description": "صيدليات ورعاية صحية",
+          "offer": "5% خصم",
+          "image": "/qitaf-partners/1321203768466e4a.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602667779806/Partner-logo_pharma-225x225.webp"
+        },
+        {
+          "name": "أورنج ثيوري",
+          "description": "نوادي اللياقة والصحة",
+          "offer": "20% خصم",
+          "image": "/qitaf-partners/8d44dfeaed8c833e.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602667565691/Artboard-1-copy-21.webp"
+        },
+        {
+          "name": "Guinot Beauty Institute",
+          "description": "خدمات التجميل",
+          "offer": "20% خصم",
+          "image": "/qitaf-partners/072f43283a997960.jpg",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602670827910/Guinot.jpg"
+        },
+        {
+          "name": "Flare Fitness",
+          "description": "نوادي اللياقة والصحة",
+          "offer": "25% خصم",
+          "image": "/qitaf-partners/6975a7fd16dfa91f.jpg",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602670828859/Flare.jpg"
+        },
+        {
+          "name": "NOW Gym",
+          "description": "نوادي اللياقة والصحة",
+          "offer": "10% خصم",
+          "image": "/qitaf-partners/e17c4587d54748d2.jpg",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602670830074/nowgym.jpg"
+        },
+        {
+          "name": "Getcare",
+          "description": "منتجات العناية الشخصية والجمال",
+          "offer": "20% خصم",
+          "image": "/qitaf-partners/2d6ca76d0fdfc67a.png",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602670910169/getcare.png"
+        },
+        {
+          "name": "Arabia Insurance",
+          "description": "حلول تأمين شاملةوالجمال",
+          "offer": "10% خصم",
+          "image": "/qitaf-partners/f5d97326fa0f5e89.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602673230309/ar-arab-insurance1.webp"
+        },
+        {
+          "name": "صالون هيزل",
+          "description": "خدمات التجميل والعناية الصحية",
+          "offer": "",
+          "image": "/qitaf-partners/7c8ab9a4344f65ff.webp",
+          "sourceImage": "https://cws.stc.com.kw/sites/stckw/1602673935854/hazel-qitaf1.webp"
+        },
+        {
+          "name": "Nail it",
+          "description": "خدمات التجميل والعناية الصحية",
+          "offer": "15% خصم",
+          "image": "/qitaf-partners/2c09dde8ca1d03a4.webp",
+          "sourceImage": "https://www.stc.com.kw/cdn/images/nail_it_web_d32c821b5b.webp"
+        }
+      ]
+    }
+  }
+}

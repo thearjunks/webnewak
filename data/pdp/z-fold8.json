@@ -1,0 +1,45 @@
+{
+ "route": "/en/product/SMARTPHONE/z-fold8",
+ "name": "Galaxy Z Fold8",
+ "eyebrow": "Samsung · Just launched",
+ "tagline": "A new shape unfolds.",
+ "intro": "The wider, lighter Fold. A 7.6-inch screen that opens like a tablet, a 5.5-inch cover screen for everything on the go, and Galaxy AI built in.",
+ "campaign": {
+  "image": "/cdn/images/Samsung_Z_Fold_ultra8_and_Fold8_purple_background_1015_x_600_10_d9514a413c.avif",
+  "alt": "Galaxy Z Fold8 in Lavender, held in one hand"
+ },
+ "highlights": [
+  {"value": "7.6\"", "label": "Main screen, 120Hz"},
+  {"value": "50MP", "label": "Wide + Ultra Wide"},
+  {"value": "4,800 mAh", "label": "45W fast charging"},
+  {"value": "201 g", "label": "Lightest Fold yet"}
+ ],
+ "ram": {"256 GB": "12 GB RAM", "512 GB": "12 GB RAM", "1 TB": "16 GB RAM"},
+ "features": [
+  {"icon": "shape", "title": "A wider, pocket-friendly shape", "text": "Shorter and wider than earlier Folds, so it sits naturally in your hand and your pocket, folded or open."},
+  {"icon": "screen", "title": "Two screens, one flow", "text": "A 7.6-inch 4:3 main screen for split-screen work, video and games, plus a 5.5-inch cover screen. Both 120Hz and up to 2,600 nits."},
+  {"icon": "ai", "title": "Galaxy AI, on a bigger canvas", "text": "Live translation, note and content summaries, photo editing and message drafting, made for the large screen."},
+  {"icon": "camera", "title": "Pro-grade dual camera", "text": "50MP wide and 50MP ultra-wide lenses, with a front camera on each screen for selfies and video calls."},
+  {"icon": "battery", "title": "Power for the whole day", "text": "4,800 mAh battery with up to 26 hours of video playback, 45W wired, wireless and reverse wireless charging."},
+  {"icon": "shield", "title": "Built tougher, made lighter", "text": "At 201 g it's the lightest Fold yet, with a titanium layer behind the display and IP48 water resistance."}
+ ],
+ "specGroups": [
+  {"title": "Display", "rows": [["Main screen", "7.6\" foldable, 2448 × 1848, 4:3, 120Hz"], ["Cover screen", "5.5\", 1972 × 1248, 120Hz"], ["Peak brightness", "Up to 2,600 nits"]]},
+  {"title": "Performance", "rows": [["Processor", "Snapdragon 8 Elite Gen 5 for Galaxy (3 nm)"], ["Memory", "12 GB RAM (16 GB with 1 TB)"], ["Storage", "256 GB, 512 GB or 1 TB"], ["Software", "Android 17 with One UI 9"]]},
+  {"title": "Camera", "rows": [["Rear", "50MP wide + 50MP ultra-wide"], ["Front", "10MP, on both screens"]]},
+  {"title": "Battery & charging", "rows": [["Battery", "4,800 mAh"], ["Wired charging", "45W (charger sold separately)"], ["Wireless", "Wireless and reverse wireless charging"]]},
+  {"title": "Design", "rows": [["Folded", "123.9 × 81.9 × 9.7 mm"], ["Unfolded", "123.9 × 161.4 × 4.5 mm"], ["Weight", "201 g"], ["Water resistance", "IP48"], ["Colours", "Lavender, Graphite, Cream"]]},
+  {"title": "Connectivity", "rows": [["Network", "5G (5G Advanced ready on Always ON plans)"]]}
+ ],
+ "sources": [
+  {"label": "Samsung: Galaxy Z Fold8 key specs", "url": "https://www.samsung.com/au/mobile/buying-guide/galaxy-z-fold8-features-specs/"}
+ ],
+ "faqs": [
+  {"q": "What do I get with an Always ON plan?", "a": "Each plan lists its local minutes, internet, SMS and roaming data. Every Always ON plan bought with the Fold8 also includes stc TV, OSN+, Viu and Anghami at no extra cost."},
+  {"q": "What is zeed?", "a": "zeed lets you buy the Fold8 on 0% instalments over 12, 24 or 36 months, added to your existing stc line, without changing your plan."},
+  {"q": "Do I pay anything today?", "a": "With a plan or zeed you pay monthly. An advance payment of monthly bills may apply at checkout. If you pay in full, it's KD 579 once."},
+  {"q": "How do I get my phone?", "a": "Choose home delivery or pickup from an stc store at checkout, then follow every step on the order tracking page."},
+  {"q": "What do I need to order?", "a": "Your Civil ID. Existing stc customers can sign in with their mobile number and a one-time code to check out faster."},
+  {"q": "Can I change my choice later?", "a": "Yes. Everything you pick here is carried to the cart, where you can still change the colour, storage, plan or term before you pay."}
+ ]
+}

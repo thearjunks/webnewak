@@ -1,0 +1,7 @@
+.banner-wrapper { width: 100%; margin: 0px auto; box-sizing: border-box; border-radius: 20px; box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 15px; }
+.banner { position: relative; overflow: hidden; border-radius: 20px; }
+.banner picture img { width: 100%; height: auto; display: block; border-radius: 20px; transition: transform 0.3s; }
+.banner a:hover picture img { transform: scale(1.02); }
+@media (max-width: 768px) {
+  .banner picture img { border-radius: 20px 20px 0px 0px; }
+}

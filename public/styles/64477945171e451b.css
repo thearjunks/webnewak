@@ -1,0 +1,66 @@
+.StcB2cEstoreBanner-module-scss-module__TD7LTG__buttonContainer { border-radius: 4px 0px 0px; margin-top: 20px; margin-bottom: 20px; }
+.StcB2cEstoreBanner-module-scss-module__TD7LTG__primaryButton { width: auto !important; }
+.StcB2cEstoreBanner-module-scss-module__TD7LTG__container { font-family: var(--font-stcforward),roboto,arial,sans-serif; text-align: left; border: 1px solid rgb(221, 224, 226); border-radius: 15px; flex-direction: row; align-items: center; gap: 0px; margin-top: 45px; display: flex; height: 400px !important; }
+html[dir="rtl"] .StcB2cEstoreBanner-module-scss-module__TD7LTG__container { text-align: right; }
+.StcB2cEstoreBanner-module-scss-module__TD7LTG__container { padding: 0px 0px 60px 76px; }
+html[dir="rtl"] .StcB2cEstoreBanner-module-scss-module__TD7LTG__container { padding: 0px 76px 60px 0px; }
+@media only screen and (max-width: 768px) {
+  .StcB2cEstoreBanner-module-scss-module__TD7LTG__container { padding: 0px 15px 60px; height: 350px !important; }
+  html[dir="rtl"] .StcB2cEstoreBanner-module-scss-module__TD7LTG__container { padding: 0px 15px 60px; }
+}
+@media (max-width: 767px) {
+  .StcB2cEstoreBanner-module-scss-module__TD7LTG__container { margin-top: 20px; }
+}
+@media (min-width: 768px) and (max-width: 1199px) {
+  .StcB2cEstoreBanner-module-scss-module__TD7LTG__container { margin-top: 20px; }
+}
+.StcB2cEstoreBanner-module-scss-module__TD7LTG__eStoreBannerContainer { margin-top: 0px; }
+@media (max-width: 767px) {
+  .StcB2cEstoreBanner-module-scss-module__TD7LTG__eStoreBannerContainer { margin-top: 20px; padding: 15px; height: 200px !important; }
+}
+@media (min-width: 768px) and (max-width: 1199px) {
+  .StcB2cEstoreBanner-module-scss-module__TD7LTG__eStoreBannerContainer { margin-top: 20px; padding: 15px; height: 200px !important; }
+}
+@media (max-width: 767px) {
+  .StcB2cEstoreBanner-module-scss-module__TD7LTG__eStoreBannerPaddingSection { padding: 0px !important; }
+}
+@media (min-width: 768px) and (max-width: 1199px) {
+  .StcB2cEstoreBanner-module-scss-module__TD7LTG__eStoreBannerPaddingSection { padding: 0px !important; }
+}
+.StcB2cEstoreBanner-module-scss-module__TD7LTG__timer { font-family: var(--font-stcforward),roboto,arial,sans-serif; text-align: left; color: rgb(255, 55, 94); font-size: 24px; font-weight: 500; line-height: 32px; }
+@media only screen and (max-width: 768px) {
+  .StcB2cEstoreBanner-module-scss-module__TD7LTG__timer { height: 25px; }
+}
+.StcB2cEstoreBanner-module-scss-module__TD7LTG__timerText { font-family: var(--font-stcforward),roboto,arial,sans-serif; letter-spacing: 1px; text-align: left; color: rgb(29, 37, 45); font-size: 10px; font-weight: 400; line-height: 13.04px; }
+.StcB2cEstoreBanner-module-scss-module__TD7LTG__smallTitle { font-family: var(--font-stcforward),roboto,arial,sans-serif; letter-spacing: 0.5px; color: rgb(142, 154, 160); font-size: 16px; font-weight: 500; line-height: 22px; }
+@media only screen and (max-width: 768px) {
+  .StcB2cEstoreBanner-module-scss-module__TD7LTG__smallTitle { font-family: var(--font-stcforward),roboto,arial,sans-serif; letter-spacing: 0.5px; text-align: left; font-size: 12px; font-weight: 500; line-height: 19px; }
+}
+.StcB2cEstoreBanner-module-scss-module__TD7LTG__title { font-family: var(--font-stcforward),roboto,arial,sans-serif; padding-top: 20px; font-size: 38px; font-weight: 500; line-height: 48px; }
+@media only screen and (max-width: 768px) {
+  .StcB2cEstoreBanner-module-scss-module__TD7LTG__title { font-family: var(--font-stcforward),roboto,arial,sans-serif; letter-spacing: 0.5px; font-size: 19px; font-weight: 700; line-height: 30px; }
+}
+.StcB2cEstoreBanner-module-scss-module__TD7LTG__subtitle { font-family: var(--font-stcforward),roboto,arial,sans-serif; letter-spacing: 0.5px; padding-top: 20px; font-size: 19px; font-weight: 400; line-height: 30px; }
+@media only screen and (max-width: 768px) {
+  .StcB2cEstoreBanner-module-scss-module__TD7LTG__subtitle { font-family: var(--font-stcforward),roboto,arial,sans-serif; letter-spacing: 0.5px; text-align: left; font-size: 14px; font-weight: 400; line-height: 22px; }
+}
+.StcB2cEstoreBanner-module-scss-module__TD7LTG__headingSection { gap: 5px; width: 613px; padding: 40px 0px; }
+@media only screen and (max-width: 768px) {
+  .StcB2cEstoreBanner-module-scss-module__TD7LTG__headingSection { padding-right: 0px; }
+}
+@media (max-width: 767px) {
+  .StcB2cEstoreBanner-module-scss-module__TD7LTG__headingSection { width: auto; }
+}
+@media (min-width: 768px) and (max-width: 1199px) {
+  .StcB2cEstoreBanner-module-scss-module__TD7LTG__headingSection { width: auto; }
+}
+.StcB2cEstoreBanner-module-scss-module__TD7LTG__wrapper_1350 { width: 100%; max-width: 1350px; margin: 0px auto 90px !important; }
+@media only screen and (max-width: 1370px) {
+  .StcB2cEstoreBanner-module-scss-module__TD7LTG__wrapper_1350 { width: 96.5% !important; max-width: 100% !important; margin: 0px 20px 70px !important; }
+}
+@media only screen and (max-width: 768px) {
+  .StcB2cEstoreBanner-module-scss-module__TD7LTG__wrapper_1350 { width: 90% !important; max-width: 100% !important; margin: 0px 20px 40px !important; }
+}
+@media only screen and (min-width: 820px) and (max-width: 1180px) {
+  .StcB2cEstoreBanner-module-scss-module__TD7LTG__wrapper_1350 { width: 93% !important; max-width: 100% !important; margin: 0px 20px 50px !important; }
+}

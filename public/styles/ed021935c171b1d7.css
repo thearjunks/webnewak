@@ -1,0 +1,36 @@
+.StcCwsSuggestions-styles__shop-container___2Vv4J { margin: 0px auto; padding: 0px 20px; }
+@media (min-width: 768px) {
+  .StcCwsSuggestions-styles__shop-container___2Vv4J { max-width: 585px; }
+}
+@media (min-width: 992px) {
+  .StcCwsSuggestions-styles__shop-container___2Vv4J { max-width: 800px; }
+}
+@media (min-width: 1200px) {
+  .StcCwsSuggestions-styles__shop-container___2Vv4J { max-width: 870px; }
+}
+.StcCwsSuggestions-styles__columnLayoutWrapper___2lj-z { justify-content: center; display: flex; gap: 40px; }
+@media (max-width: 767px) {
+  .StcCwsSuggestions-styles__columnLayoutWrapper___2lj-z { display: inherit; }
+}
+.StcCwsSuggestions-styles__columnSectionWrapper___2AkOi { display: flex; padding: 0px 30px; }
+@media (max-width: 767px) {
+  .StcCwsSuggestions-styles__columnSectionWrapper___2AkOi { display: block; }
+}
+.StcCwsSuggestions-styles__columnLeftSectionWidth___15F3k { flex: 1 1 0%; }
+@media (max-width: 767px) {
+  .StcCwsSuggestions-styles__columnLeftSectionWidth___15F3k { display: block; }
+}
+.StcCwsSuggestions-styles__columnRightSectionWidth___2UD46 { flex: 0 0 400px; }
+@media (max-width: 767px) {
+  .StcCwsSuggestions-styles__columnRightSectionWidth___2UD46 { display: block; }
+}
+.StcCwsSuggestions-styles__columnLayoutLeftContainer___1Zc9a { width: 50%; display: inline-block; vertical-align: top; position: sticky; top: 10%; margin: 30px 0px; }
+@media (max-width: 767px) {
+  .StcCwsSuggestions-styles__columnLayoutLeftContainer___1Zc9a { width: auto; display: unset; vertical-align: unset; position: unset; top: unset; }
+}
+.StcCwsSuggestions-styles__columnLayoutRightContainer___2NzVJ { display: inline-block; margin: 30px 0px; }
+@media (max-width: 767px) {
+  .StcCwsSuggestions-styles__columnLayoutRightContainer___2NzVJ { display: unset; width: auto; }
+}
+.StcCwsSuggestions-styles__root___3i7Aw { background-color: rgb(255, 255, 255); border: 1px solid rgb(221, 224, 226); padding-left: 20px; width: 100%; list-style: none; margin-left: 0px; margin-right: 0px; max-height: 360px; overflow-y: auto; }
+.StcCwsSuggestions-styles__item___aaXw_:last-child { border-width: medium; border-style: none; border-color: currentcolor; border-image: none; }

@@ -1,0 +1,38 @@
+.StcSeparator-styles__shop-container___6NHh- { margin: 0px auto; padding: 0px 20px; }
+@media (min-width: 768px) {
+  .StcSeparator-styles__shop-container___6NHh- { max-width: 585px; }
+}
+@media (min-width: 992px) {
+  .StcSeparator-styles__shop-container___6NHh- { max-width: 800px; }
+}
+@media (min-width: 1200px) {
+  .StcSeparator-styles__shop-container___6NHh- { max-width: 870px; }
+}
+.StcSeparator-styles__columnLayoutWrapper___11nQk { justify-content: center; display: flex; gap: 40px; }
+@media (max-width: 767px) {
+  .StcSeparator-styles__columnLayoutWrapper___11nQk { display: inherit; }
+}
+.StcSeparator-styles__columnSectionWrapper___3BcqM { display: flex; padding: 0px 30px; }
+@media (max-width: 767px) {
+  .StcSeparator-styles__columnSectionWrapper___3BcqM { display: block; }
+}
+.StcSeparator-styles__columnLeftSectionWidth___1O7Lg { flex: 1 1 0%; }
+@media (max-width: 767px) {
+  .StcSeparator-styles__columnLeftSectionWidth___1O7Lg { display: block; }
+}
+.StcSeparator-styles__columnRightSectionWidth___2QMxq { flex: 0 0 400px; }
+@media (max-width: 767px) {
+  .StcSeparator-styles__columnRightSectionWidth___2QMxq { display: block; }
+}
+.StcSeparator-styles__columnLayoutLeftContainer___v2j8A { width: 50%; display: inline-block; vertical-align: top; position: sticky; top: 10%; margin: 30px 0px; }
+@media (max-width: 767px) {
+  .StcSeparator-styles__columnLayoutLeftContainer___v2j8A { width: auto; display: unset; vertical-align: unset; position: unset; top: unset; }
+}
+.StcSeparator-styles__columnLayoutRightContainer___2u6Ps { display: inline-block; margin: 30px 0px; }
+@media (max-width: 767px) {
+  .StcSeparator-styles__columnLayoutRightContainer___2u6Ps { display: unset; width: auto; }
+}
+.StcSeparator-styles__separator___2Q7wT { background-color: rgb(221, 224, 226); margin: 0px 0px 0px 20px; }
+html[dir="rtl"] .StcSeparator-styles__separator___2Q7wT { margin: 0px 20px 0px 0px; }
+.StcSeparator-styles__full___1m0Oy { margin: 0px; }
+html[dir="rtl"] .StcSeparator-styles__full___1m0Oy { margin: 0px; }

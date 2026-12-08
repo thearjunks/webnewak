@@ -1,0 +1,29 @@
+{
+  "title": "شركاء حصريين",
+  "lang": "ar",
+  "dir": "rtl",
+  "htmlClass": "",
+  "header": "",
+  "footer": "",
+  "mainClass": "",
+  "wrapperClass": "",
+  "sections": [],
+  "cssPaths": [],
+  "actionLinks": [],
+  "gnl": null,
+  "legacyNav": null,
+  "youthExperience": {
+    "kind": "partners",
+    "title": "شركاء حصريين",
+    "description": "تشاركنا مع عدد من اشهر العلامات التجارية لتتمكن من الانطلاق بأسلوب حياتك أبعد. اكتشف هنا المزايا الحصرية المقدمة لك من شركائنا.\r\n",
+    "hero": {
+      "mobile": "/media/youth/mobile/Youth-Partners-carousal-FSb--040724-06.webp",
+      "desktop": "/media/youth/desktop/Youth-Partners-carousal-FSb--040724-02.webp",
+      "tablet": "/media/youth/tablet/Youth-Partners-carousal-FSb--040724-08.webp"
+    },
+    "video": {
+      "title": "شلون تحصل على خصومات الشركاء لباقات youth",
+      "src": "https://www.youtube.com/embed/-2rqtbLcr9A?si=HwuktN5uLDmwB9qw"
+    }
+  }
+}

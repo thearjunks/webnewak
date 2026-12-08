@@ -1,0 +1,37 @@
+.StcB2cExpandQuestion-styles__shop-container___Dus-D { margin: 0px auto; padding: 0px 20px; }
+@media (min-width: 768px) {
+  .StcB2cExpandQuestion-styles__shop-container___Dus-D { max-width: 585px; }
+}
+@media (min-width: 992px) {
+  .StcB2cExpandQuestion-styles__shop-container___Dus-D { max-width: 800px; }
+}
+@media (min-width: 1200px) {
+  .StcB2cExpandQuestion-styles__shop-container___Dus-D { max-width: 870px; }
+}
+.StcB2cExpandQuestion-styles__columnLayoutWrapper___2rTvP { justify-content: center; display: flex; gap: 40px; }
+@media (max-width: 767px) {
+  .StcB2cExpandQuestion-styles__columnLayoutWrapper___2rTvP { display: inherit; }
+}
+.StcB2cExpandQuestion-styles__columnSectionWrapper___gcIsG { display: flex; padding: 0px 30px; }
+@media (max-width: 767px) {
+  .StcB2cExpandQuestion-styles__columnSectionWrapper___gcIsG { display: block; }
+}
+.StcB2cExpandQuestion-styles__columnLeftSectionWidth___3to69 { flex: 1 1 0%; }
+@media (max-width: 767px) {
+  .StcB2cExpandQuestion-styles__columnLeftSectionWidth___3to69 { display: block; }
+}
+.StcB2cExpandQuestion-styles__columnRightSectionWidth___1IGfR { flex: 0 0 400px; }
+@media (max-width: 767px) {
+  .StcB2cExpandQuestion-styles__columnRightSectionWidth___1IGfR { display: block; }
+}
+.StcB2cExpandQuestion-styles__columnLayoutLeftContainer___1Z1cz { width: 50%; display: inline-block; vertical-align: top; position: sticky; top: 10%; margin: 30px 0px; }
+@media (max-width: 767px) {
+  .StcB2cExpandQuestion-styles__columnLayoutLeftContainer___1Z1cz { width: auto; display: unset; vertical-align: unset; position: unset; top: unset; }
+}
+.StcB2cExpandQuestion-styles__columnLayoutRightContainer___2ErIK { display: inline-block; margin: 30px 0px; }
+@media (max-width: 767px) {
+  .StcB2cExpandQuestion-styles__columnLayoutRightContainer___2ErIK { display: unset; width: auto; }
+}
+.StcB2cExpandQuestion-styles__stcAccordianView___VbKpn { border: 1px solid rgb(221, 224, 226); border-radius: 5px; padding: 20px; margin: 15px 0px; }
+.StcB2cExpandQuestion-styles__stcAccordianContent___3bHhT > p { padding-top: 20px; font-weight: 400; font-size: 14px; line-height: 24px; }
+.StcB2cExpandQuestion-styles__questionTitle___VzETS { font-weight: 500; font-size: 14px; line-height: 22px; }

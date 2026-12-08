@@ -1,0 +1,18 @@
+const task=await taskSpace(24),page=task.page("p2");
+await page.click('loc=role:button[name="Answer feedback"]',{label:"Check saved answer feedback"});
+await page.waitForSelector('.ak-admin-review-list article',{state:"visible"});
+console.log({feedbackVisible:await page.evaluate(()=>Boolean(document.querySelector('.ak-admin-review-list article')))});
+await page.click('loc=role:button[name="Customer requests"]',{label:"Complete synthetic UI request"});
+await page.click('tbody tr:first-child button',{label:"Open synthetic UI ticket"});
+await page.waitForFunction(()=>document.querySelector('#ak-ticket-title')?.textContent==="AK-2026-000002");
+await page.selectOption('.ak-admin-ticket-fields select >> nth=0',{label:"Closed"});
+await page.click('loc=role:button[name="Save changes"]',{label:"Close completed UI verification"});
+await page.waitForFunction(()=>!document.querySelector('[role="dialog"]')&&[...document.querySelectorAll('.ak-admin-status')].every(el=>el.textContent==="Closed"));
+await page.click('loc=role:button[name="العربية"]',{label:"Verify Arabic RTL dashboard"});
+await page.waitForFunction(()=>document.documentElement.lang==="ar"&&document.documentElement.dir==="rtl");
+console.log({arabic:await page.evaluate(()=>({lang:document.documentElement.lang,dir:document.documentElement.dir,overflow:document.documentElement.scrollWidth>innerWidth,closed:[...document.querySelectorAll('.ak-admin-status')].every(el=>el.textContent==="مغلق")}))});
+await page.click('loc=role:button[name="English"]',{label:"Restore English support dashboard"});
+await page.screenshot({path:"D:/Codex/stc website clone/artifacts/ak-redesign/admin-support-desktop.png"});
+await page.click('loc=role:button[name="Sign out"]',{label:"Secure support workspace session"});
+await page.waitForSelector('input[name="username"]',{state:"visible"});
+console.log({adminBrowserQA:"passed",syntheticTickets:"both Closed",loggedOut:true});

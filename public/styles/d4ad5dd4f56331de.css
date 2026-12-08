@@ -1,0 +1,39 @@
+.StcCwsBreadcrumbs-styles__shop-container___1ZNHj { margin: 0px auto; padding: 0px 20px; }
+@media (min-width: 768px) {
+  .StcCwsBreadcrumbs-styles__shop-container___1ZNHj { max-width: 585px; }
+}
+@media (min-width: 992px) {
+  .StcCwsBreadcrumbs-styles__shop-container___1ZNHj { max-width: 800px; }
+}
+@media (min-width: 1200px) {
+  .StcCwsBreadcrumbs-styles__shop-container___1ZNHj { max-width: 870px; }
+}
+.StcCwsBreadcrumbs-styles__columnLayoutWrapper___3ZiJI { justify-content: center; display: flex; gap: 40px; }
+@media (max-width: 767px) {
+  .StcCwsBreadcrumbs-styles__columnLayoutWrapper___3ZiJI { display: inherit; }
+}
+.StcCwsBreadcrumbs-styles__columnSectionWrapper___1i8OM { display: flex; padding: 0px 30px; }
+@media (max-width: 767px) {
+  .StcCwsBreadcrumbs-styles__columnSectionWrapper___1i8OM { display: block; }
+}
+.StcCwsBreadcrumbs-styles__columnLeftSectionWidth___1M78s { flex: 1 1 0%; }
+@media (max-width: 767px) {
+  .StcCwsBreadcrumbs-styles__columnLeftSectionWidth___1M78s { display: block; }
+}
+.StcCwsBreadcrumbs-styles__columnRightSectionWidth___39hyp { flex: 0 0 400px; }
+@media (max-width: 767px) {
+  .StcCwsBreadcrumbs-styles__columnRightSectionWidth___39hyp { display: block; }
+}
+.StcCwsBreadcrumbs-styles__columnLayoutLeftContainer___DETgx { width: 50%; display: inline-block; vertical-align: top; position: sticky; top: 10%; margin: 30px 0px; }
+@media (max-width: 767px) {
+  .StcCwsBreadcrumbs-styles__columnLayoutLeftContainer___DETgx { width: auto; display: unset; vertical-align: unset; position: unset; top: unset; }
+}
+.StcCwsBreadcrumbs-styles__columnLayoutRightContainer___3cBJg { display: inline-block; margin: 30px 0px; }
+@media (max-width: 767px) {
+  .StcCwsBreadcrumbs-styles__columnLayoutRightContainer___3cBJg { display: unset; width: auto; }
+}
+.StcCwsBreadcrumbs-styles__wrapper___2ve9e { padding: 17px 20px; display: flex; flex-wrap: wrap; }
+.StcCwsBreadcrumbs-styles__linkWrapper___2bIeL { display: flex; }
+.StcCwsBreadcrumbs-styles__iconWrapper___lrILT { display: flex; align-items: center; margin-left: 5px; margin-right: 5px; }
+.StcCwsBreadcrumbs-styles__iconWrapper___lrILT .StcCwsBreadcrumbs-styles__icon___2uMpK { color: rgb(142, 154, 160); width: 12px; height: 12px; transform: unset; }
+html[dir="rtl"] .StcCwsBreadcrumbs-styles__iconWrapper___lrILT .StcCwsBreadcrumbs-styles__icon___2uMpK { transform: rotate(180deg); }

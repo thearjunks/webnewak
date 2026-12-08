@@ -1,0 +1,28 @@
+.StcCategoryCard-module-scss-module__eWLySa__wrapper { background: rgb(255, 255, 255); border: 1px solid rgb(221, 224, 226); border-radius: 15px; width: 213px; display: flex; overflow: hidden; height: 213px !important; }
+@media (max-width: 767px) {
+  .StcCategoryCard-module-scss-module__eWLySa__wrapper { width: 145px !important; height: 145px !important; }
+}
+@media (min-width: 768px) and (max-width: 1199px) {
+  .StcCategoryCard-module-scss-module__eWLySa__wrapper { width: 145px !important; height: 145px !important; }
+}
+.StcCategoryCard-module-scss-module__eWLySa__wrapper:hover { border-radius: 15px; box-shadow: rgba(0, 0, 0, 0.24) 1px 2px 4px; }
+.StcCategoryCard-module-scss-module__eWLySa__bgImage { background-repeat: no-repeat; background-size: 101% 101%; width: 100%; height: 100%; bottom: 0px; right: 0px; }
+.StcCategoryCard-module-scss-module__eWLySa__heading { color: rgb(29, 37, 45); text-align: left; font-size: 24px; font-weight: 500; line-height: 32px; }
+html[dir="rtl"] .StcCategoryCard-module-scss-module__eWLySa__heading { text-align: right; }
+@media only screen and (max-width: 1200px) {
+  .StcCategoryCard-module-scss-module__eWLySa__heading { font-size: 16px; line-height: 22px; }
+}
+.StcCategoryCard-module-scss-module__eWLySa__subHeading { color: rgb(29, 37, 45); letter-spacing: 0.5px; font-size: 16px; font-weight: 400; line-height: 22px; }
+html[dir="rtl"] .StcCategoryCard-module-scss-module__eWLySa__subHeading { letter-spacing: 0px; }
+.StcCategoryCard-module-scss-module__eWLySa__subHeading { text-align: left; }
+html[dir="rtl"] .StcCategoryCard-module-scss-module__eWLySa__subHeading { text-align: right; }
+@media only screen and (max-width: 768px) {
+  .StcCategoryCard-module-scss-module__eWLySa__subHeading { letter-spacing: 0.5px; font-size: 12px; font-weight: 400; line-height: 19px; }
+  html[dir="rtl"] .StcCategoryCard-module-scss-module__eWLySa__subHeading { letter-spacing: 0px; }
+}
+.StcCategoryCard-module-scss-module__eWLySa__iconCollection { border-radius: 27px; flex-direction: row; gap: 2px; display: flex; }
+.StcCategoryCard-module-scss-module__eWLySa__linkWrapper { flex-direction: column; gap: 8px; padding: 20px 20px 0px; display: flex; }
+@media (max-width: 767px) {
+  .StcCategoryCard-module-scss-module__eWLySa__linkWrapper { padding: 20px 12px 0px; }
+}
+.StcCategoryCard-module-scss-module__eWLySa__iconWrapper { width: 25px; height: 25px; }

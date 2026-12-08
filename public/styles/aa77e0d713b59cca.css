@@ -1,0 +1,27 @@
+:root { --primary-color: #4f008c; --highlight-color: #ff375e; --text-color: #1D252D; --box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); }
+.plans-container { display: flex; gap: 1rem; justify-content: left; flex-wrap: wrap; margin-top: 1rem; margin-bottom: 2rem; }
+.plan-card { background: rgb(255, 255, 255); border: 2px solid var(--primary-color); box-shadow: var(--box-shadow); flex: 1 1 300px; max-width: 450px; padding: 1rem; display: flex; flex-direction: column; transition: transform 0.3s; position: relative; border-radius: 15px !important; }
+.plan-card:hover { transform: translateY(-5px); }
+.label { background: var(--primary-color); color: rgb(255, 255, 255); border-radius: 999px; padding: 0.2rem 0.8rem; font-size: 0.75rem; margin-bottom: 1rem; display: inline-block; }
+.plan-title { font-size: 1.2rem; font-weight: 600; margin-bottom: 0.5rem; }
+.plan-description { font-size: 0.9rem; color: rgb(102, 102, 102); margin-bottom: 1rem; }
+.plan-table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+.plan-table tr { height: 40px; }
+.plan-table td, .plan-table th { padding: 0.4rem 0.6rem; text-align: left; }
+.plan-table th { font-weight: 600; font-size: 14px; color: var(--primary-color); width: 35%; }
+.icon { margin-right: 0.4rem; color: var(--primary-color); width: 18px; }
+.cta-button { margin-top: auto; color: rgb(255, 255, 255); border-width: medium; border-style: none; border-color: currentcolor; border-image: none; border-radius: 8px; padding: 0.6rem 1.5rem; font-weight: 500; cursor: pointer; background: rgb(255, 55, 94); text-align: center; }
+.view-more-checkbox { display: none; }
+.view-more-label { color: var(--highlight-color); cursor: pointer; text-decoration: underline; font-size: 0.85rem; }
+.dropdown-content { display: none; padding-top: 0.5rem; }
+.view-more-checkbox:checked + .dropdown-content { display: block; }
+.sub-table { width: 100%; background: rgb(244, 244, 244); border-radius: 8px; margin-top: 0.5rem; border-collapse: collapse; }
+.sub-table td, .sub-table th { font-size: 0.85rem; padding: 0.4rem 0.6rem; text-align: left; border: 1px solid rgb(221, 221, 221); }
+.sub-table th { background: rgb(255, 255, 255); color: rgb(51, 51, 51); font-weight: 600; }
+.sub-table thead th { background: var(--primary-color); color: rgb(255, 255, 255); text-align: center; }
+@media (max-width: 768px) {
+  .plans-container { flex-direction: column; align-items: center; }
+}
+.td-one { font-size: 14px; }
+.plan-table-2 { margin-top: 1rem; }
+.plan-table-3 { margin-top: 2rem; }

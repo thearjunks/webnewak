@@ -1,0 +1,44 @@
+.StcCwsCarouselHero-styles__shop-container___1H9YT { margin: 0px auto; padding: 0px 20px; }
+@media (min-width: 768px) {
+  .StcCwsCarouselHero-styles__shop-container___1H9YT { max-width: 585px; }
+}
+@media (min-width: 992px) {
+  .StcCwsCarouselHero-styles__shop-container___1H9YT { max-width: 800px; }
+}
+@media (min-width: 1200px) {
+  .StcCwsCarouselHero-styles__shop-container___1H9YT { max-width: 870px; }
+}
+.StcCwsCarouselHero-styles__columnLayoutWrapper___3mka9 { justify-content: center; display: flex; gap: 40px; }
+@media (max-width: 767px) {
+  .StcCwsCarouselHero-styles__columnLayoutWrapper___3mka9 { display: inherit; }
+}
+.StcCwsCarouselHero-styles__columnSectionWrapper___321Ge { display: flex; padding: 0px 30px; }
+@media (max-width: 767px) {
+  .StcCwsCarouselHero-styles__columnSectionWrapper___321Ge { display: block; }
+}
+.StcCwsCarouselHero-styles__columnLeftSectionWidth___IBGjj { flex: 1 1 0%; }
+@media (max-width: 767px) {
+  .StcCwsCarouselHero-styles__columnLeftSectionWidth___IBGjj { display: block; }
+}
+.StcCwsCarouselHero-styles__columnRightSectionWidth___3nd_Y { flex: 0 0 400px; }
+@media (max-width: 767px) {
+  .StcCwsCarouselHero-styles__columnRightSectionWidth___3nd_Y { display: block; }
+}
+.StcCwsCarouselHero-styles__columnLayoutLeftContainer___2JqEO { width: 50%; display: inline-block; vertical-align: top; position: sticky; top: 10%; margin: 30px 0px; }
+@media (max-width: 767px) {
+  .StcCwsCarouselHero-styles__columnLayoutLeftContainer___2JqEO { width: auto; display: unset; vertical-align: unset; position: unset; top: unset; }
+}
+.StcCwsCarouselHero-styles__columnLayoutRightContainer___SflJp { display: inline-block; margin: 30px 0px; }
+@media (max-width: 767px) {
+  .StcCwsCarouselHero-styles__columnLayoutRightContainer___SflJp { display: unset; width: auto; }
+}
+@media (min-width: 768px) {
+  .StcCwsCarouselHero-styles__heroContainer___zGQkg { padding-bottom: 45px; }
+}
+@media only screen and (min-width: 768px) and (min-width: 1200px) {
+  .StcCwsCarouselHero-styles__heroContainer___zGQkg { padding-bottom: 25px; }
+}
+@media (min-width: 768px) {
+  .StcCwsCarouselHero-styles__bannerContainer___KHtk6 { padding-bottom: 0px; }
+}
+.StcCwsCarouselHero-styles__handleOverflow___136lT { overflow: hidden; }

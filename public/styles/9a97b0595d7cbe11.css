@@ -1,0 +1,51 @@
+.padd-uniq-panel { scroll-margin-top: 50vh; }
+.padd-uniq-panel:target { outline: 0px; display: block !important; }
+.padd-uniq-section { overflow: clip; scroll-behavior: smooth; }
+.padd-uniq-code a { color: rgb(142, 154, 160) !important; }
+.padd-uniq-section { max-width: 100%; margin: 0px auto; padding: 0px; font-family: inherit; width: 1350px; }
+.sub1 { margin: 20px 0px; color: rgb(29, 37, 45); display: block; font-size: 18px; text-align: right; }
+@keyframes fadeIn { 
+  0% { opacity: 0; transform: translateY(6px); }
+  100% { opacity: 1; transform: translateY(0px); }
+}
+.padd-uniq-grid { display: grid; margin-bottom: 100px; grid-template-columns: repeat(auto-fit, minmax(280px, 300px)); gap: 1.8rem; justify-content: center; padding: 0px 20px; }
+.padd-uniq-card { background: rgb(255, 255, 255); border-radius: 20px; box-shadow: rgba(0, 0, 0, 0.05) 0px 12px 28px; border: 2px solid rgb(221, 224, 226); display: flex; flex-direction: column; overflow: hidden; }
+.padd-uniq-price { margin-top: 5px; }
+.padd-uniq-card-header { padding: 10px; background-color: rgb(243, 243, 241); color: rgb(0, 0, 0); }
+.padd-uniq-card-title { font-size: 18px; font-weight: 500; display: flex; align-items: center; gap: 10px; }
+.padd-uniq-card-body { padding: 10px 14px; flex: 1 1 0%; display: flex; flex-direction: column; font-size: 14px; }
+.available-countries { color: rgb(255, 55, 94); text-decoration: none; font-size: 12px; }
+.number-countries, .padd-uniq-feature-row span:last-child { color: rgb(142, 154, 160); padding-right: 9px; display: flex; align-items: center; text-align: right; font-size: 14px; }
+.padd-uniq-feature-row { display: flex; justify-content: flex-start; padding: 5px 0px; font-size: 14px; }
+.padd-uniq-price { margin-top: 0px; color: rgb(29, 37, 45); display: flex; justify-content: space-between; align-items: center; margin-bottom: 5px; }
+.padd-uniq-amount { font-size: 30px; font-weight: 400; display: flex; align-items: baseline; }
+.padd-uniq-currency { font-size: 14px; font-weight: 400; margin-right: 4px; }
+.padd-uniq-btn { display: inline-block; background: rgb(255, 255, 255); color: rgb(255, 55, 94); font-weight: 500; padding: 6px 15px; border-radius: 5px; text-decoration: none; border: 1px solid rgb(255, 55, 94); font-size: 13px; }
+.padd-uniq-activation1 { font-size: 11px; color: rgb(142, 154, 160); margin-top: 5px; line-height: 1.5; }
+.padd-uniq-code { font-size: 10px; color: rgb(142, 154, 160); margin: 0px 3px; }
+.padd-uniq-small-icon { width: 20px; display: inline-block; text-align: center; }
+@media (max-width: 768px) {
+  .padd-uniq-card-body { padding: 10px 15px; }
+  .padd-uniq-section { padding: 20px; }
+  .padd-uniq-grid { overflow-x: auto; flex-direction: column; gap: 15px; padding: 0px 0px 30px; max-width: 100%; display: flex !important; justify-content: flex-start !important; }
+  .padd-uniq-grid::-webkit-scrollbar { display: none; }
+  .padd-uniq-card { min-width: 75%; flex: 0 0 75%; scroll-snap-align: start; margin: 0px !important; }
+  .padd-uniq-card img { height: auto; object-fit: contain; }
+}
+.padd-uniq-feature-row span:first-child { display: flex; align-items: center; gap: 5px; font-size: 16px; line-height: 25px; }
+.padd-uniq-roaming-tab-wrapper { display: flex; justify-content: center; margin: 0px 0px 1.5rem; overflow-x: auto; gap: 8px; padding-bottom: 6px; padding-top: 10px; }
+.padd-uniq-roaming-tab-btn { background: 0px 0px; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; padding: 8px 24px; font-size: 15px; font-weight: 500; border-radius: 40px; cursor: pointer; transition: 0.2s; color: rgb(90, 104, 116); white-space: nowrap; text-decoration: none; display: inline-block; letter-spacing: -0.2px; }
+.padd-uniq-roaming-tab-btn:hover { color: rgb(79, 0, 140); background: rgb(243, 238, 249); }
+#padd-uniq-panel-roaming:has(#roam-europe-panel:target) .roam-tab-europe, #padd-uniq-panel-roaming:has(#roam-gcc-panel:target) .roam-tab-gcc, #padd-uniq-panel-roaming:has(#roam-global-panel:target) .roam-tab-global, #padd-uniq-panel-roaming:has(#roam-turkey-panel:target) .roam-tab-turkey { color: rgb(79, 0, 140) !important; box-shadow: rgba(79, 0, 140, 0.2) 0px 2px 8px; }
+#padd-uniq-panel-roaming:not(:has(:target)) .roam-tab-gcc { color: rgb(79, 0, 140) !important; box-shadow: rgba(79, 0, 140, 0.2) 0px 2px 8px; }
+.padd-uniq-roaming-subpanel { display: none; }
+#padd-uniq-panel-roaming:not(:has(:target)) #roam-gcc-panel { display: block; }
+#roam-europe-panel:target, #roam-gcc-panel:target, #roam-global-panel:target, #roam-turkey-panel:target { display: block !important; }
+#roam-europe-panel, #roam-gcc-panel, #roam-global-panel, #roam-turkey-panel { scroll-margin-top: 50vh; }
+.padd-uniq-roaming-subpanel .padd-uniq-grid { margin-bottom: 50px; }
+@media (max-width: 768px) {
+  .sub1 { font-size: 14px; padding: 0px 10px !important; }
+  .padd-uniq-roaming-tab-wrapper { justify-content: center; padding-left: 4px; }
+  .padd-uniq-roaming-tab-btn { padding: 6px 18px; font-size: 14px; }
+}
+#padd-uniq-panel-roaming { display: block; animation: 0.2s ease 0s 1 normal none running fadeIn; }

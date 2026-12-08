@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 102 100">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #ee3d60;
+      }
+
+      .cls-2 {
+        fill: #fff;
+      }
+
+      .cls-3 {
+        fill: #502c84;
+      }
+    </style>
+  </defs>
+  <g>
+    <path class="cls-2" d="M16.56,97.02h-4.11V2.98h52.13c6.07,0,11.02,4.94,11.02,11.02V97.02H12.46v-4.11"/>
+    <path class="cls-3" d="M76.09,97.5H11.98V2.5h52.61c6.34,0,11.5,5.16,11.5,11.5V97.5Zm-63.15-.96h62.18V14c0-5.81-4.73-10.53-10.53-10.53H12.94V96.54Z"/>
+  </g>
+  <g>
+    <rect class="cls-2" x="47.66" y="56.1" width="41.89" height="33.46"/>
+    <path class="cls-1" d="M90.02,90.04H47.17V55.61h42.85v34.42Zm-41.89-.96h40.92V56.58H48.14v32.5Z"/>
+  </g>
+  <rect class="cls-3" x="27.1" y="22.29" width="33.86" height=".96"/>
+  <rect class="cls-3" x="27.1" y="31.01" width="33.86" height=".96"/>
+  <g>
+    <polyline class="cls-2" points="50.43 70.37 63.75 83.69 87.73 59.71"/>
+    <polygon class="cls-1" points="63.75 84.37 50.09 70.71 50.77 70.03 63.75 83 87.39 59.37 88.07 60.05 63.75 84.37"/>
+  </g>
+</svg>

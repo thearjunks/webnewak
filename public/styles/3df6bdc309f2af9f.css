@@ -1,0 +1,29 @@
+.abcontainer { display: flex; flex-flow: row; justify-content: space-between; padding: 15px 0px; text-align: right; }
+.abcard { border-radius: 30px; height: 320px; display: flex; flex: 1 1 0%; flex-flow: column; margin: 0px 15px; transition: flex 0.3s ease-in-out 0.2s; cursor: pointer; position: relative; justify-content: flex-end; overflow: hidden; color: rgb(255, 255, 255); background-size: cover; background-repeat: no-repeat; }
+.abcard--nami { background-image: url("/media/cws/sites/stc/ar_KW/ceo-img4.webp"); }
+.abcard--robin { background-image: url("/media/cws/sites/stc/ar_KW/chairman-img4.webp"); }
+.abcard--Anowd { background-image: url("/media/cws/sites/stc/ar_KW/cso-img4.webp"); }
+.abcard:not(:first-child):not(:last-child) { margin: 0px 7.5px; }
+.abcard:first-child { margin-right: 7.5px; }
+.abcard:last-child { margin-right: 7.5px; }
+.abcard_stats { position: absolute; top: 0px; right: 0px; padding: 20px; opacity: 0; transition: opacity 0.3s ease-in-out 0.1s; }
+.abcard_stats svg { max-width: 18px; }
+.abcard_stats-item { border-radius: 50em; color: rgb(0, 0, 0); display: flex; justify-content: center; align-items: center; margin-right: auto; filter: drop-shadow(rgba(255, 255, 255, 0.5) 0px 0px 5px); }
+.abcard_stats-item svg { width: 100%; }
+.abcard_stats-item span { padding-right: 5px; }
+.abcard_title { background-color: rgba(0, 0, 0, 0.48); font-weight: 700; padding: 0px 20px; margin-bottom: 29px; z-index: 1; color: rgb(255, 255, 255); letter-spacing: 0.75px; margin-top: 14px; font-size: 125% !important; }
+.abcard_title span { font-size: 0.5em; display: block; font-weight: 300; margin-top: 5px; }
+.abcard_desc { max-height: 0px; overflow: hidden; line-height: 1.05em; transition: max-height 0.2s ease-in-out, opacity 0.1s, padding 0.2s ease-in-out; z-index: 1; padding: 0px 20px; background-color: rgb(255, 255, 255); color: rgba(255, 255, 255, 0.9); margin-bottom: 0px; font-size: 16px; }
+.abcard:hover { flex: 2 1 0%; }
+.abcard:hover .abcard_desc { max-height: 100%; color: rgba(0, 0, 0, 0.9); padding: 20px; transition: max-height 0.1s ease-in-out 0.5s, padding 0.3s ease-in-out 0.3s; opacity: 1; }
+.abcard:hover .abcard_stats { opacity: 1; }
+@media (max-width: 1080px) {
+  .abcontainer { flex-flow: column; }
+  .abcard { margin-bottom: 15px; height: auto; background-size: contain; background-position: center center; }
+  .abcard--Anowd, .abcard--nami, .abcard--robin { height: auto; background-size: contain; background-position: center center; background-repeat: no-repeat; }
+  .abcard_title { margin-bottom: 5px; }
+}
+@media only screen and (max-width: 480px) {
+  .abcard_title { font-weight: 400; padding: 64px 20px !important; margin-top: 255px !important; margin-bottom: -60px !important; font-size: 1.5rem !important; }
+  .abcard_desc { font-size: 14px; }
+}

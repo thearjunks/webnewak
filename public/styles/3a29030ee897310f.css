@@ -1,0 +1,23 @@
+.StcCardBenefits-module-scss-module__ReLl8q__item { width: 100%; }
+@media (max-width: 767px) {
+  .StcCardBenefits-module-scss-module__ReLl8q__item { margin-bottom: 0px !important; }
+}
+@media (min-width: 768px) and (max-width: 1199px) {
+  .StcCardBenefits-module-scss-module__ReLl8q__item { margin-bottom: 0px !important; }
+}
+.StcCardBenefits-module-scss-module__ReLl8q__item h5 { margin-bottom: 10px; }
+.StcCardBenefits-module-scss-module__ReLl8q__item .StcCardBenefits-module-scss-module__ReLl8q__title { letter-spacing: 0.5px; color: rgb(29, 37, 45); font-size: 19px; font-weight: 500; line-height: 30px; }
+@media (max-width: 767px) {
+  .StcCardBenefits-module-scss-module__ReLl8q__item .StcCardBenefits-module-scss-module__ReLl8q__title { letter-spacing: 0.5px; font-size: 16px; font-weight: 500; line-height: 22px; }
+}
+@media (min-width: 768px) and (max-width: 1199px) {
+  .StcCardBenefits-module-scss-module__ReLl8q__item .StcCardBenefits-module-scss-module__ReLl8q__title { letter-spacing: 0.5px; font-size: 16px; font-weight: 500; line-height: 22px; }
+}
+.StcCardBenefits-module-scss-module__ReLl8q__item .StcCardBenefits-module-scss-module__ReLl8q__description { letter-spacing: 0.5px; color: rgb(29, 37, 45); font-size: 16px; font-weight: 400; line-height: 22px; }
+@media (max-width: 767px) {
+  .StcCardBenefits-module-scss-module__ReLl8q__item .StcCardBenefits-module-scss-module__ReLl8q__description { letter-spacing: 0.5px; font-size: 14px; font-weight: 400; line-height: 22px; }
+}
+@media (min-width: 768px) and (max-width: 1199px) {
+  .StcCardBenefits-module-scss-module__ReLl8q__item .StcCardBenefits-module-scss-module__ReLl8q__description { letter-spacing: 0.5px; font-size: 14px; font-weight: 400; line-height: 22px; }
+}
+.StcCardBenefits-module-scss-module__ReLl8q__item .StcCardBenefits-module-scss-module__ReLl8q__imageContainer { border: 6px; border-radius: 25px; gap: 10px; width: 50px; height: 50px; }

@@ -1,0 +1,95 @@
+.StcContactForm-styles__shop-container { margin: 0px auto; padding: 0px 20px; }
+@media (min-width: 768px) {
+  .StcContactForm-styles__shop-container { max-width: 585px; }
+}
+@media (min-width: 992px) {
+  .StcContactForm-styles__shop-container { max-width: 800px; }
+}
+@media (min-width: 1200px) {
+  .StcContactForm-styles__shop-container { max-width: 870px; }
+}
+.StcContactForm-styles__columnLayoutWrapper { justify-content: center; display: flex; gap: 40px; }
+@media (max-width: 767px) {
+  .StcContactForm-styles__columnLayoutWrapper { display: inherit; }
+}
+.StcContactForm-styles__columnSectionWrapper { display: flex; padding: 0px 30px; }
+@media (max-width: 767px) {
+  .StcContactForm-styles__columnSectionWrapper { display: block; }
+}
+.StcContactForm-styles__columnLeftSectionWidth { flex: 1 1 0%; }
+@media (max-width: 767px) {
+  .StcContactForm-styles__columnLeftSectionWidth { display: block; }
+}
+.StcContactForm-styles__columnRightSectionWidth { flex: 0 0 400px; }
+@media (max-width: 767px) {
+  .StcContactForm-styles__columnRightSectionWidth { display: block; }
+}
+.StcContactForm-styles__columnLayoutLeftContainer { width: 50%; display: inline-block; vertical-align: top; position: sticky; top: 10%; margin: 30px 0px; }
+@media (max-width: 767px) {
+  .StcContactForm-styles__columnLayoutLeftContainer { width: auto; display: unset; vertical-align: unset; position: unset; top: unset; }
+}
+.StcContactForm-styles__columnLayoutRightContainer { display: inline-block; margin: 30px 0px; }
+@media (max-width: 767px) {
+  .StcContactForm-styles__columnLayoutRightContainer { display: unset; width: auto; }
+}
+.StcContactForm-styles__StcContactForm .StcContactForm-styles__form { margin-bottom: 45px; }
+.StcContactForm-styles__crossIcon { display: grid; justify-content: end; color: rgb(255, 255, 255); padding-right: 45px; padding-top: 25px; cursor: pointer; padding-left: 0px; top: 0px !important; }
+html[dir="rtl"] .StcContactForm-styles__crossIcon { padding-left: 45px; }
+.StcContactForm-styles__text { color: rgb(255, 255, 255); }
+.StcContactForm-styles__formItem { margin-bottom: 10px; }
+@media (min-width: 768px) {
+  .StcContactForm-styles__formItem { margin-bottom: 45px; }
+}
+.StcContactForm-styles__formItem:nth-child(2n+1) { grid-column-start: 1; }
+.StcContactForm-styles__submitButton { grid-column-start: 1; margin-bottom: 90px; margin-top: 45px; }
+@media (min-width: 768px) {
+  .StcContactForm-styles__submitButton { margin-top: 0px; }
+}
+.StcContactForm-styles__label { font-weight: 500; font-size: 14px; line-height: 22px; letter-spacing: 0.5px; color: rgb(142, 154, 160); margin-bottom: 8px; margin-top: 30px; }
+html[dir="rtl"] .StcContactForm-styles__label { letter-spacing: 0px; }
+@media (min-width: 768px) {
+  .StcContactForm-styles__label { margin-top: 0px; }
+}
+.StcContactForm-styles__radioGroup { margin-top: 50px; }
+.StcContactForm-styles__radioGroup label { font-weight: 400; font-size: 16px; line-height: 26px; letter-spacing: 0.5px; margin-right: 50px; }
+html[dir="rtl"] .StcContactForm-styles__radioGroup label { letter-spacing: 0px; }
+.StcContactForm-styles__existingUser { margin-top: 30px; }
+.StcContactForm-styles__banner { width: 100%; padding: 45px 60px; background-color: rgb(0, 196, 140); position: fixed; left: 0px; right: 0px; align-items: center; top: 60px; margin: 0px !important; }
+.StcContactForm-styles__banner h3, .StcContactForm-styles__banner p { color: rgb(255, 255, 255); margin-bottom: 20px; }
+.StcContactForm-styles__banner img { max-width: 100%; display: none; }
+@media only screen and (min-width: 992px) {
+  .StcContactForm-styles__banner img { display: block; }
+}
+@media only screen and (min-width: 992px) {
+  .StcContactForm-styles__banner button { margin-left: auto; }
+}
+html[dir="rtl"] .StcContactForm-styles__banner { margin-right: -20px; }
+@media only screen and (min-width: 768px) {
+  .StcContactForm-styles__banner { margin-left: -30px; margin-right: inherit; }
+  html[dir="rtl"] .StcContactForm-styles__banner { margin-right: -30px; }
+}
+@media only screen and (min-width: 992px) {
+  .StcContactForm-styles__banner { top: 100px; }
+}
+@media only screen and (min-width: 1200px) {
+  .StcContactForm-styles__banner { margin-left: -60px; margin-right: inherit; }
+  html[dir="rtl"] .StcContactForm-styles__banner { margin-right: -60px; }
+}
+.StcContactForm-styles__error { width: 100%; padding: 45px 60px; background-color: rgb(255, 55, 94); position: fixed; left: 0px; right: 0px; align-items: center; top: 60px; margin: 0px !important; }
+.StcContactForm-styles__error h3, .StcContactForm-styles__error p { color: rgb(255, 255, 255); margin-bottom: 20px; }
+.StcContactForm-styles__error img { max-width: 100%; display: none; }
+@media only screen and (min-width: 992px) {
+  .StcContactForm-styles__error img { display: block; }
+}
+@media only screen and (min-width: 992px) {
+  .StcContactForm-styles__error button { margin-left: auto; }
+}
+@media only screen and (min-width: 768px) {
+  .StcContactForm-styles__error { margin-left: -30px; }
+}
+@media only screen and (min-width: 992px) {
+  .StcContactForm-styles__error { top: 100px; }
+}
+@media only screen and (min-width: 1200px) {
+  .StcContactForm-styles__error { margin-left: -60px; }
+}

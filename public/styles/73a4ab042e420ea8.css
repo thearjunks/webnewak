@@ -1,0 +1,86 @@
+.StcCalendarEventsBanner-styles__shop-container { margin: 0px auto; padding: 0px 20px; }
+@media (min-width: 768px) {
+  .StcCalendarEventsBanner-styles__shop-container { max-width: 585px; }
+}
+@media (min-width: 992px) {
+  .StcCalendarEventsBanner-styles__shop-container { max-width: 800px; }
+}
+@media (min-width: 1200px) {
+  .StcCalendarEventsBanner-styles__shop-container { max-width: 870px; }
+}
+.StcCalendarEventsBanner-styles__columnLayoutWrapper { justify-content: center; display: flex; gap: 40px; }
+@media (max-width: 767px) {
+  .StcCalendarEventsBanner-styles__columnLayoutWrapper { display: inherit; }
+}
+.StcCalendarEventsBanner-styles__columnSectionWrapper { display: flex; padding: 0px 30px; }
+@media (max-width: 767px) {
+  .StcCalendarEventsBanner-styles__columnSectionWrapper { display: block; }
+}
+.StcCalendarEventsBanner-styles__columnLeftSectionWidth { flex: 1 1 0%; }
+@media (max-width: 767px) {
+  .StcCalendarEventsBanner-styles__columnLeftSectionWidth { display: block; }
+}
+.StcCalendarEventsBanner-styles__columnRightSectionWidth { flex: 0 0 400px; }
+@media (max-width: 767px) {
+  .StcCalendarEventsBanner-styles__columnRightSectionWidth { display: block; }
+}
+.StcCalendarEventsBanner-styles__columnLayoutLeftContainer { width: 50%; display: inline-block; vertical-align: top; position: sticky; top: 10%; margin: 30px 0px; }
+@media (max-width: 767px) {
+  .StcCalendarEventsBanner-styles__columnLayoutLeftContainer { width: auto; display: unset; vertical-align: unset; position: unset; top: unset; }
+}
+.StcCalendarEventsBanner-styles__columnLayoutRightContainer { display: inline-block; margin: 30px 0px; }
+@media (max-width: 767px) {
+  .StcCalendarEventsBanner-styles__columnLayoutRightContainer { display: unset; width: auto; }
+}
+.StcCalendarEventsBanner-styles__stickyFooterContainer { position: sticky; bottom: 0px; left: 0px; right: 0px; z-index: 100; width: 100%; background-color: rgb(255, 255, 255); box-shadow: rgba(0, 0, 0, 0.1) 0px -2px 10px; }
+@media (max-width: 767px) {
+  .StcCalendarEventsBanner-styles__stickyFooterContainer { z-index: 1002; }
+}
+.StcCalendarEventsBanner-styles__stickyFooterWrapper { margin: 0px auto; width: 100%; }
+@media (min-width: 768px) {
+  .StcCalendarEventsBanner-styles__stickyFooterWrapper { padding: 0px 20px; }
+}
+@media (max-width: 767px) {
+  .StcCalendarEventsBanner-styles__stickyFooterWrapper { max-width: 100%; }
+}
+.StcCalendarEventsBanner-styles__stickyFooter { pointer-events: auto; z-index: 10; }
+.StcCalendarEventsBanner-styles__stickyFooter .rootContainer { width: 100% !important; }
+.StcCalendarEventsBanner-styles__container { position: relative; width: 100%; height: 249px; display: flex; flex-direction: column; border-radius: 15px; gap: 30px; padding: 50px; justify-content: flex-start; margin-bottom: 45px !important; background-size: 100% 100% !important; background-repeat: no-repeat !important; }
+@media only screen and (min-width: 768px) {
+  .StcCalendarEventsBanner-styles__container { height: 249px; }
+}
+.StcCalendarEventsBanner-styles__container:last-of-type { margin-bottom: 0px; }
+@media (max-width: 767px) {
+  .StcCalendarEventsBanner-styles__container { height: 580px !important; }
+}
+@media (min-width: 768px) and (max-width: 1199px) {
+  .StcCalendarEventsBanner-styles__container { height: 480px !important; }
+}
+.StcCalendarEventsBanner-styles__allTextContainer { display: flex; gap: 10px; flex-direction: row; justify-content: space-between; align-items: center; }
+@media (max-width: 767px) {
+  .StcCalendarEventsBanner-styles__allTextContainer { flex-direction: column; }
+}
+.StcCalendarEventsBanner-styles__firstTextConatiner { display: flex; gap: 10px; flex-direction: column; }
+.StcCalendarEventsBanner-styles__secondTextConatiner { display: flex; flex-direction: row; align-items: center; padding: 0px 50px 0px 100px; gap: 40px; justify-content: space-evenly; }
+@media (max-width: 767px) {
+  .StcCalendarEventsBanner-styles__secondTextConatiner { flex-direction: column; padding: 0px; }
+}
+.StcCalendarEventsBanner-styles__eventContainer { display: flex; flex-direction: column; align-items: flex-start; }
+.StcCalendarEventsBanner-styles__title { color: rgb(255, 255, 255); font-family: STCForward, Roboto, Arial, sans-serif; font-weight: 500; font-size: 34px; line-height: 44px; }
+.StcCalendarEventsBanner-styles__linkWrapper { margin-bottom: 20px; max-width: 630px; }
+.StcCalendarEventsBanner-styles__iconClass { height: 24px; width: 24px; }
+.StcCalendarEventsBanner-styles__linkdetails { font-family: STCForward, Roboto, Arial, sans-serif; font-size: 16px; line-height: 22px; letter-spacing: 0.5px; font-weight: 500; color: rgb(255, 255, 255); }
+html[dir="rtl"] .StcCalendarEventsBanner-styles__linkdetails { letter-spacing: 0px; }
+.StcCalendarEventsBanner-styles__eventHeading { font-family: STCForward, Roboto, Arial, sans-serif; font-weight: 500; font-size: 19px; letter-spacing: 0.5px; line-height: 30px; margin-bottom: 15px; }
+html[dir="rtl"] .StcCalendarEventsBanner-styles__eventHeading { letter-spacing: 0px; }
+.StcCalendarEventsBanner-styles__eventTitle { font-family: STCForward, Roboto, Arial, sans-serif; font-weight: 500; font-size: 19px; letter-spacing: 0.5px; line-height: 30px; margin-bottom: 10px; }
+html[dir="rtl"] .StcCalendarEventsBanner-styles__eventTitle { letter-spacing: 0px; }
+.StcCalendarEventsBanner-styles__eventLocation { font-family: STCForward, Roboto, Arial, sans-serif; font-weight: 400; font-size: 16px; line-height: 22px; letter-spacing: 0.5px; }
+html[dir="rtl"] .StcCalendarEventsBanner-styles__eventLocation { letter-spacing: 0px; }
+.StcCalendarEventsBanner-styles__horizontalLine { width: 172px; margin-bottom: 10px; }
+.StcCalendarEventsBanner-styles__locationIcon { height: 20px; width: 20px; margin-top: 10px; }
+.StcCalendarEventsBanner-styles__locationLabel { padding: 12px; }
+.StcCalendarEventsBanner-styles__chevron { display: flex !important; }
+.StcCalendarEventsBanner-styles__chevron svg { margin: 0px !important; transform: unset !important; }
+html[dir="rtl"] .StcCalendarEventsBanner-styles__chevron svg { margin: 0px !important; }
+html[dir="rtl"] .StcCalendarEventsBanner-styles__chevron svg { transform: rotate(180deg) !important; }

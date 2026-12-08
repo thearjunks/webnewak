@@ -1,0 +1,29 @@
+{
+  "title": "Exclusive partners",
+  "lang": "en",
+  "dir": "ltr",
+  "htmlClass": "",
+  "header": "",
+  "footer": "",
+  "mainClass": "",
+  "wrapperClass": "",
+  "sections": [],
+  "cssPaths": [],
+  "actionLinks": [],
+  "gnl": null,
+  "legacyNav": null,
+  "youthExperience": {
+    "kind": "partners",
+    "title": "Exclusive partners",
+    "description": "We’ve collaborated with top brands that we know will take your lifestyle experience even further. Discover our exclusive partners and benefits here.\r\n",
+    "hero": {
+      "mobile": "/media/youth/mobile/Youth-Partners-carousal-FSb--040724-05.webp",
+      "desktop": "/media/youth/desktop/Youth-Partners-carousal-FSb--040724-01.webp",
+      "tablet": "/media/youth/tablet/Youth-Partners-carousal-FSb--040724-07.webp"
+    },
+    "video": {
+      "title": "How to redeem youth partner’s discounts",
+      "src": "https://www.youtube.com/embed/Gx4T-M2z0ts?si=y-5Dh5OOO7QL4G1r"
+    }
+  }
+}

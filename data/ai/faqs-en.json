@@ -1,0 +1,1307 @@
+[
+  {
+    "id": "help-center-faq-category-5gadvanced",
+    "title": "5G Advanced",
+    "image": "/media/cws/sites/stc/1602666528314/account.png",
+    "faqs": [
+      {
+        "index": 0,
+        "question": "How is 5G Advanced different from 5G?",
+        "answerHtml": "<p>5G Advanced is made to give you much faster speeds than 5G. It also offers lower latency (which means almost real-time response) and works better in busy or crowded areas.</p>",
+        "answer": "5G Advanced is made to give you much faster speeds than 5G. It also offers lower latency (which means almost real-time response) and works better in busy or crowded areas.",
+        "links": []
+      },
+      {
+        "index": 1,
+        "question": "Do I need a new SIM card to activate 5G Advanced?",
+        "answerHtml": "<p>If you have an iPhone, you’ll need to upgrade to an eSIM. If you’re using an Android device, you don’t need a new SIM. Just make sure your device supports 5G Advanced.</p>",
+        "answer": "If you have an iPhone, you’ll need to upgrade to an eSIM. If you’re using an Android device, you don’t need a new SIM. Just make sure your device supports 5G Advanced.",
+        "links": []
+      },
+      {
+        "index": 2,
+        "question": "What devices support 5G Advanced?",
+        "answerHtml": "<p>Most flagship smartphones released in 2024 and after support 5G Advanced. <a href=\"https://www.stc.com.kw/en/5g-advanced-compatible-devices\">Click here</a> to check if your device is compatible.</p>",
+        "answer": "Most flagship smartphones released in 2024 and after support 5G Advanced. Click here to check if your device is compatible.",
+        "links": [
+          {
+            "text": "Click here",
+            "href": "https://www.stc.com.kw/en/5g-advanced-compatible-devices"
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "question": "How can I activate 5G Advanced on an iPhone?",
+        "answerHtml": "<p>First, update stc Carrier Settings:\r\n• Go to Settings → General → About\r\n• Pull down to refresh and tap Update if you see the option</p><p>Then, turn on 5G Advanced:\r\n• Go to Settings → Cellular → Voice &amp; Data\r\n• Choose 5G Auto</p><p>Make sure these are switched ON:\r\n• 5G Standalone\r\n• Voice over 5G Standalone</p>",
+        "answer": "First, update stc Carrier Settings: • Go to Settings → General → About • Pull down to refresh and tap Update if you see the optionThen, turn on 5G Advanced: • Go to Settings → Cellular → Voice & Data • Choose 5G AutoMake sure these are switched ON: • 5G Standalone • Voice over 5G Standalone",
+        "links": []
+      },
+      {
+        "index": 4,
+        "question": "How can I activate 5G Advanced on an Android?",
+        "answerHtml": "<p>• Check if your device supports 5G Advanced\r\n• Make sure you’re using a compatible SIM and plan\r\n• Call <a href=\"tel:102\">102</a> and our sales agent will add the service to your device for free</p>",
+        "answer": "• Check if your device supports 5G Advanced • Make sure you’re using a compatible SIM and plan • Call 102 and our sales agent will add the service to your device for free",
+        "links": [
+          {
+            "text": "102",
+            "href": "tel:102"
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "question": "How can 5G Advanced improve my gaming and streaming?",
+        "answerHtml": "<p>Gamers will enjoy smooth, lag-free play even in crowded areas. Streamers can watch 4K or even 7K videos with no buffering. You’ll also get instant downloads and real-time uploads.</p>",
+        "answer": "Gamers will enjoy smooth, lag-free play even in crowded areas. Streamers can watch 4K or even 7K videos with no buffering. You’ll also get instant downloads and real-time uploads.",
+        "links": []
+      },
+      {
+        "index": 6,
+        "question": "How can I upgrade to 5G Advanced or add the service to my device?",
+        "answerHtml": "<p>It’s easy. Just call <a href=\"tel:102\">102</a> and our sales agent will help you get started.</p>",
+        "answer": "It’s easy. Just call 102 and our sales agent will help you get started.",
+        "links": [
+          {
+            "text": "102",
+            "href": "tel:102"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "help-center-faq-category-postpaid",
+    "title": "Postpaid",
+    "image": "/media/cws/sites/stc/1602614897564/postpaid.png",
+    "faqs": [
+      {
+        "index": 0,
+        "question": "Once my internet quota is consumed, will my internet stop?",
+        "answerHtml": "<p>No. With Always ON benefit, you can continue enjoying the internet at a reduced speed of 256Kbps. But you can easily increase your internet capacity using our boosters.</p>",
+        "answer": "No. With Always ON benefit, you can continue enjoying the internet at a reduced speed of 256Kbps. But you can easily increase your internet capacity using our boosters.",
+        "links": []
+      },
+      {
+        "index": 1,
+        "question": "When can I get a device with zeed?",
+        "answerHtml": "<p>You can get a secondary device with zeed 6 months after you activate your line.</p>",
+        "answer": "You can get a secondary device with zeed 6 months after you activate your line.",
+        "links": []
+      },
+      {
+        "index": 2,
+        "question": "How do I activate the roaming data that is available for FREE under my postpaid plan?",
+        "answerHtml": "<p>Once you’ve reached your destination, you can simply toggle on the internet roaming from your mobile phone’s settings and the internet will activate automatically.</p>",
+        "answer": "Once you’ve reached your destination, you can simply toggle on the internet roaming from your mobile phone’s settings and the internet will activate automatically.",
+        "links": []
+      },
+      {
+        "index": 3,
+        "question": "How does the sharing SIM internet work with my postpaid plan?",
+        "answerHtml": "<p>Plans that start from KD 45 and above include sharing internet SIM that uses the available quota and gets shared between the primary voice SIM card and the shared internet SIM card. For example, you could use 200GB on your primary voice SIM card and share 1TB on your shared internet SIM card.</p>",
+        "answer": "Plans that start from KD 45 and above include sharing internet SIM that uses the available quota and gets shared between the primary voice SIM card and the shared internet SIM card. For example, you could use 200GB on your primary voice SIM card and share 1TB on your shared internet SIM card.",
+        "links": []
+      },
+      {
+        "index": 4,
+        "question": "Is there a fair usage policy applied with my postpaid plan?",
+        "answerHtml": "<p>Yes, unlimited <strong>stc</strong> to <strong>stc</strong> includes up to 21,600 minutes. Unlimited local calls include 43,000 minutes. unlimited social media includes 150GB. Unlimited internet includes 3TB</p>",
+        "answer": "Yes, unlimited stc to stc includes up to 21,600 minutes. Unlimited local calls include 43,000 minutes. unlimited social media includes 150GB. Unlimited internet includes 3TB",
+        "links": []
+      },
+      {
+        "index": 5,
+        "question": "What applications are included with my unlimited social media benefit?",
+        "answerHtml": "<p>You can use all the following apps without reducing the main plan quota. Apps include Youtube, WhatsApp, Instagram, X (formerly Twitter), Snapchat, Twitch, Discord, TikTok, Zoom, Teams, Threads, Viber, Facebook, Clubhouse and WeChat.</p>",
+        "answer": "You can use all the following apps without reducing the main plan quota. Apps include Youtube, WhatsApp, Instagram, X (formerly Twitter), Snapchat, Twitch, Discord, TikTok, Zoom, Teams, Threads, Viber, Facebook, Clubhouse and WeChat.",
+        "links": []
+      },
+      {
+        "index": 6,
+        "question": "How do I activate my complimentary entertainment content available with my postpaid plan?",
+        "answerHtml": "<p>Log into your <strong>stc</strong> account using your subscription number in my <strong>stc</strong> KW app. Select the entertainment content you would like to activate under entertainment section. The selected content will be free for certain months depending on the plan. After that, you will continue enjoying your subscription for a certain fee monthly.</p>",
+        "answer": "Log into your stc account using your subscription number in my stc KW app. Select the entertainment content you would like to activate under entertainment section. The selected content will be free for certain months depending on the plan. After that, you will continue enjoying your subscription for a certain fee monthly.",
+        "links": []
+      },
+      {
+        "index": 7,
+        "question": "What are the fair usage limits for unlimited local minutes?",
+        "answerHtml": "<p>You can enjoy up to 21,600 local minutes under the fair usage policy.</p>",
+        "answer": "You can enjoy up to 21,600 local minutes under the fair usage policy.",
+        "links": []
+      },
+      {
+        "index": 8,
+        "question": "What are the fair usage limits for unlimited local minutes within the stc network?",
+        "answerHtml": "<p>The fair usage limit for stc-to-stc minutes is up to 43,000 minutes.</p>",
+        "answer": "The fair usage limit for stc-to-stc minutes is up to 43,000 minutes.",
+        "links": []
+      },
+      {
+        "index": 9,
+        "question": "What are the fair usage limits for unlimited social media usage?",
+        "answerHtml": "<p>The fair usage policy allows up to 150GB for social media usage.</p>",
+        "answer": "The fair usage policy allows up to 150GB for social media usage.",
+        "links": []
+      },
+      {
+        "index": 10,
+        "question": "What are the fair usage limits for unlimited internet usage?",
+        "answerHtml": "<p>You can enjoy up to 3TB of internet usage under the fair usage policy.</p>",
+        "answer": "You can enjoy up to 3TB of internet usage under the fair usage policy.",
+        "links": []
+      },
+      {
+        "index": 11,
+        "question": "Are there any fair usage limits for Roaming services in KSA and Bahrain?",
+        "answerHtml": "<p>•\tRoaming data: Up to 3GB daily\r\n•\tRoaming outgoing calls: Up to 5,000 minutes\r\n•\tRoaming incoming calls: Up to 5,000 minutes</p>",
+        "answer": "• Roaming data: Up to 3GB daily • Roaming outgoing calls: Up to 5,000 minutes • Roaming incoming calls: Up to 5,000 minutes",
+        "links": []
+      },
+      {
+        "index": 12,
+        "question": "Why does stc implement a Fair Usage Policy?",
+        "answerHtml": "<p>The Fair Usage Policy ensures that all users receive optimal service by preventing network congestion caused by excessive usage.</p>",
+        "answer": "The Fair Usage Policy ensures that all users receive optimal service by preventing network congestion caused by excessive usage.",
+        "links": []
+      },
+      {
+        "index": 13,
+        "question": "What happens if I exceed the fair usage limits?",
+        "answerHtml": "<p>If you exceed the fair usage limits, your service speed may be reduced or additional charges may apply, in accordance with the terms of your plan .</p>",
+        "answer": "If you exceed the fair usage limits, your service speed may be reduced or additional charges may apply, in accordance with the terms of your plan .",
+        "links": []
+      },
+      {
+        "index": 14,
+        "question": "Will unused benefits carry over to the next month?",
+        "answerHtml": "<p>No, unused benefits will not be carried over to the following month.</p>",
+        "answer": "No, unused benefits will not be carried over to the following month.",
+        "links": []
+      },
+      {
+        "index": 15,
+        "question": "How is 5G Advanced different from 5G?",
+        "answerHtml": "<p>5G Advanced is made to give you much faster speeds than 5G. It also offers lower latency (which means almost real-time response) and works better in busy or crowded areas.</p>",
+        "answer": "5G Advanced is made to give you much faster speeds than 5G. It also offers lower latency (which means almost real-time response) and works better in busy or crowded areas.",
+        "links": []
+      },
+      {
+        "index": 16,
+        "question": "Do I need a new SIM card to activate 5G Advanced?",
+        "answerHtml": "<p>If you have an iPhone, you’ll need to upgrade to an eSIM. If you’re using an Android device, you don’t need a new SIM. Just make sure your device supports 5G Advanced.</p>",
+        "answer": "If you have an iPhone, you’ll need to upgrade to an eSIM. If you’re using an Android device, you don’t need a new SIM. Just make sure your device supports 5G Advanced.",
+        "links": []
+      },
+      {
+        "index": 17,
+        "question": "What devices support 5G Advanced?",
+        "answerHtml": "<p>Most flagship smartphones released in 2024 and after support 5G Advanced. <a href=\"https://www.stc.com.kw/en/5g-advanced-compatible-devices\">Click here</a> to check if your device is compatible.</p>",
+        "answer": "Most flagship smartphones released in 2024 and after support 5G Advanced. Click here to check if your device is compatible.",
+        "links": [
+          {
+            "text": "Click here",
+            "href": "https://www.stc.com.kw/en/5g-advanced-compatible-devices"
+          }
+        ]
+      },
+      {
+        "index": 18,
+        "question": "How can I activate 5G Advanced on an iPhone?",
+        "answerHtml": "<p>First, update stc Carrier Settings:\r\n• Go to Settings → General → About\r\n• Pull down to refresh and tap Update if you see the option</p><p>Then, turn on 5G Advanced:\r\n• Go to Settings → Cellular → Voice &amp; Data\r\n• Choose 5G Auto</p><p>Make sure these are switched ON:\r\n• 5G Standalone\r\n• Voice over 5G Standalone</p>",
+        "answer": "First, update stc Carrier Settings: • Go to Settings → General → About • Pull down to refresh and tap Update if you see the optionThen, turn on 5G Advanced: • Go to Settings → Cellular → Voice & Data • Choose 5G AutoMake sure these are switched ON: • 5G Standalone • Voice over 5G Standalone",
+        "links": []
+      },
+      {
+        "index": 19,
+        "question": "How can I activate 5G Advanced on an Android?",
+        "answerHtml": "<p>• Check if your device supports 5G Advanced\r\n• Make sure you’re using a compatible SIM and plan\r\n• Call <a href=\"tel:102\">102</a> and our sales agent will add the service to your device for free</p>",
+        "answer": "• Check if your device supports 5G Advanced • Make sure you’re using a compatible SIM and plan • Call 102 and our sales agent will add the service to your device for free",
+        "links": [
+          {
+            "text": "102",
+            "href": "tel:102"
+          }
+        ]
+      },
+      {
+        "index": 20,
+        "question": "How can 5G Advanced improve my gaming and streaming?",
+        "answerHtml": "<p>Gamers will enjoy smooth, lag-free play even in crowded areas. Streamers can watch 4K or even 7K videos with no buffering. You’ll also get instant downloads and real-time uploads.</p>",
+        "answer": "Gamers will enjoy smooth, lag-free play even in crowded areas. Streamers can watch 4K or even 7K videos with no buffering. You’ll also get instant downloads and real-time uploads.",
+        "links": []
+      },
+      {
+        "index": 21,
+        "question": "How can I upgrade to 5G Advanced or add the service to my device?",
+        "answerHtml": "<p>It’s easy. Just call <a href=\"tel:102\">102</a> and our sales agent will help you get started.</p>",
+        "answer": "It’s easy. Just call 102 and our sales agent will help you get started.",
+        "links": [
+          {
+            "text": "102",
+            "href": "tel:102"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "help-center-faq-category-prepaid",
+    "title": "Prepaid",
+    "image": "/media/cws/sites/stc/1602614902341/account.png",
+    "faqs": [
+      {
+        "index": 0,
+        "question": "How can I get ‘go’?",
+        "answerHtml": "<p>You can get it on the <strong>stc</strong> <a href=\"https://www.stc.com.kw/en/get-go\">online store</a>, download the <a href=\"https://cws.stc.com.kw/sites/stckw/mystcappkw\">my stc KW app</a>, use a <a href=\"https://www.stc.com.kw/en/find-us#Kiosk\">KIOSK</a>, or visit your nearest <strong>stc</strong> branch.</p>",
+        "answer": "You can get it on the stc online store, download the my stc KW app, use a KIOSK, or visit your nearest stc branch.",
+        "links": [
+          {
+            "text": "online store",
+            "href": "https://www.stc.com.kw/en/get-go"
+          },
+          {
+            "text": "my stc KW app",
+            "href": "https://cws.stc.com.kw/sites/stckw/mystcappkw"
+          },
+          {
+            "text": "KIOSK",
+            "href": "https://www.stc.com.kw/en/find-us#Kiosk"
+          }
+        ]
+      },
+      {
+        "index": 1,
+        "question": "How can I recharge my credit balance?",
+        "answerHtml": "<p>You can recharge your credit balance on my <a href=\"https://cws.stc.com.kw/sites/stckw/mystcappkw\">stc KW app</a>, our <a href=\"https://www.stc.com.kw/en/\">website</a>, or by dialing * 500 * recharge code #</p>",
+        "answer": "You can recharge your credit balance on my stc KW app, our website, or by dialing * 500 * recharge code #",
+        "links": [
+          {
+            "text": "stc KW app",
+            "href": "https://cws.stc.com.kw/sites/stckw/mystcappkw"
+          },
+          {
+            "text": "website",
+            "href": "https://www.stc.com.kw/en/"
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "question": "How can I check my prepaid balance?",
+        "answerHtml": "<p>You can check your credit balance on  <a href=\"https://cws.stc.com.kw/sites/stckw/mystcappkw\"><strong>mystc app</strong></a>, our website, or by dialing <a href=\"tel:*555#\">*555#</a>.</p>",
+        "answer": "You can check your credit balance on mystc app, our website, or by dialing *555#.",
+        "links": [
+          {
+            "text": "mystc app",
+            "href": "https://cws.stc.com.kw/sites/stckw/mystcappkw"
+          },
+          {
+            "text": "*555#",
+            "href": "tel:*555#"
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "question": "How can I check my prepaid benefits?",
+        "answerHtml": "<p>You can check your benefits on  <a href=\"https://cws.stc.com.kw/sites/stckw/mystcappkw\"><strong>mystc app</strong></a>, by visiting our website, or by dialing <a href=\"tel:*556#\">*556#</a>.</p>",
+        "answer": "You can check your benefits on mystc app, by visiting our website, or by dialing *556#.",
+        "links": [
+          {
+            "text": "mystc app",
+            "href": "https://cws.stc.com.kw/sites/stckw/mystcappkw"
+          },
+          {
+            "text": "*556#",
+            "href": "tel:*556#"
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "question": "How can I monitor my plan usage?",
+        "answerHtml": "<p>You can monitor your plan usage on  <a href=\"https://cws.stc.com.kw/sites/stckw/mystcappkw\"><strong>mystc app</strong></a>, where you can view all the details of your usage.</p>",
+        "answer": "You can monitor your plan usage on mystc app, where you can view all the details of your usage.",
+        "links": [
+          {
+            "text": "mystc app",
+            "href": "https://cws.stc.com.kw/sites/stckw/mystcappkw"
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "question": "How can I activate ‘go’ plans/add-ons?",
+        "answerHtml": "<p>You can activate ‘go’ bundles/add-ons on  <a href=\"https://cws.stc.com.kw/sites/stckw/mystcappkw\"><strong>mystc app</strong></a>, our website, or by sending “0” to 510. To check your available add-ons.</p>",
+        "answer": "You can activate ‘go’ bundles/add-ons on mystc app, our website, or by sending “0” to 510. To check your available add-ons.",
+        "links": [
+          {
+            "text": "mystc app",
+            "href": "https://cws.stc.com.kw/sites/stckw/mystcappkw"
+          }
+        ]
+      },
+      {
+        "index": 6,
+        "question": "What is ‘go’ Pay As You Go (PAYG) tariff?",
+        "answerHtml": "<p>‘go’ Pay As You Go (PAYG) tariffs are as follows:\r\nLocal calls: 45 fils per minute\r\nLocal SMS: 20 fils per SMS\r\nInternet: 10 fils per MB\r\nInternational calls and SMS: this is based on your destination</p>",
+        "answer": "‘go’ Pay As You Go (PAYG) tariffs are as follows: Local calls: 45 fils per minute Local SMS: 20 fils per SMS Internet: 10 fils per MB International calls and SMS: this is based on your destination",
+        "links": []
+      },
+      {
+        "index": 7,
+        "question": "Who‘s eligible for the go 5G prepaid service?",
+        "answerHtml": "<p>All existing and new <strong>stc</strong> prepaid customers are eligible to enjoy the 5G service.</p>",
+        "answer": "All existing and new stc prepaid customers are eligible to enjoy the 5G service.",
+        "links": []
+      },
+      {
+        "index": 8,
+        "question": "How much will I have to pay for the new go 5G service?",
+        "answerHtml": "<p>The new 5G service is absolutely FREE.</p>",
+        "answer": "The new 5G service is absolutely FREE.",
+        "links": []
+      },
+      {
+        "index": 9,
+        "question": "How will I know that my service has been upgraded to 5G?",
+        "answerHtml": "<p>You’ll get an SMS notification about the upgrade from <strong>stc</strong>.</p>",
+        "answer": "You’ll get an SMS notification about the upgrade from stc.",
+        "links": []
+      },
+      {
+        "index": 10,
+        "question": "What are the fair usage limits for unlimited local minutes within the stc network?",
+        "answerHtml": "<p>The limit is 21,600 <strong>stc</strong> minutes.</p>",
+        "answer": "The limit is 21,600 stc minutes.",
+        "links": []
+      },
+      {
+        "index": 11,
+        "question": "What are the fair usage limits for unlimited Night internet usage?",
+        "answerHtml": "<p>The fair usage policy allows up to 150GB of night internet usage daily (from 1:00 AM to 7:00 AM).</p>",
+        "answer": "The fair usage policy allows up to 150GB of night internet usage daily (from 1:00 AM to 7:00 AM).",
+        "links": []
+      },
+      {
+        "index": 12,
+        "question": "At which destinations can I enjoy FREE international minutes?",
+        "answerHtml": "<p>International FREE minutes are available at all destinations, unless specified otherwise. Please call <a href=\"tel:102\">102</a> to find out the excluded destinations.</p>",
+        "answer": "International FREE minutes are available at all destinations, unless specified otherwise. Please call 102 to find out the excluded destinations.",
+        "links": [
+          {
+            "text": "102",
+            "href": "tel:102"
+          }
+        ]
+      },
+      {
+        "index": 13,
+        "question": "How can I activate local and internet boosters on my stc KW app?",
+        "answerHtml": "<p>Dear customer, follow the simple steps to add or remove local and internet boosters service on my stc KW app.</p><p>To subscribe:</p><ol><li>Log in to my stc KW app</li><li>Scroll down to “Add-Ons”</li><li>Tap on “Extra”</li><li>Select any of the “Boosters”</li><li>And tap on “Subscribe”</li></ol><p>To unsubscribe:</p><ol><li>Open my stc KW app</li><li>Tap on “See Details”</li><li>Select “Subscriptions”</li><li>Scroll down to “Extra”</li><li>Select “Subscribed Service”</li><li>And tap “Unsubscribe” to cancel the subscription</li></ol>",
+        "answer": "Dear customer, follow the simple steps to add or remove local and internet boosters service on my stc KW app.To subscribe:Log in to my stc KW appScroll down to “Add-Ons”Tap on “Extra”Select any of the “Boosters”And tap on “Subscribe”To unsubscribe:Open my stc KW appTap on “See Details”Select “Subscriptions”Scroll down to “Extra”Select “Subscribed Service”And tap “Unsubscribe” to cancel the subscription",
+        "links": []
+      },
+      {
+        "index": 14,
+        "question": "How can I view my line validity?",
+        "answerHtml": "<p>You can simply dial <a href=\"tel:*555#\">*555#</a> or visit mystc KW App to check your line validity</p>",
+        "answer": "You can simply dial *555# or visit mystc KW App to check your line validity",
+        "links": [
+          {
+            "text": "*555#",
+            "href": "tel:*555#"
+          }
+        ]
+      },
+      {
+        "index": 15,
+        "question": "In which countries can I enjoy the prepaid international boosters?",
+        "answerHtml": "<p>Prepaid international boosters are available in more than 60 countries.</p><ol><li>ALASKA</li><li>ALGERIA</li><li>AUSTRALIA</li><li>AUSTRIA</li><li>BAHRAIN</li><li>BANGLADESH</li><li>BELGIUM</li><li>BRAZIL</li><li>CANADA</li><li>CHINA</li><li>CROATIA</li><li>CYPRUS</li><li>CZECH REPUBLIC</li><li>DENMARK</li><li>EGYPT</li><li>FINLAND</li><li>FRANCE</li><li>GERMANY</li><li>GREECE</li><li>HONG KONG</li><li>INDIA</li><li>INDONESIA</li><li>IRAN</li><li>IRISH REPUBLIC</li><li>ITALY</li><li>JAPAN</li><li>JORDAN</li><li>KENYA</li><li>KOREA (SOUTH)</li><li>LEBANON</li><li>LIBYA</li><li>LUXEMBOURG</li><li>MALAYSIA</li><li>MAURITANIA</li><li>MAURITIUS</li><li>NEPAL</li><li>NETHERLANDS</li><li>NEW ZEALAND</li><li>NORWAY</li><li>OMAN</li><li>PAKISTAN</li><li>PALESTINE</li><li>PHILIPPINES</li><li>POLAND</li><li>PORTUGAL</li><li>QATAR</li><li>ROMANIA</li><li>RUSSIA</li><li>SAUDI ARABIA</li><li>SINGAPORE</li><li>SOMALIA</li><li>SOUTH AFRICA</li><li>SPAIN</li><li>SRI LANKA</li><li>SUDAN</li><li>SUDAN (SOUTH)</li><li>SWEDEN</li><li>SWITZERLAND</li><li>SYRIA</li><li>TAIWAN</li><li>THAILAND</li><li>TURKEY</li><li>UAE</li><li>UNITED KINGDOM</li><li>USA</li><li>YEMEN REPUBLIC</li></ol>",
+        "answer": "Prepaid international boosters are available in more than 60 countries.ALASKAALGERIAAUSTRALIAAUSTRIABAHRAINBANGLADESHBELGIUMBRAZILCANADACHINACROATIACYPRUSCZECH REPUBLICDENMARKEGYPTFINLANDFRANCEGERMANYGREECEHONG KONGINDIAINDONESIAIRANIRISH REPUBLICITALYJAPANJORDANKENYAKOREA (SOUTH)LEBANONLIBYALUXEMBOURGMALAYSIAMAURITANIAMAURITIUSNEPALNETHERLANDSNEW ZEALANDNORWAYOMANPAKISTANPALESTINEPHILIPPINESPOLANDPORTUGALQATARROMANIARUSSIASAUDI ARABIASINGAPORESOMALIASOUTH AFRICASPAINSRI LANKASUDANSUDAN (SOUTH)SWEDENSWITZERLANDSYRIATAIWANTHAILANDTURKEYUAEUNITED KINGDOMUSAYEMEN REPUBLIC",
+        "links": []
+      },
+      {
+        "index": 16,
+        "question": "What are the fair usage limits for unlimited social media usage?",
+        "answerHtml": "<p>The fair usage policy allows up to 150GB for social media usage.</p>",
+        "answer": "The fair usage policy allows up to 150GB for social media usage.",
+        "links": []
+      },
+      {
+        "index": 17,
+        "question": "What are the fair usage limits for unlimited internet usage?",
+        "answerHtml": "<p>You can enjoy up to 3TB of internet usage under the fair usage policy.</p>",
+        "answer": "You can enjoy up to 3TB of internet usage under the fair usage policy.",
+        "links": []
+      },
+      {
+        "index": 18,
+        "question": "Why does stc implement a Fair Usage Policy?",
+        "answerHtml": "<p>The Fair Usage Policy ensures that all users receive optimal service by preventing network congestion caused by excessive usage.</p>",
+        "answer": "The Fair Usage Policy ensures that all users receive optimal service by preventing network congestion caused by excessive usage.",
+        "links": []
+      },
+      {
+        "index": 19,
+        "question": "What happens if I exceed the fair usage limits?",
+        "answerHtml": "<p>If you exceed the fair usage limits, your service speed may be reduced or additional charges may apply, in accordance with the terms of your plan.</p>",
+        "answer": "If you exceed the fair usage limits, your service speed may be reduced or additional charges may apply, in accordance with the terms of your plan.",
+        "links": []
+      },
+      {
+        "index": 20,
+        "question": "Will unused benefits carry over to the next month?",
+        "answerHtml": "<p>No, unused benefits will not be carried over to the following month.</p>",
+        "answer": "No, unused benefits will not be carried over to the following month.",
+        "links": []
+      },
+      {
+        "index": 21,
+        "question": "How is 5G Advanced different from 5G?",
+        "answerHtml": "<p>5G Advanced is made to give you much faster speeds than 5G. It also offers lower latency (which means almost real-time response) and works better in busy or crowded areas.</p>",
+        "answer": "5G Advanced is made to give you much faster speeds than 5G. It also offers lower latency (which means almost real-time response) and works better in busy or crowded areas.",
+        "links": []
+      },
+      {
+        "index": 22,
+        "question": "Do I need a new SIM card to activate 5G Advanced?",
+        "answerHtml": "<p>If you have an iPhone, you’ll need to upgrade to an eSIM. If you’re using an Android device, you don’t need a new SIM. Just make sure your device supports 5G Advanced.</p>",
+        "answer": "If you have an iPhone, you’ll need to upgrade to an eSIM. If you’re using an Android device, you don’t need a new SIM. Just make sure your device supports 5G Advanced.",
+        "links": []
+      },
+      {
+        "index": 23,
+        "question": "What devices support 5G Advanced?",
+        "answerHtml": "<p>Most flagship smartphones released in 2024 and after support 5G Advanced. <a href=\"https://www.stc.com.kw/en/5g-advanced-compatible-devices\">Click here</a> to check if your device is compatible.</p>",
+        "answer": "Most flagship smartphones released in 2024 and after support 5G Advanced. Click here to check if your device is compatible.",
+        "links": [
+          {
+            "text": "Click here",
+            "href": "https://www.stc.com.kw/en/5g-advanced-compatible-devices"
+          }
+        ]
+      },
+      {
+        "index": 24,
+        "question": "How can I activate 5G Advanced on an iPhone?",
+        "answerHtml": "<p>First, update stc Carrier Settings:\r\n• Go to Settings → General → About\r\n• Pull down to refresh and tap Update if you see the option</p><p>Then, turn on 5G Advanced:\r\n• Go to Settings → Cellular → Voice &amp; Data\r\n• Choose 5G Auto</p><p>Make sure these are switched ON:\r\n• 5G Standalone\r\n• Voice over 5G Standalone</p>",
+        "answer": "First, update stc Carrier Settings: • Go to Settings → General → About • Pull down to refresh and tap Update if you see the optionThen, turn on 5G Advanced: • Go to Settings → Cellular → Voice & Data • Choose 5G AutoMake sure these are switched ON: • 5G Standalone • Voice over 5G Standalone",
+        "links": []
+      },
+      {
+        "index": 25,
+        "question": "How can I activate 5G Advanced on an Android?",
+        "answerHtml": "<p>• Check if your device supports 5G Advanced\r\n• Make sure you’re using a compatible SIM and plan\r\n• Call <a href=\"tel:102\">102</a> and our sales agent will add the service to your device for free</p>",
+        "answer": "• Check if your device supports 5G Advanced • Make sure you’re using a compatible SIM and plan • Call 102 and our sales agent will add the service to your device for free",
+        "links": [
+          {
+            "text": "102",
+            "href": "tel:102"
+          }
+        ]
+      },
+      {
+        "index": 26,
+        "question": "How can 5G Advanced improve my gaming and streaming?",
+        "answerHtml": "<p>Gamers will enjoy smooth, lag-free play even in crowded areas. Streamers can watch 4K or even 7K videos with no buffering. You’ll also get instant downloads and real-time uploads.</p>",
+        "answer": "Gamers will enjoy smooth, lag-free play even in crowded areas. Streamers can watch 4K or even 7K videos with no buffering. You’ll also get instant downloads and real-time uploads.",
+        "links": []
+      },
+      {
+        "index": 27,
+        "question": "How can I upgrade to 5G Advanced or add the service to my device?",
+        "answerHtml": "<p>It’s easy. Just call <a href=\"tel:102\">102</a> and our sales agent will help you get started.</p>",
+        "answer": "It’s easy. Just call 102 and our sales agent will help you get started.",
+        "links": [
+          {
+            "text": "102",
+            "href": "tel:102"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "help-center-faq-category-internet",
+    "title": "Internet",
+    "image": "/media/cws/sites/stc/1602614899356/account.png",
+    "faqs": [
+      {
+        "index": 0,
+        "question": "How can I benefit from stc internet?",
+        "answerHtml": "<p>We have made your choices easier with 4 simple plans, offering a wider selection of devices. Choose the commitment that suits your needs with greater flexibility, and have no worries about daily limits! There is no Fair Usage Policy to watch out for. Also, enjoy shared SIMs with our KD 16 internet plan.</p>",
+        "answer": "We have made your choices easier with 4 simple plans, offering a wider selection of devices. Choose the commitment that suits your needs with greater flexibility, and have no worries about daily limits! There is no Fair Usage Policy to watch out for. Also, enjoy shared SIMs with our KD 16 internet plan.",
+        "links": []
+      },
+      {
+        "index": 1,
+        "question": "Are the SIMs 5G and 4G compatible?",
+        "answerHtml": "<p>Yes, our SIMs are compatible with 5G and 4G technology to further enrich your <strong>stc</strong> internet experience.</p>",
+        "answer": "Yes, our SIMs are compatible with 5G and 4G technology to further enrich your stc internet experience.",
+        "links": []
+      },
+      {
+        "index": 2,
+        "question": "What’s the commitment period with devices?",
+        "answerHtml": "<p>All internet and gaming devices are available on 24 months commitment.</p>",
+        "answer": "All internet and gaming devices are available on 24 months commitment.",
+        "links": []
+      },
+      {
+        "index": 3,
+        "question": "Who is eligible for the new plans?",
+        "answerHtml": "<p>You just have to be a new or a renewal <strong>stc</strong> customer to be eligible for the new plan.</p>",
+        "answer": "You just have to be a new or a renewal stc customer to be eligible for the new plan.",
+        "links": []
+      },
+      {
+        "index": 4,
+        "question": "How do I manage my account?",
+        "answerHtml": "<p>You can make payments, add services or boosters to your plan as you wish. All you have to do is connect to the internet line you wish to pay for and visit <a href=\"https://pay.stc.com.kw/\">pay.stc.com.kw</a></p>",
+        "answer": "You can make payments, add services or boosters to your plan as you wish. All you have to do is connect to the internet line you wish to pay for and visit pay.stc.com.kw",
+        "links": [
+          {
+            "text": "pay.stc.com.kw",
+            "href": "https://pay.stc.com.kw/"
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "question": "What is the applied internet with my unlimited Internet in my FULL 5G internet?",
+        "answerHtml": "<p>The applied unlimited internet is <strong>10TB</strong></p>",
+        "answer": "The applied unlimited internet is 10TB",
+        "links": []
+      },
+      {
+        "index": 6,
+        "question": "What are the fair usage limits for unlimited internet usage?",
+        "answerHtml": "<p>10 TB</p>",
+        "answer": "10 TB",
+        "links": []
+      },
+      {
+        "index": 7,
+        "question": "What happens if I exceed the intenet capacity?",
+        "answerHtml": "<p>If you exceed the internet capacity, your service will stop , in accordance with the terms of your plan.</p>",
+        "answer": "If you exceed the internet capacity, your service will stop , in accordance with the terms of your plan.",
+        "links": []
+      },
+      {
+        "index": 8,
+        "question": "Will unused benefits carry over to the next month?",
+        "answerHtml": "<p>No, unused benefits will not be carried over to the following month.</p>",
+        "answer": "No, unused benefits will not be carried over to the following month.",
+        "links": []
+      },
+      {
+        "index": 9,
+        "question": "How is 5G Advanced different from 5G?",
+        "answerHtml": "<p>5G Advanced is made to give you much faster speeds than 5G. It also offers lower latency (which means almost real-time response) and works better in busy or crowded areas.</p>",
+        "answer": "5G Advanced is made to give you much faster speeds than 5G. It also offers lower latency (which means almost real-time response) and works better in busy or crowded areas.",
+        "links": []
+      },
+      {
+        "index": 10,
+        "question": "Do I need a new SIM card to activate 5G Advanced?",
+        "answerHtml": "<p>If you have an iPhone, you’ll need to upgrade to an eSIM. If you’re using an Android device, you don’t need a new SIM. Just make sure your device supports 5G Advanced.</p>",
+        "answer": "If you have an iPhone, you’ll need to upgrade to an eSIM. If you’re using an Android device, you don’t need a new SIM. Just make sure your device supports 5G Advanced.",
+        "links": []
+      },
+      {
+        "index": 11,
+        "question": "What devices support 5G Advanced?",
+        "answerHtml": "<p>Most flagship smartphones released in 2024 and after support 5G Advanced. <a href=\"https://www.stc.com.kw/en/5g-advanced-compatible-devices\">Click here</a> to check if your device is compatible.</p>",
+        "answer": "Most flagship smartphones released in 2024 and after support 5G Advanced. Click here to check if your device is compatible.",
+        "links": [
+          {
+            "text": "Click here",
+            "href": "https://www.stc.com.kw/en/5g-advanced-compatible-devices"
+          }
+        ]
+      },
+      {
+        "index": 12,
+        "question": "How can I activate 5G Advanced on an iPhone?",
+        "answerHtml": "<p>First, update stc Carrier Settings:\r\n• Go to Settings → General → About\r\n• Pull down to refresh and tap Update if you see the option</p><p>Then, turn on 5G Advanced:\r\n• Go to Settings → Cellular → Voice &amp; Data\r\n• Choose 5G Auto</p><p>Make sure these are switched ON:\r\n• 5G Standalone\r\n• Voice over 5G Standalone</p>",
+        "answer": "First, update stc Carrier Settings: • Go to Settings → General → About • Pull down to refresh and tap Update if you see the optionThen, turn on 5G Advanced: • Go to Settings → Cellular → Voice & Data • Choose 5G AutoMake sure these are switched ON: • 5G Standalone • Voice over 5G Standalone",
+        "links": []
+      },
+      {
+        "index": 13,
+        "question": "How can I activate 5G Advanced on an Android?",
+        "answerHtml": "<p>• Check if your device supports 5G Advanced\r\n• Make sure you’re using a compatible SIM and plan\r\n• Call <a href=\"tel:102\">102</a> and our sales agent will add the service to your device for free</p>",
+        "answer": "• Check if your device supports 5G Advanced • Make sure you’re using a compatible SIM and plan • Call 102 and our sales agent will add the service to your device for free",
+        "links": [
+          {
+            "text": "102",
+            "href": "tel:102"
+          }
+        ]
+      },
+      {
+        "index": 14,
+        "question": "How can 5G Advanced improve my gaming and streaming?",
+        "answerHtml": "<p>Gamers will enjoy smooth, lag-free play even in crowded areas. Streamers can watch 4K or even 7K videos with no buffering. You’ll also get instant downloads and real-time uploads.</p>",
+        "answer": "Gamers will enjoy smooth, lag-free play even in crowded areas. Streamers can watch 4K or even 7K videos with no buffering. You’ll also get instant downloads and real-time uploads.",
+        "links": []
+      },
+      {
+        "index": 15,
+        "question": "How can I upgrade to 5G Advanced or add the service to my device?",
+        "answerHtml": "<p>It’s easy. Just call <a href=\"tel:102\">102</a> and our sales agent will help you get started.</p>",
+        "answer": "It’s easy. Just call 102 and our sales agent will help you get started.",
+        "links": [
+          {
+            "text": "102",
+            "href": "tel:102"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "help-center-faq-category-baity5g",
+    "title": "baity 5G",
+    "image": "/media/cws/sites/stc/1602667392285/postpaid.png",
+    "faqs": [
+      {
+        "index": 0,
+        "question": "What is the baity 5G service that I can benefit from?",
+        "answerHtml": "<p>It offers you the best 5G internet signal for your home, providing the most stable and fastest possible connection. The signal is directed to a Mesh network to cover the widest possible area, meeting the needs of everyone in the household.</p>",
+        "answer": "It offers you the best 5G internet signal for your home, providing the most stable and fastest possible connection. The signal is directed to a Mesh network to cover the widest possible area, meeting the needs of everyone in the household.",
+        "links": []
+      },
+      {
+        "index": 1,
+        "question": "What are the baity 5G plans and how can I find the one that suits me most?",
+        "answerHtml": "<p>Your choices are now easier with three great plans: KD 12, KD 15, and KD 19. Each plan offers you a wider range of devices to choose from. Simply pick the commitment period that suits your needs, without worrying about daily usage limits.</p>",
+        "answer": "Your choices are now easier with three great plans: KD 12, KD 15, and KD 19. Each plan offers you a wider range of devices to choose from. Simply pick the commitment period that suits your needs, without worrying about daily usage limits.",
+        "links": []
+      },
+      {
+        "index": 2,
+        "question": "What is the coverage area of a single Mesh device package?",
+        "answerHtml": "<p>One mesh device covers an area of 400 square meters per floor.</p>",
+        "answer": "One mesh device covers an area of 400 square meters per floor.",
+        "links": []
+      },
+      {
+        "index": 3,
+        "question": "How can I determine my need for Mesh devices for my home?",
+        "answerHtml": "<p>You can find out by calling 102, visiting the branches, or through an on-site home visit (where suggestions are provided regarding additional devices and necessary cables for installation to ensure better signal coverage inside the home).</p>",
+        "answer": "You can find out by calling 102, visiting the branches, or through an on-site home visit (where suggestions are provided regarding additional devices and necessary cables for installation to ensure better signal coverage inside the home).",
+        "links": []
+      },
+      {
+        "index": 4,
+        "question": "Can I choose the foz service and the Static IP at the same time?",
+        "answerHtml": "<p>Both services cannot be added at the same time (the customer can choose either one according to their needs) based on the service addition terms.</p>",
+        "answer": "Both services cannot be added at the same time (the customer can choose either one according to their needs) based on the service addition terms.",
+        "links": []
+      },
+      {
+        "index": 5,
+        "question": "Are the SIMs 5G and 4G compatible?",
+        "answerHtml": "<p>Yes, our SIMs are compatible with 5G and 4G technology to further enrich your stc internet experience.</p>",
+        "answer": "Yes, our SIMs are compatible with 5G and 4G technology to further enrich your stc internet experience.",
+        "links": []
+      },
+      {
+        "index": 6,
+        "question": "What’s the commitment period with devices?",
+        "answerHtml": "<p>All internet devices are available with a 24-month commitment, as well as the premium 36-month option, which includes the foz gaming service.\r\nYou can also enjoy multiple Mesh devices with a 24-month commitment or choose the premium 36-month plan for even more value.</p>",
+        "answer": "All internet devices are available with a 24-month commitment, as well as the premium 36-month option, which includes the foz gaming service. You can also enjoy multiple Mesh devices with a 24-month commitment or choose the premium 36-month plan for even more value.",
+        "links": []
+      },
+      {
+        "index": 7,
+        "question": "Who is eligible for the new plans?",
+        "answerHtml": "<p>You just have to be a new or a renewal stc customer to be eligible for the new plan.</p>",
+        "answer": "You just have to be a new or a renewal stc customer to be eligible for the new plan.",
+        "links": []
+      },
+      {
+        "index": 8,
+        "question": "How do I manage my account?",
+        "answerHtml": "<p>You can make payments, by connecting to the internet line you wish to pay for and visit pay.stc.com.kw</p>",
+        "answer": "You can make payments, by connecting to the internet line you wish to pay for and visit pay.stc.com.kw",
+        "links": []
+      },
+      {
+        "index": 9,
+        "question": "What limits apply to the unlimited internet in my FULL 5G plan?",
+        "answerHtml": "<p>The Fair Usage Policy for the unlimited internet feature applies as follows: 10TB for the KD 22 plan, 5TB for the KD 18 plan, and 4TB for the KD 15 plan.</p>",
+        "answer": "The Fair Usage Policy for the unlimited internet feature applies as follows: 10TB for the KD 22 plan, 5TB for the KD 18 plan, and 4TB for the KD 15 plan.",
+        "links": []
+      },
+      {
+        "index": 10,
+        "question": "What are the fair usage limits for unlimited internet usage?",
+        "answerHtml": "<p>There is no fair usage policy</p>",
+        "answer": "There is no fair usage policy",
+        "links": []
+      },
+      {
+        "index": 11,
+        "question": "What happens if I exceed the internet capacity?",
+        "answerHtml": "<p>If you exceed the internet capacity, your service will stop, in accordance with the terms of your plan.</p>",
+        "answer": "If you exceed the internet capacity, your service will stop, in accordance with the terms of your plan.",
+        "links": []
+      },
+      {
+        "index": 12,
+        "question": "How is 5G Advanced different from 5G?",
+        "answerHtml": "<p>5G Advanced is made to give you much faster speeds than 5G. It also offers lower latency (which means almost real-time response) and works better in busy or crowded areas.</p>",
+        "answer": "5G Advanced is made to give you much faster speeds than 5G. It also offers lower latency (which means almost real-time response) and works better in busy or crowded areas.",
+        "links": []
+      },
+      {
+        "index": 13,
+        "question": "Do I need a new SIM card to activate 5G Advanced?",
+        "answerHtml": "<p>If you have an iPhone, you’ll need to upgrade to an eSIM. If you’re using an Android device, you don’t need a new SIM. Just make sure your device supports 5G Advanced.</p>",
+        "answer": "If you have an iPhone, you’ll need to upgrade to an eSIM. If you’re using an Android device, you don’t need a new SIM. Just make sure your device supports 5G Advanced.",
+        "links": []
+      },
+      {
+        "index": 14,
+        "question": "What devices support 5G Advanced?",
+        "answerHtml": "<p>Most flagship smartphones released in 2024 and after support 5G Advanced. <a href=\"https://www.stc.com.kw/en/5g-advanced-compatible-devices\">Click here</a> to check if your device is compatible.</p>",
+        "answer": "Most flagship smartphones released in 2024 and after support 5G Advanced. Click here to check if your device is compatible.",
+        "links": [
+          {
+            "text": "Click here",
+            "href": "https://www.stc.com.kw/en/5g-advanced-compatible-devices"
+          }
+        ]
+      },
+      {
+        "index": 15,
+        "question": "How can I activate 5G Advanced on an iPhone?",
+        "answerHtml": "<p>First, update stc Carrier Settings:\r\n• Go to Settings → General → About\r\n• Pull down to refresh and tap Update if you see the option</p><p>Then, turn on 5G Advanced:\r\n• Go to Settings → Cellular → Voice &amp; Data\r\n• Choose 5G Auto</p><p>Make sure these are switched ON:\r\n• 5G Standalone\r\n• Voice over 5G Standalone</p>",
+        "answer": "First, update stc Carrier Settings: • Go to Settings → General → About • Pull down to refresh and tap Update if you see the optionThen, turn on 5G Advanced: • Go to Settings → Cellular → Voice & Data • Choose 5G AutoMake sure these are switched ON: • 5G Standalone • Voice over 5G Standalone",
+        "links": []
+      },
+      {
+        "index": 16,
+        "question": "How can I activate 5G Advanced on an Android?",
+        "answerHtml": "<p>• Check if your device supports 5G Advanced\r\n• Make sure you’re using a compatible SIM and plan\r\n• Call <a href=\"tel:102\">102</a> and our sales agent will add the service to your device for free</p>",
+        "answer": "• Check if your device supports 5G Advanced • Make sure you’re using a compatible SIM and plan • Call 102 and our sales agent will add the service to your device for free",
+        "links": [
+          {
+            "text": "102",
+            "href": "tel:102"
+          }
+        ]
+      },
+      {
+        "index": 17,
+        "question": "How can 5G Advanced improve my gaming and streaming?",
+        "answerHtml": "<p>Gamers will enjoy smooth, lag-free play even in crowded areas. Streamers can watch 4K or even 7K videos with no buffering. You’ll also get instant downloads and real-time uploads.</p>",
+        "answer": "Gamers will enjoy smooth, lag-free play even in crowded areas. Streamers can watch 4K or even 7K videos with no buffering. You’ll also get instant downloads and real-time uploads.",
+        "links": []
+      },
+      {
+        "index": 18,
+        "question": "How can I upgrade to 5G Advanced or add the service to my device?",
+        "answerHtml": "<p>It’s easy. Just call <a href=\"tel:102\">102</a> and our sales agent will help you get started.</p>",
+        "answer": "It’s easy. Just call 102 and our sales agent will help you get started.",
+        "links": [
+          {
+            "text": "102",
+            "href": "tel:102"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "help-center-faq-category-baity5gaman",
+    "title": "baity 5G aman",
+    "image": "/media/cws/sites/stc/1602674071709/postpaid.png",
+    "faqs": [
+      {
+        "index": 0,
+        "question": "What type of cameras does baity 5G Aman provide?",
+        "answerHtml": "<p>stc provides two types of cameras from one of the top 3 brands worldwide, Dahua, Bullet and eyeball cameras, The bullet camera looks in one direction. It's best for your gate, driveway, or front door. The eyeball camera sees a wider area, so it's better for the yard or open spaces. Both give a clear picture and stay in colour at night. You can mix the two.</p>",
+        "answer": "stc provides two types of cameras from one of the top 3 brands worldwide, Dahua, Bullet and eyeball cameras, The bullet camera looks in one direction. It's best for your gate, driveway, or front door. The eyeball camera sees a wider area, so it's better for the yard or open spaces. Both give a clear picture and stay in colour at night. You can mix the two.",
+        "links": []
+      },
+      {
+        "index": 1,
+        "question": "Is the installation free? What do I get?",
+        "answerHtml": "<p>Yes. We fit the cameras and the recorder, run the wiring, set everything up, and show you how to use the app before we leave. This covers up to 30 meters of cable and 4 meters of piping for each camera. If your home needs more, we measure it and tell you the cost first — we never start work without your OK.</p>",
+        "answer": "Yes. We fit the cameras and the recorder, run the wiring, set everything up, and show you how to use the app before we leave. This covers up to 30 meters of cable and 4 meters of piping for each camera. If your home needs more, we measure it and tell you the cost first — we never start work without your OK.",
+        "links": []
+      },
+      {
+        "index": 2,
+        "question": "How long do you keep the videos?",
+        "answerHtml": "<p>Up to 30 days, save locally on the recorder in your home. When it gets full, the oldest videos are deleted on their own. You don't have to do anything.</p>",
+        "answer": "Up to 30 days, save locally on the recorder in your home. When it gets full, the oldest videos are deleted on their own. You don't have to do anything.",
+        "links": []
+      },
+      {
+        "index": 3,
+        "question": "What's the difference between the two cameras?",
+        "answerHtml": "<p>stc provides two types of cameras from one of the top 3 brands worldwide, Dahua, Bullet and eyeball cameras, The bullet camera looks in one direction. It's best for your gate, driveway, or front door. The eyeball camera sees a wider area, so it's better for the yard or open spaces. Both give a clear picture and stay in colour at night. You can mix the two.</p>",
+        "answer": "stc provides two types of cameras from one of the top 3 brands worldwide, Dahua, Bullet and eyeball cameras, The bullet camera looks in one direction. It's best for your gate, driveway, or front door. The eyeball camera sees a wider area, so it's better for the yard or open spaces. Both give a clear picture and stay in colour at night. You can mix the two.",
+        "links": []
+      },
+      {
+        "index": 4,
+        "question": "How many cameras do I need?",
+        "answerHtml": "<p>2 cameras cover your gate and one other spot. 4 cameras cover the main sides and doors of a normal villa. 8 cameras cover a large house all the way around. The packages you can choose from depend on your baity 5G plan.</p>",
+        "answer": "2 cameras cover your gate and one other spot. 4 cameras cover the main sides and doors of a normal villa. 8 cameras cover a large house all the way around. The packages you can choose from depend on your baity 5G plan.",
+        "links": []
+      },
+      {
+        "index": 5,
+        "question": "Will you damage my walls?",
+        "answerHtml": "<p>No. We run the wiring through the ceiling, along the walls, or in neat piping outside. If your house is still being built, the wiring goes inside the pipes already in the walls, so nothing shows at all. We don't break into finished walls, and if a camera spot needs it, we talk to you first.</p>",
+        "answer": "No. We run the wiring through the ceiling, along the walls, or in neat piping outside. If your house is still being built, the wiring goes inside the pipes already in the walls, so nothing shows at all. We don't break into finished walls, and if a camera spot needs it, we talk to you first.",
+        "links": []
+      },
+      {
+        "index": 6,
+        "question": "Can I check my cameras when I'm not home?",
+        "answerHtml": "<p>Yes. Open the app from anywhere with internet to watch live, go back and see old videos, and get an alert when someone is around the house. You can also let other people in your family use it.</p>",
+        "answer": "Yes. Open the app from anywhere with internet to watch live, go back and see old videos, and get an alert when someone is around the house. You can also let other people in your family use it.",
+        "links": []
+      },
+      {
+        "index": 7,
+        "question": "Where are my videos saved? Can anyone else see them?",
+        "answerHtml": "<p>They're saved locally on the recorder inside your house — not online. So, there's nothing extra to pay, and no copy of your video anywhere outside your home. Only you and the people you choose can see it.</p>",
+        "answer": "They're saved locally on the recorder inside your house — not online. So, there's nothing extra to pay, and no copy of your video anywhere outside your home. Only you and the people you choose can see it.",
+        "links": []
+      },
+      {
+        "index": 8,
+        "question": "Do the cameras record sound?",
+        "answerHtml": "<p>Yes, every camera has a microphone. You can turn the sound off if you prefer. The technician sets up each camera with you, so you decide what it looks at.</p>",
+        "answer": "Yes, every camera has a microphone. You can turn the sound off if you prefer. The technician sets up each camera with you, so you decide what it looks at.",
+        "links": []
+      },
+      {
+        "index": 9,
+        "question": "What if a camera stops working?",
+        "answerHtml": "<p>Just tell stc and our team will take care of it. If the whole system is down, we come within 24 hours. For one camera or an app problem, within 48 hours. If the camera itself is faulty, we fix or replace it free in the first year.</p>",
+        "answer": "Just tell stc and our team will take care of it. If the whole system is down, we come within 24 hours. For one camera or an app problem, within 48 hours. If the camera itself is faulty, we fix or replace it free in the first year.",
+        "links": []
+      },
+      {
+        "index": 10,
+        "question": "Do I pay for a visit?",
+        "answerHtml": "<p>Not if something is broken. But if the damage was an accident, misuse or water, or if the first year has passed, we tell you the cost before we do anything. If you just want a camera moved, there's a small visit fee.</p>",
+        "answer": "Not if something is broken. But if the damage was an accident, misuse or water, or if the first year has passed, we tell you the cost before we do anything. If you just want a camera moved, there's a small visit fee.",
+        "links": []
+      }
+    ]
+  },
+  {
+    "id": "help-center-faq-category-roaming",
+    "title": "Roaming",
+    "image": "/media/cws/sites/stc/1602614900634/account.png",
+    "faqs": [
+      {
+        "index": 0,
+        "question": "Is there a daily limit?",
+        "answerHtml": "<p>Yes. For Turkey and GCC roaming plans, the daily limit is 100GB. For global roaming plans, there is no daily limit.</p>",
+        "answer": "Yes. For Turkey and GCC roaming plans, the daily limit is 100GB. For global roaming plans, there is no daily limit.",
+        "links": []
+      },
+      {
+        "index": 1,
+        "question": "In which countries does stc roam work?",
+        "answerHtml": "<p>stc roam works in over <a href=\"https://www.stc.com.kw/en/roaming-rates\">150 countries worldwide</a> , with strong coverage across popular destinations.</p>",
+        "answer": "stc roam works in over 150 countries worldwide , with strong coverage across popular destinations.",
+        "links": [
+          {
+            "text": "150 countries worldwide",
+            "href": "https://www.stc.com.kw/en/roaming-rates"
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "question": "How do I activate roaming before or during my trip?",
+        "answerHtml": "<p>You can activate stc roam easily via the mystc KW app, stc website, by visiting an stc branch, or by calling 102.</p>",
+        "answer": "You can activate stc roam easily via the mystc KW app, stc website, by visiting an stc branch, or by calling 102.",
+        "links": []
+      },
+      {
+        "index": 3,
+        "question": "Will it work automatically when I land?",
+        "answerHtml": "<p>Yes. As long as roaming is enabled on your device, your phone will connect automatically upon arrival. In some cases, you may need to select a network manually.</p>",
+        "answer": "Yes. As long as roaming is enabled on your device, your phone will connect automatically upon arrival. In some cases, you may need to select a network manually.",
+        "links": []
+      },
+      {
+        "index": 4,
+        "question": "What if I face connection issues while abroad?",
+        "answerHtml": "<p>Restart your device or try selecting another supported network. If the issue continues, contact stc customer support at <a href=\"tel:102\">102</a> for assistance.</p>",
+        "answer": "Restart your device or try selecting another supported network. If the issue continues, contact stc customer support at 102 for assistance.",
+        "links": [
+          {
+            "text": "102",
+            "href": "tel:102"
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "question": "Are calls and SMS included?",
+        "answerHtml": "<p>stc roam focuses on internet access. Calls and SMS are charged separately according to roaming rates.</p>",
+        "answer": "stc roam focuses on internet access. Calls and SMS are charged separately according to roaming rates.",
+        "links": []
+      },
+      {
+        "index": 6,
+        "question": "Are roaming bundles automatically renewed?",
+        "answerHtml": "<p>Only 1-day bundles are automatically renewed for postpaid customers and activate once you are outside Kuwait.\r\nAll other bundles, including prepaid, must be activated manually.</p>",
+        "answer": "Only 1-day bundles are automatically renewed for postpaid customers and activate once you are outside Kuwait. All other bundles, including prepaid, must be activated manually.",
+        "links": []
+      }
+    ]
+  },
+  {
+    "id": "help-center-faq-category-qitaf",
+    "title": "qitaf",
+    "image": "/media/cws/sites/stc/1602614900282/account.png",
+    "faqs": [
+      {
+        "index": 0,
+        "question": "Do I have to pay any fees when I register for the program?",
+        "answerHtml": "<p>No, the registration for the program is absolutely free.</p>",
+        "answer": "No, the registration for the program is absolutely free.",
+        "links": []
+      },
+      {
+        "index": 1,
+        "question": "How can I check my points?",
+        "answerHtml": "<p>. Through <a href=\"https://cws.stc.com.kw/sites/stckw/mystcappkw\"><strong>mystc app</strong></a> or <a href=\"https://www.stc.com.kw/en\"><strong>stc.com.kw</strong></a>\r\n. <a href=\"javascript:void(0)\">Send \"Q\" to 999</a> via SMS\r\n. Dial <a href=\"tel:*9991#\">9991#</a></p>",
+        "answer": ". Through mystc app or stc.com.kw . Send \"Q\" to 999 via SMS . Dial 9991#",
+        "links": [
+          {
+            "text": "mystc app",
+            "href": "https://cws.stc.com.kw/sites/stckw/mystcappkw"
+          },
+          {
+            "text": "stc.com.kw",
+            "href": "https://www.stc.com.kw/en"
+          },
+          {
+            "text": "Send \"Q\" to 999",
+            "href": "javascript:void(0)"
+          },
+          {
+            "text": "9991#",
+            "href": "tel:*9991#"
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "question": "Will I earn points for partial payment of invoice?",
+        "answerHtml": "<p>Yes, any payments, whether full or partial, will allow you to earn points, provided your mobile number is not suspended.</p>",
+        "answer": "Yes, any payments, whether full or partial, will allow you to earn points, provided your mobile number is not suspended.",
+        "links": []
+      },
+      {
+        "index": 3,
+        "question": "When can I redeem my points?",
+        "answerHtml": "<p>You can start redeeming your points once you collect a minimum of 50 points, whether you have a prepaid number or postpaid number.</p>",
+        "answer": "You can start redeeming your points once you collect a minimum of 50 points, whether you have a prepaid number or postpaid number.",
+        "links": []
+      },
+      {
+        "index": 4,
+        "question": "What is the validity of the points?",
+        "answerHtml": "<p>One year from the earning date.</p>",
+        "answer": "One year from the earning date.",
+        "links": []
+      },
+      {
+        "index": 5,
+        "question": "How long will it take to upgrade to a higher tier?",
+        "answerHtml": "<p>The tier validity is one year, however, <strong>stc</strong> will check your account every month to evaluate if you’ve gained the minimum required points to be promoted to a higher tier.</p>",
+        "answer": "The tier validity is one year, however, stc will check your account every month to evaluate if you’ve gained the minimum required points to be promoted to a higher tier.",
+        "links": []
+      },
+      {
+        "index": 6,
+        "question": "I have several mobile numbers that are enrolled in the program? How can I benefit from the points earned under each number?",
+        "answerHtml": "<p>The ‘Combined Points Collection’ feature will allow you to gather the points of all your numbers under your master line, which you can then redeem for rewards of your choice.</p>",
+        "answer": "The ‘Combined Points Collection’ feature will allow you to gather the points of all your numbers under your master line, which you can then redeem for rewards of your choice.",
+        "links": []
+      },
+      {
+        "index": 7,
+        "question": "Can I redeem my points at the partner’s point-of-sale if my stc line is not available with me?",
+        "answerHtml": "<p>It is not possible to redeem your points without your stc line, as you’ll receive a password on your number, which is mandatory to complete the redemption transaction.</p>",
+        "answer": "It is not possible to redeem your points without your stc line, as you’ll receive a password on your number, which is mandatory to complete the redemption transaction.",
+        "links": []
+      },
+      {
+        "index": 8,
+        "question": "Is there a cap for the number of points that can be redeemed during the month?",
+        "answerHtml": "<p>No, there’s no upper limit to the number of points you can redeem in a month.</p>",
+        "answer": "No, there’s no upper limit to the number of points you can redeem in a month.",
+        "links": []
+      },
+      {
+        "index": 9,
+        "question": "Can I redeem my points if my line is barred or disconnected?",
+        "answerHtml": "<p>No, your line must be active for you to redeem your points.</p>",
+        "answer": "No, your line must be active for you to redeem your points.",
+        "links": []
+      },
+      {
+        "index": 10,
+        "question": "In case I transfer the line ownership from my name to a friend’s name, will the balance points get transferred as well?",
+        "answerHtml": "<p>No, any remaining points will be cleared in case of transfer of ownership or line termination.</p>",
+        "answer": "No, any remaining points will be cleared in case of transfer of ownership or line termination.",
+        "links": []
+      },
+      {
+        "index": 11,
+        "question": "What type of numbers are not eligible for qitaf?",
+        "answerHtml": "<p>Subscription numbers that have commercial behavior of any kind are not eligible to enroll to qitaf program, and <strong>stc</strong> shall have the right to disqualify those numbers from qitaf program &amp; reset their points at <strong>stc</strong>’s sole desecration</p>",
+        "answer": "Subscription numbers that have commercial behavior of any kind are not eligible to enroll to qitaf program, and stc shall have the right to disqualify those numbers from qitaf program & reset their points at stc’s sole desecration",
+        "links": []
+      },
+      {
+        "index": 12,
+        "question": "How can prepaid customers earn qitaf points?",
+        "answerHtml": "<p>Prepaid customers can earn qitaf points by spending on plans, bundles and add-ons or by using PAYG. For KD 1 gets you 1 point. Spends under KD 1 , and credit transfers will not be considered for points.</p>",
+        "answer": "Prepaid customers can earn qitaf points by spending on plans, bundles and add-ons or by using PAYG. For KD 1 gets you 1 point. Spends under KD 1 , and credit transfers will not be considered for points.",
+        "links": []
+      }
+    ]
+  },
+  {
+    "id": "help-center-faq-category-vas",
+    "title": "Value Added Services",
+    "image": "/media/cws/sites/stc/1602618272872/account.png",
+    "faqs": [
+      {
+        "index": 0,
+        "question": "What are Value Added Services (VAS)?",
+        "answerHtml": "<p>Value Added Services are special services that we offer to enrich your experience with entertainment, gaming, infotainment and more.</p>",
+        "answer": "Value Added Services are special services that we offer to enrich your experience with entertainment, gaming, infotainment and more.",
+        "links": []
+      },
+      {
+        "index": 1,
+        "question": "What are the different categories under VAS?",
+        "answerHtml": "<p>Value Added Services include:</p><ul><li>Direct billing services - Apple, Google, Huawei, etc.</li><li>Ring Back Tone (RBT).</li><li>Evouchers – iTunes, PlayStation, PUBG, Free Fire, Roblox, Fortnite, Razer Gold, Minecraft and much more.</li><li>International credit transfer.</li><li>Music – Anghami.</li><li>Video streaming –  Shahid VIP, OSN, STARZPLAY, etc.</li><li>Subscription services – gaming, infotainment, entertainment, Islamic, voting, competitions, IVR, etc.</li><li>Ministry services – PACI, MOI.</li><li>On demand services.</li><li>Banking services.</li></ul>",
+        "answer": "Value Added Services include:Direct billing services - Apple, Google, Huawei, etc.Ring Back Tone (RBT).Evouchers – iTunes, PlayStation, PUBG, Free Fire, Roblox, Fortnite, Razer Gold, Minecraft and much more.International credit transfer.Music – Anghami.Video streaming – Shahid VIP, OSN, STARZPLAY, etc.Subscription services – gaming, infotainment, entertainment, Islamic, voting, competitions, IVR, etc.Ministry services – PACI, MOI.On demand services.Banking services.",
+        "links": []
+      },
+      {
+        "index": 2,
+        "question": "Who can use VAS?",
+        "answerHtml": "<p>VAS is available for all our postpaid and prepaid customers, except corporate customers, who can only access our ministry services and <strong>stc tv.</strong></p>",
+        "answer": "VAS is available for all our postpaid and prepaid customers, except corporate customers, who can only access our ministry services and stc tv.",
+        "links": []
+      }
+    ]
+  },
+  {
+    "id": "help-center-faq-category-youth",
+    "title": "youth",
+    "image": "/media/cws/sites/stc/1602654351112/account.png",
+    "faqs": [
+      {
+        "index": 0,
+        "question": "What is youth from stc?",
+        "answerHtml": "<p>youth from <strong>stc</strong> is a program designed to support and empower young customers, particularly university students and early career professionals under the age of 24. It offers postpaid plans specifically tailored to meet their unique needs.</p>",
+        "answer": "youth from stc is a program designed to support and empower young customers, particularly university students and early career professionals under the age of 24. It offers postpaid plans specifically tailored to meet their unique needs.",
+        "links": []
+      },
+      {
+        "index": 1,
+        "question": "Why join youth from stc?",
+        "answerHtml": "<p>Whether you're embarking on your career or you are an university student , youth plans provides the best benefits for calls, internet, roaming, and entertainment. Plus, you can enjoy great discounts on devices and monthly offers.</p>",
+        "answer": "Whether you're embarking on your career or you are an university student , youth plans provides the best benefits for calls, internet, roaming, and entertainment. Plus, you can enjoy great discounts on devices and monthly offers.",
+        "links": []
+      },
+      {
+        "index": 2,
+        "question": "How to join youth from stc?",
+        "answerHtml": "<p>You can subscribe to youth plans your plan through our digital channels – website and my stc KW app, call 115, or visit any <strong>stc</strong> branch.</p>",
+        "answer": "You can subscribe to youth plans your plan through our digital channels – website and my stc KW app, call 115, or visit any stc branch.",
+        "links": []
+      },
+      {
+        "index": 3,
+        "question": "How can I activate my plan’s Roaming internet?",
+        "answerHtml": "<p>Once you’ve reached your destination, you can simply toggle on the internet Roaming from your mobile phone’s settings and the internet will activate automatically.</p>",
+        "answer": "Once you’ve reached your destination, you can simply toggle on the internet Roaming from your mobile phone’s settings and the internet will activate automatically.",
+        "links": []
+      },
+      {
+        "index": 4,
+        "question": "What happens once I’ve consumed all my free Roaming internet?",
+        "answerHtml": "<p>Every plan comes with a Roaming internet allowance, which is renewable on a yearly basis during the commitment period. For example, on a 24-month KD 11 contract, you will get 10GB of Roaming internet per 12-month period - so 20GB in total. If you happen to consume all 10GB in your first year, you would have to purchase a Roaming add-on plan.</p>",
+        "answer": "Every plan comes with a Roaming internet allowance, which is renewable on a yearly basis during the commitment period. For example, on a 24-month KD 11 contract, you will get 10GB of Roaming internet per 12-month period - so 20GB in total. If you happen to consume all 10GB in your first year, you would have to purchase a Roaming add-on plan.",
+        "links": []
+      },
+      {
+        "index": 5,
+        "question": "What is the complimentary gaming service available in the KD 22 plan, and what does it do?",
+        "answerHtml": "<p>It’s called foz and it works to stabilize your internet performance by improving your PING and reducing your jitter, which takes your online gaming experience up a few notches. Less lagging, more playing! However, it’s only available during your commitment period, after which you would have to install it for KD 5 monthly on an internet line.</p>",
+        "answer": "It’s called foz and it works to stabilize your internet performance by improving your PING and reducing your jitter, which takes your online gaming experience up a few notches. Less lagging, more playing! However, it’s only available during your commitment period, after which you would have to install it for KD 5 monthly on an internet line.",
+        "links": []
+      },
+      {
+        "index": 6,
+        "question": "How does sharing SIM internet work?",
+        "answerHtml": "<p>On the KD 22 plan, the available quota will be shared between the primary voice SIM card and the shared internet SIM card. For example, you could use 200GB on your primary voice SIM card and share 1TB on your shared internet SIM card.</p>",
+        "answer": "On the KD 22 plan, the available quota will be shared between the primary voice SIM card and the shared internet SIM card. For example, you could use 200GB on your primary voice SIM card and share 1TB on your shared internet SIM card.",
+        "links": []
+      },
+      {
+        "index": 7,
+        "question": "What are my entertainment content options?",
+        "answerHtml": "<p>On KD 7 plans, you can choose 1 of 3 free entertainment content options, which include Shahid, OSN+ or Anghami. On KD 11 plans, you can choose 1 of 3 free entertainment content options which include Shahid,  OSN+ or Anghami. On KD 22 plans, you can choose ALL free entertainment content options, which include Shahid, OSN+ or Anghami. All entertainment content is available for 6 months for free, after which the service renews automatically for a small fee.</p>",
+        "answer": "On KD 7 plans, you can choose 1 of 3 free entertainment content options, which include Shahid, OSN+ or Anghami. On KD 11 plans, you can choose 1 of 3 free entertainment content options which include Shahid, OSN+ or Anghami. On KD 22 plans, you can choose ALL free entertainment content options, which include Shahid, OSN+ or Anghami. All entertainment content is available for 6 months for free, after which the service renews automatically for a small fee.",
+        "links": []
+      },
+      {
+        "index": 8,
+        "question": "Which applications are included as part of “unlimited social media”?",
+        "answerHtml": "<p>You can use all the following apps without reducing the main plan quota. Apps include Youtube, WhatsApp, Instagram, X (formerly Twitter), Snapchat, Twitch, Discord, TikTok, Zoom, Teams, Threads, Viber, Facebook, Clubhouse and WeChat.</p>",
+        "answer": "You can use all the following apps without reducing the main plan quota. Apps include Youtube, WhatsApp, Instagram, X (formerly Twitter), Snapchat, Twitch, Discord, TikTok, Zoom, Teams, Threads, Viber, Facebook, Clubhouse and WeChat.",
+        "links": []
+      },
+      {
+        "index": 9,
+        "question": "How can I become eligible for the partners’ offers?",
+        "answerHtml": "<p>You’re automatically eligible once you subscribe to one of our postpaid youth plans. You’ll enjoy instant monthly offers from each of our partners.</p>",
+        "answer": "You’re automatically eligible once you subscribe to one of our postpaid youth plans. You’ll enjoy instant monthly offers from each of our partners.",
+        "links": []
+      },
+      {
+        "index": 10,
+        "question": "What happens once my monthly commitment is concluded?",
+        "answerHtml": "<p>If there was an ongoing instalment payment for a device, it will be deducted from your monthly bill, along with any extra benefits you may have received during the commitment period. You can continue to pay for your basic plan to get your basic benefits.</p>",
+        "answer": "If there was an ongoing instalment payment for a device, it will be deducted from your monthly bill, along with any extra benefits you may have received during the commitment period. You can continue to pay for your basic plan to get your basic benefits.",
+        "links": []
+      },
+      {
+        "index": 11,
+        "question": "Is there a Fair Usage Policy?",
+        "answerHtml": "<p>Yes. For unlimited stc to stc calls, it includes up to 21,600 minutes. For the unlimited social media access, it includes up to 150GB. For the unlimited internet, it includes up to 3TB.</p>",
+        "answer": "Yes. For unlimited stc to stc calls, it includes up to 21,600 minutes. For the unlimited social media access, it includes up to 150GB. For the unlimited internet, it includes up to 3TB.",
+        "links": []
+      },
+      {
+        "index": 12,
+        "question": "How is 5G Advanced different from 5G?",
+        "answerHtml": "<p>5G Advanced is made to give you much faster speeds than 5G. It also offers lower latency (which means almost real-time response) and works better in busy or crowded areas.</p>",
+        "answer": "5G Advanced is made to give you much faster speeds than 5G. It also offers lower latency (which means almost real-time response) and works better in busy or crowded areas.",
+        "links": []
+      },
+      {
+        "index": 13,
+        "question": "Do I need a new SIM card to activate 5G Advanced?",
+        "answerHtml": "<p>If you have an iPhone, you’ll need to upgrade to an eSIM. If you’re using an Android device, you don’t need a new SIM. Just make sure your device supports 5G Advanced.</p>",
+        "answer": "If you have an iPhone, you’ll need to upgrade to an eSIM. If you’re using an Android device, you don’t need a new SIM. Just make sure your device supports 5G Advanced.",
+        "links": []
+      },
+      {
+        "index": 14,
+        "question": "What devices support 5G Advanced?",
+        "answerHtml": "<p>Most flagship smartphones released in 2024 and after support 5G Advanced. <a href=\"https://www.stc.com.kw/en/5g-advanced-compatible-devices\">Click here</a> to check if your device is compatible.</p>",
+        "answer": "Most flagship smartphones released in 2024 and after support 5G Advanced. Click here to check if your device is compatible.",
+        "links": [
+          {
+            "text": "Click here",
+            "href": "https://www.stc.com.kw/en/5g-advanced-compatible-devices"
+          }
+        ]
+      },
+      {
+        "index": 15,
+        "question": "How can I activate 5G Advanced on an iPhone?",
+        "answerHtml": "<p>First, update stc Carrier Settings:\r\n• Go to Settings → General → About\r\n• Pull down to refresh and tap Update if you see the option</p><p>Then, turn on 5G Advanced:\r\n• Go to Settings → Cellular → Voice &amp; Data\r\n• Choose 5G Auto</p><p>Make sure these are switched ON:\r\n• 5G Standalone\r\n• Voice over 5G Standalone</p>",
+        "answer": "First, update stc Carrier Settings: • Go to Settings → General → About • Pull down to refresh and tap Update if you see the optionThen, turn on 5G Advanced: • Go to Settings → Cellular → Voice & Data • Choose 5G AutoMake sure these are switched ON: • 5G Standalone • Voice over 5G Standalone",
+        "links": []
+      },
+      {
+        "index": 16,
+        "question": "How can I activate 5G Advanced on an Android?",
+        "answerHtml": "<p>• Check if your device supports 5G Advanced\r\n• Make sure you’re using a compatible SIM and plan\r\n• Call <a href=\"tel:102\">102</a> and our sales agent will add the service to your device for free</p>",
+        "answer": "• Check if your device supports 5G Advanced • Make sure you’re using a compatible SIM and plan • Call 102 and our sales agent will add the service to your device for free",
+        "links": [
+          {
+            "text": "102",
+            "href": "tel:102"
+          }
+        ]
+      },
+      {
+        "index": 17,
+        "question": "How can 5G Advanced improve my gaming and streaming?",
+        "answerHtml": "<p>Gamers will enjoy smooth, lag-free play even in crowded areas. Streamers can watch 4K or even 7K videos with no buffering. You’ll also get instant downloads and real-time uploads.</p>",
+        "answer": "Gamers will enjoy smooth, lag-free play even in crowded areas. Streamers can watch 4K or even 7K videos with no buffering. You’ll also get instant downloads and real-time uploads.",
+        "links": []
+      },
+      {
+        "index": 18,
+        "question": "How can I upgrade to 5G Advanced or add the service to my device?",
+        "answerHtml": "<p>It’s easy. Just call <a href=\"tel:102\">102</a> and our sales agent will help you get started.</p>",
+        "answer": "It’s easy. Just call 102 and our sales agent will help you get started.",
+        "links": [
+          {
+            "text": "102",
+            "href": "tel:102"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "helpcenter-most-searched",
+    "title": "Most searched",
+    "image": "/media/cws/sites/stc/1602666528314/account.png",
+    "featured": true,
+    "faqs": [
+      {
+        "question": "How can I get the FULL 5G on my router?",
+        "answerHtml": "<p><strong>stc</strong> customers will be automatically upgraded to FULL 5G, provided their device is compatible, bought from <strong>stc</strong> and connected to the <strong>stc</strong> network. New customers can simply buy the routers from us and connect to our network to enjoy FULL 5G.</p>",
+        "answer": "stc customers will be automatically upgraded to FULL 5G, provided their device is compatible, bought from stc and connected to the stc network. New customers can simply buy the routers from us and connect to our network to enjoy FULL 5G."
+      },
+      {
+        "question": "How can I check if my roaming service is activated?",
+        "answerHtml": "<p>You can check the status of your roaming service on <strong>mystc</strong> app by tapping on ‘See Details’ from the main menu and choosing ‘Subscriptions’, this will show you what roaming services are active on your subscription</p>",
+        "answer": "You can check the status of your roaming service on mystc app by tapping on ‘See Details’ from the main menu and choosing ‘Subscriptions’, this will show you what roaming services are active on your subscription"
+      },
+      {
+        "question": "What are the advantages of SA network over NSA?",
+        "answerHtml": "<p>• Fully utilizes 5G network capabilities such as low latency and enables many devices to connect while maintaining high download speeds.\r\n• Enhanced security and encryption.\r\n• Provides better 5G coverage for higher floors.\r\n• Less mobile power consumption.\r\n• 5G SA will pave the way for smart cities, vehicles and industries with its ultra‑reliable low latency, support for many connected devices and enhanced bandwidth.\r\n• Introduces reliable virtual‑reality scenarios, such as VR cloud games and long‑distance operations.\r\n• Remarkably improves user experience with cutting-edge technology for faster data access.\r\n• 5G SA introduces advanced network slicing to allocate resources based on demand which is the main factor for enhanced speed and lower latency.</p>",
+        "answer": "• Fully utilizes 5G network capabilities such as low latency and enables many devices to connect while maintaining high download speeds. • Enhanced security and encryption. • Provides better 5G coverage for higher floors. • Less mobile power consumption. • 5G SA will pave the way for smart cities, vehicles and industries with its ultra‑reliable low latency, support for many connected devices and enhanced bandwidth. • Introduces reliable virtual‑reality scenarios, such as VR cloud games and long‑distance operations. • Remarkably improves user experience with cutting-edge technology for faster data access. • 5G SA introduces advanced network slicing to allocate resources based on demand which is the main factor for enhanced speed and lower latency."
+      },
+      {
+        "question": "How can I get ‘go’?",
+        "answerHtml": "<p>You can get it on the <strong>stc</strong> <a href=\"https://www.stc.com.kw/en/get-go\">online store</a>, download the <a href=\"https://cws.stc.com.kw/sites/stckw/mystcappkw\">my stc KW app</a>, use a <a href=\"https://www.stc.com.kw/en/find-us#Kiosk\">KIOSK</a>, or visit your nearest <strong>stc</strong> branch.</p>",
+        "answer": "You can get it on the stc online store, download the my stc KW app, use a KIOSK, or visit your nearest stc branch."
+      },
+      {
+        "question": "How much does a new prepaid line cost?",
+        "answerHtml": "<p>go costs KD 5, and comes with a KD 5 extra credit.\r\ngo net costs KD 7, and comes with 30GB, valid for 30 days.</p>",
+        "answer": "go costs KD 5, and comes with a KD 5 extra credit. go net costs KD 7, and comes with 30GB, valid for 30 days."
+      },
+      {
+        "question": "How can I select a network for roaming?",
+        "answerHtml": "<p>When you reach your destination country, switch on your mobile phone, and it’ll automatically select an operator. If you can’t find an operator, please check the configuration in your mobile phone under ‘Network Settings’. Your phone may be set up to select the network automaticaly, if that’s the case switch it to ‘Manual Network Selection’ mode which will list you the available roaming networks for you.</p>",
+        "answer": "When you reach your destination country, switch on your mobile phone, and it’ll automatically select an operator. If you can’t find an operator, please check the configuration in your mobile phone under ‘Network Settings’. Your phone may be set up to select the network automaticaly, if that’s the case switch it to ‘Manual Network Selection’ mode which will list you the available roaming networks for you."
+      }
+    ]
+  }
+]

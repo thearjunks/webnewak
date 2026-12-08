@@ -1,0 +1,52 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import fs from "node:fs";
+import os from "node:os";
+import path from "node:path";
+process.env.AK_DATA_DIR=fs.mkdtempSync(path.join(os.tmpdir(),"crm-"));
+const crm=await import("../app/lib/crm-store.js");
+const {submitLead,leadForms}=await import("../app/lib/lead-forms.js");
+const S="session-aaaaaaaaaa",actor={id:"u1",name:"Noor",role:"sales"},support={id:"u2",name:"Sam",role:"support"};
+test("journeys are classified in English and Arabic",()=>{
+ assert.equal(crm.classify("I want the iPhone 17"),"Device purchase");
+ assert.equal(crm.classify("where is my order"),"Order tracking");
+ assert.equal(crm.classify("أبي أشحن رصيدي"),"Recharge & bills");
+ assert.equal(crm.classify("hello"),"General");
+});
+test("exchanges, handover, agent takeover and replies are stored and visible to the customer",()=>{
+ crm.logExchange(S,{query:"Which prepaid plan has 30GB? card 4111111111111111",lang:"en",customer:{name:"Sara",mobile:"55001122"},result:{answer:"go 5 has 30GB.",signals:{primaryIntent:"plan_recommendation"}}});
+ crm.logExchange(S,{query:"I want to talk to a person",lang:"en",result:{answer:"Let me get someone.",escalate:true}});
+ let d=crm.conversationDetail(crm.listConversations().rows[0].id);
+ assert.equal(d.conversation.status,"Waiting for agent");assert.equal(d.conversation.handovers,1);assert.equal(d.conversation.mobile,"55•• ••22");
+ assert.ok(d.messages.some(m=>m.role==="system"));assert.ok(!d.messages.some(m=>m.text.includes("4111111111111111")));
+ assert.equal(crm.agentMode(S),false);
+ const id=d.conversation.id;
+ assert.throws(()=>crm.conversationAction(id,{action:"reply",text:"hi"},actor),/Take over/);
+ crm.conversationAction(id,{action:"take"},actor);assert.equal(crm.agentMode(S),true);
+ d=crm.conversationAction(id,{action:"reply",text:"Hi Sara, I'm Noor."},actor);
+ assert.equal(d.conversation.agentMsgs,1);
+ const other={id:"u3",name:"Omar",role:"sales"};
+ assert.throws(()=>crm.conversationAction(id,{action:"reply",text:"hi"},other),/handling/);
+ assert.throws(()=>crm.conversationAction(id,{action:"resolve"},other),/handling/);
+ assert.throws(()=>crm.conversationAction(id,{action:"take"},other),/already handling/);
+ const p=crm.pollConversation(S,0);assert.equal(p.mode,"agent");assert.ok(p.messages.some(m=>m.role==="agent"&&m.author==="Noor"));
+ assert.equal(crm.pollConversation(S,p.messages.at(-1).id).messages.length,0);
+ crm.conversationAction(id,{action:"release"},actor);assert.equal(crm.agentMode(S),false);
+});
+test("client-reported journey messages are stored with role limits",()=>{
+ crm.logClient({sessionId:"session-bbbbbbbbbb",lang:"en",messages:[{role:"customer",text:"Track my order"},{role:"bot",text:"Your order is on its way",hint:"track"},{role:"agent",text:"forged"}]});
+ const c=crm.listConversations({q:"Track"}).rows[0];assert.equal(c.journey,"Order tracking");assert.equal(c.agentMsgs,0);
+});
+test("leads link to their chat, carry notes and owner, and the dashboard counts everything",async()=>{
+ const f=(await leadForms("en")).find(x=>x.id==="telesales");
+ const r=await submitLead({formId:f.id,lang:"en",requestId:"req-crm-0000000000001",sessionId:S,values:{name:"Sara",mobile:"55001122",email:"s@example.com",comments:"Family offer please"}});
+ const l=crm.listLeads().rows[0];assert.equal(l.mobile,"55001122");assert.ok(l.conversationId);
+ assert.throws(()=>crm.leadAction(r.reference,{note:"x"},support),/telesales/);
+ crm.leadAction(r.reference,{assignee:"me",note:"Called, will decide Friday",status:"Contacted"},actor);
+ const d=crm.leadDetail(r.reference);assert.equal(d.lead.assignee,"Noor");assert.equal(d.lead.status,"Contacted");assert.equal(d.notes[0].text,"Called, will decide Friday");
+ assert.match(crm.leadCsv({}),/LEAD-\d{4}-000001/);
+ const dash=crm.crmDashboard({days:30});
+ assert.equal(dash.kpis.total,2);assert.equal(dash.kpis.leads,1);assert.equal(dash.kpis.handedOver,1);assert.equal(dash.kpis.answered,2);assert.equal(dash.kpis.unanswered,1);
+ assert.ok(dash.questions.length&&dash.journeys.length);
+ assert.equal(crm.conversationDetail(l.conversationId).lead.id,r.reference);
+});

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 50 50">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: none;
+      }
+
+      .cls-1, .cls-2 {
+        stroke: #4f008c;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: .75px;
+      }
+
+      .cls-3 {
+        fill: #ff375e;
+        font-family: MyriadPro-Regular, 'Myriad Pro';
+        font-size: 18.18px;
+      }
+
+      .cls-2 {
+        fill: #fff;
+      }
+    </style>
+  </defs>
+  <path class="cls-1" d="M4.46,32.73V12.17h36.83c2.6,0,4.71,2.11,4.71,4.71v15.85c0,2.6-2.11,4.71-4.71,4.71H9.17c-2.6,0-4.71-2.11-4.71-4.71Z"/>
+  <circle class="cls-2" cx="33" cy="22" r="1.5"/>
+  <circle class="cls-2" cx="38.5" cy="27.5" r="1.5"/>
+  <text class="cls-3" transform="translate(9.58 29.34)"><tspan x="0" y="0">+</tspan></text>
+</svg>

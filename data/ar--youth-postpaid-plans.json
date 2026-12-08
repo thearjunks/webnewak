@@ -1,0 +1,471 @@
+{
+  "title": "باقات youth 5G Advanced | موبايل",
+  "lang": "ar",
+  "dir": "rtl",
+  "htmlClass": "stcforward_8140ecd2-module__P4K-Iq__variable",
+  "header": "<header class=\"HeaderSection-module-scss-module__TBqTwG__header\"><div class=\"StcHeaderDesktop-module-scss-module__CWP4tq__root\"><div class=\"HeaderDesktopTopNav-module-scss-module__0y8OkW__topNavRoot\"><div class=\"HeaderDesktopTopNav-module-scss-module__0y8OkW__topNavWrapper\"><span class=\"HeaderDesktopTopNav-module-scss-module__0y8OkW__leftTabs\"><a class=\"HeaderDesktopTopNav-module-scss-module__0y8OkW__link HeaderDesktopTopNav-module-scss-module__0y8OkW__leftTabActive\" target=\"_self\" aria-label=\"الشخصية\" href=\"/ar\">الشخصية</a><a class=\"HeaderDesktopTopNav-module-scss-module__0y8OkW__link\" target=\"_self\" aria-label=\"عمل\" href=\"/ar\">عمل</a><a class=\"HeaderDesktopTopNav-module-scss-module__0y8OkW__link\" target=\"_self\" aria-label=\"المستثمرون\" href=\"/ar/about/investor-relations\">المستثمرون</a><a class=\"HeaderDesktopTopNav-module-scss-module__0y8OkW__link\" target=\"_self\" aria-label=\"الاستدامة\" href=\"/ar/sustainability\">الاستدامة</a></span><span class=\"HeaderDesktopTopNav-module-scss-module__0y8OkW__rightTabs\"><a class=\"HeaderDesktopTopNav-module-scss-module__0y8OkW__rightLink\" target=\"_self\" aria-label=\"مركز المساعدة والدعم\" href=\"/ar/helpcenter\"><img src=\"/cdn/images/help-center-icon-prod.svg\" alt=\"help-center-icon\" class=\"HeaderDesktopTopNav-module-scss-module__0y8OkW__linkIcon\" loading=\"eager\" fetchpriority=\"low\">مركز المساعدة والدعم</a><a class=\"HeaderDesktopTopNav-module-scss-module__0y8OkW__rightLink\" target=\"_self\" aria-label=\"تتبّع طلبك\" href=\"/ar\"><img src=\"/cdn/images/track_your_order_prod_mm_9fc17f82fe.svg\" alt=\"icon\" class=\"HeaderDesktopTopNav-module-scss-module__0y8OkW__linkIcon\" loading=\"eager\" fetchpriority=\"low\">تتبّع طلبك</a><a class=\"HeaderDesktopTopNav-module-scss-module__0y8OkW__rightLink\" target=\"_self\" aria-label=\"تحديث البطاقة المدنية\" href=\"/ar/update-civil-id\"><img src=\"/cdn/images/update-your-civil-id-prod.svg\" alt=\"update-your-civil-id\" class=\"HeaderDesktopTopNav-module-scss-module__0y8OkW__linkIcon\" loading=\"eager\" fetchpriority=\"low\">تحديث البطاقة المدنية</a><span class=\"HeaderDesktopTopNav-module-scss-module__0y8OkW__languageWrapper\" aria-label=\"English\"><img src=\"/cdn/images/switch-to-arabic-prod.svg\" alt=\"arabic icon\" class=\"HeaderDesktopTopNav-module-scss-module__0y8OkW__linkIcon\" loading=\"eager\" fetchpriority=\"low\">English</span></span></div></div><div class=\"HeaderDesktopMainNav-module-scss-module__pcJ-EG__mainNavRoot\"><div class=\"HeaderDesktopMainNav-module-scss-module__pcJ-EG__mainNavWrapper\"><div class=\"HeaderDesktopMainNav-module-scss-module__pcJ-EG__mainNavLeft\"><a aria-label=\"stc logo\" data-testid=\"estore-header-logo\" href=\"/ar\"><img src=\"/icons/stc-logo-purple.svg\" alt=\"stc-logo\" fetchpriority=\"low\" loading=\"eager\" class=\"HeaderDesktopMainNav-module-scss-module__pcJ-EG__logoIcon\"></a><div class=\"HeaderDesktopMainNav-module-scss-module__pcJ-EG__mainNavLinkWrapper\"><nav class=\"HeaderDesktopMainNav-module-scss-module__pcJ-EG__navLinks HeaderDesktopMainNav-module-scss-module__pcJ-EG__collapsedSearch\"><div class=\"HeaderDesktopMainNav-module-scss-module__pcJ-EG__navLinkWrapper\"><a aria-label=\"تسوق\" class=\"HeaderDesktopMainNav-module-scss-module__pcJ-EG__navLink\" data-testid=\"estore-header-nav-e-store\" href=\"/ar/e-store\"><span class=\"HeaderDesktopMainNav-module-scss-module__pcJ-EG__navLinkText\">تسوق</span></a></div><div class=\"HeaderDesktopMainNav-module-scss-module__pcJ-EG__navLinkWrapper\"><span class=\"HeaderDesktopMainNav-module-scss-module__pcJ-EG__navLink\"><span class=\"HeaderDesktopMainNav-module-scss-module__pcJ-EG__navLinkText\">الباقات</span><img src=\"/icons/arrow-purple.svg\" alt=\"arrow\" fetchpriority=\"low\" loading=\"eager\" class=\"HeaderDesktopMainNav-module-scss-module__pcJ-EG__navIcon\"></span></div><div class=\"HeaderDesktopMainNav-module-scss-module__pcJ-EG__navLinkWrapper\"><span class=\"HeaderDesktopMainNav-module-scss-module__pcJ-EG__navLink\"><span class=\"HeaderDesktopMainNav-module-scss-module__pcJ-EG__navLinkText\">الأجهزة</span><img src=\"/icons/arrow-purple.svg\" alt=\"arrow\" fetchpriority=\"low\" loading=\"eager\" class=\"HeaderDesktopMainNav-module-scss-module__pcJ-EG__navIcon\"></span></div><div class=\"HeaderDesktopMainNav-module-scss-module__pcJ-EG__navLinkWrapper\"><span class=\"HeaderDesktopMainNav-module-scss-module__pcJ-EG__navLink\"><span class=\"HeaderDesktopMainNav-module-scss-module__pcJ-EG__navLinkText\">الخدمات</span><img src=\"/icons/arrow-purple.svg\" alt=\"arrow\" fetchpriority=\"low\" loading=\"eager\" class=\"HeaderDesktopMainNav-module-scss-module__pcJ-EG__navIcon\"></span></div><div class=\"HeaderDesktopMainNav-module-scss-module__pcJ-EG__navLinkWrapper\"><span class=\"HeaderDesktopMainNav-module-scss-module__pcJ-EG__navLink\"><span class=\"HeaderDesktopMainNav-module-scss-module__pcJ-EG__navLinkText\">الترفيه</span><img src=\"/icons/arrow-purple.svg\" alt=\"arrow\" fetchpriority=\"low\" loading=\"eager\" class=\"HeaderDesktopMainNav-module-scss-module__pcJ-EG__navIcon\"></span></div><div class=\"HeaderDesktopMainNav-module-scss-module__pcJ-EG__navLinkWrapper\"><a aria-label=\"5G Advanced\" class=\"HeaderDesktopMainNav-module-scss-module__pcJ-EG__navLink\" data-testid=\"estore-header-nav-5g-advanced\" href=\"/ar/5g-advanced\"><span class=\"HeaderDesktopMainNav-module-scss-module__pcJ-EG__navLinkText\">5G Advanced</span><span class=\"HeaderDesktopMainNav-module-scss-module__pcJ-EG__badgeText\">جديد</span></a></div></nav><div class=\"HeaderDesktopMainNav-module-scss-module__pcJ-EG__searchWrapper\"><div class=\"StcCwsMainNavigationSearch-module-scss-module__C1rFmW__root HeaderDesktopMainNav-module-scss-module__pcJ-EG__search\"><label class=\"StcSearchBar-module-scss-module__Mu_iNq__root StcSearchBar-module-scss-module__Mu_iNq__primary StcSearchBar-module-scss-module__Mu_iNq__dark StcSearchBar-module-scss-module__Mu_iNq__collapsed\"><div class=\"StcSearchBar-module-scss-module__Mu_iNq__wrap\"><img src=\"/icons/search.svg\" alt=\"search\" fetchpriority=\"high\" loading=\"eager\" class=\"StcSearchBar-module-scss-module__Mu_iNq__btn StcSearchBar-module-scss-module__Mu_iNq__searchBtn\"><div class=\"StcSearchBar-module-scss-module__Mu_iNq__inputWrap\"><input class=\"StcSearchBar-module-scss-module__Mu_iNq__input\" type=\"text\" placeholder=\"الرجاء إدخال النص للبحث هنا\" value=\"\"></div><button class=\"StcIconButton-module-scss-module__2JOf_a__wrapper StcSearchBar-module-scss-module__Mu_iNq__btn StcSearchBar-module-scss-module__Mu_iNq__clearBtn\" disabled=\"\" aria-label=\"cancel\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" class=\"StcIcon-module-scss-module__IdjiuG__wrapper StcIconButton-module-scss-module__2JOf_a__icon\"><path fill=\"currentColor\" fill-rule=\"evenodd\" d=\"M21 1.586 22.414 3l-9 9 9 9L21 22.414l-9-9-9 9L1.586 21l9-9-9-9L3 1.586l9 9z\"></path></svg></button></div></label></div></div></div></div><div class=\"HeaderDesktopMainNav-module-scss-module__pcJ-EG__mainNavRight\"><a class=\"HeaderDesktopMainNav-module-scss-module__pcJ-EG__cartWrapper\" aria-label=\"cart\" data-testid=\"estore-header-cart\" href=\"/ar/e-store\"><img src=\"/cdn/images/cart_icon_c82cbc89d9.svg\" alt=\"Cart\" fetchpriority=\"high\" loading=\"eager\" class=\"HeaderDesktopMainNav-module-scss-module__pcJ-EG__cartIcon\"></a><a class=\"HeaderDesktopMainNav-module-scss-module__pcJ-EG__payWrapper\" aria-label=\"pay\" data-testid=\"quickpay-header-nav\" href=\"/ar/payment-channels\"><img src=\"/cdn/images/Card_Cues_b403b78ff2.svg\" alt=\"EPayment\" fetchpriority=\"high\" loading=\"eager\" class=\"HeaderDesktopMainNav-module-scss-module__pcJ-EG__payIcon\"><span class=\"HeaderDesktopMainNav-module-scss-module__pcJ-EG__payText\">الدفع الإلكتروني</span></a><button class=\"HeaderDesktopProfile-module-scss-module__yHqh0G__loginButtonWrapper\" aria-label=\"تسجيل الدخول\" data-testid=\"login-nav-sign-in\"><img alt=\"image\" fetchpriority=\"high\" loading=\"eager\" class=\"HeaderDesktopProfile-module-scss-module__yHqh0G__profileIcon\" src=\"/cdn/images/User_0700cf54ac.svg\"><span class=\"HeaderDesktopProfile-module-scss-module__yHqh0G__labelClassName\">تسجيل الدخول</span></button></div></div></div></div></header>",
+  "footer": "<footer class=\"FooterSection-module-scss-module__-wN0va__footer\"><div class=\"StcFooterDesktop-module-scss-module__tdqKdW__root\"><div class=\"StcFooterDesktop-module-scss-module__tdqKdW__footerContainer\"><div class=\"StcFooterDesktop-module-scss-module__tdqKdW__footerWrapper\"><div class=\"StcFooterDesktop-module-scss-module__tdqKdW__footerUpperContainer\"><div class=\"FooterLogo-module-scss-module__xzrXSa__footerLogoWrapper\"><a aria-label=\"stc logo\" href=\"/ar\"><img src=\"/cdn/images/stc_White_logo_f752894364.svg\" alt=\"stc_White\" title=\"stc_White\" class=\"FooterLogo-module-scss-module__xzrXSa__footerLogo\" loading=\"eager\"></a><span class=\"FooterLogo-module-scss-module__xzrXSa__footerLogoTitle\"><span class=\"\">المزوّد الرقمي الرائد لحلول مبتكرة عالمية المستوى لعملائنا في الكويت</span></span></div><div class=\"FooterNavigation-module-scss-module__RO8upW__footerNavigationItem\"><p class=\"FooterNavigation-module-scss-module__RO8upW__footerNavigationTitle\">من نحن</p><a class=\"FooterNavigation-module-scss-module__RO8upW__footerLink\" aria-label=\"من نحن\" target=\"_self\" href=\"/ar/about/ir-company-overview\">من نحن</a><a class=\"FooterNavigation-module-scss-module__RO8upW__footerLink\" aria-label=\"رؤيتنا ورسالتنا\" target=\"_self\" href=\"/ar/about/ir-vision-mission-values\">رؤيتنا ورسالتنا</a><a class=\"FooterNavigation-module-scss-module__RO8upW__footerLink\" aria-label=\"علاقات المستثمرين\" target=\"_self\" href=\"/ar/about/investor-relations\">علاقات المستثمرين</a><a class=\"FooterNavigation-module-scss-module__RO8upW__footerLink\" aria-label=\"علاقات الموردين\" target=\"_blank\" href=\"https://cws.stc.com.kw/DigitalStatic/VendorRelations/ar-vendor-relations.html?_gl=1*p459yt*_gcl_au*MzcyNjcyODU2LjE3MjQwNTQyMzg.\">علاقات الموردين</a><a class=\"FooterNavigation-module-scss-module__RO8upW__footerLink\" aria-label=\"حوكمة الشركات\" target=\"_self\" href=\"/ar/about/corporate-governance\">حوكمة الشركات</a><a class=\"FooterNavigation-module-scss-module__RO8upW__footerLink\" aria-label=\"الشهادات المؤسسية\" target=\"_self\" href=\"/ar/iso-certificates\">الشهادات المؤسسية</a><a class=\"FooterNavigation-module-scss-module__RO8upW__footerLink\" aria-label=\"أخبار أنشطة stc الإعلامية\" target=\"_self\" href=\"/ar/newsroom\">أخبار أنشطة stc الإعلامية</a></div><div class=\"FooterNavigation-module-scss-module__RO8upW__footerNavigationItem\"><p class=\"FooterNavigation-module-scss-module__RO8upW__footerNavigationTitle\">الدعم والمساعدة</p><a class=\"FooterNavigation-module-scss-module__RO8upW__footerLink\" aria-label=\"قنوات الدفع\" target=\"_self\" href=\"/ar/payment-channels\">قنوات الدفع</a><a class=\"FooterNavigation-module-scss-module__RO8upW__footerLink\" aria-label=\"أمنك\" target=\"_self\" href=\"/ar/your-security\">أمنك</a><a class=\"FooterNavigation-module-scss-module__RO8upW__footerLink\" aria-label=\"تغطية الشبكة\" target=\"_self\" href=\"/ar/network-coverage\">تغطية الشبكة</a><a class=\"FooterNavigation-module-scss-module__RO8upW__footerLink\" aria-label=\"أين تجدنا\" target=\"_self\" href=\"/ar/find-us\">أين تجدنا</a><a class=\"FooterNavigation-module-scss-module__RO8upW__footerLink\" aria-label=\"التواصل الإجتماعي\" target=\"_self\" href=\"/ar/social-media\">التواصل الإجتماعي</a><a class=\"FooterNavigation-module-scss-module__RO8upW__footerLink\" aria-label=\"اتصل بنا\" target=\"_self\" href=\"/ar/contact-us\">اتصل بنا</a><a class=\"FooterNavigation-module-scss-module__RO8upW__footerLink\" aria-label=\"خريطة الموقع\" target=\"_self\" href=\"/ar/sitemap\">خريطة الموقع</a></div><div class=\"FooterNavigation-module-scss-module__RO8upW__footerNavigationItem\"><p class=\"FooterNavigation-module-scss-module__RO8upW__footerNavigationTitle\">الشركات التابعة</p><a class=\"FooterNavigation-module-scss-module__RO8upW__footerLink\" aria-label=\"مجموعة stc\" target=\"_blank\" href=\"https://www.stc.com/content/stcgroupwebsite/sa/ar/who-we-are.html?utm_source=redirect_link&amp;utm_medium=footer&amp;utm_campaign=kw\">مجموعة stc</a><a class=\"FooterNavigation-module-scss-module__RO8upW__footerLink\" aria-label=\"stc المملكة العربية السعودية\" target=\"_blank\" href=\"https://www.stc.com.sa/content/stc/sa/ar/personal/home.html\">stc المملكة العربية السعودية</a><a class=\"FooterNavigation-module-scss-module__RO8upW__footerLink\" aria-label=\"stc البحرين\" target=\"_blank\" href=\"https://www.stc.com.bh/ar\">stc البحرين</a><a class=\"FooterNavigation-module-scss-module__RO8upW__footerLink\" aria-label=\"pay stc السعودية\" target=\"_blank\" href=\"https://stcpay.com.sa/ar\">pay stc السعودية</a><a class=\"FooterNavigation-module-scss-module__RO8upW__footerLink\" aria-label=\"pay stc البحرين\" target=\"_blank\" href=\"https://web.stcpay.com.bh/ar/\">pay stc البحرين</a></div><div class=\"FooterNavigation-module-scss-module__RO8upW__footerNavigationItem\"><p class=\"FooterNavigation-module-scss-module__RO8upW__footerNavigationTitle\">التوظيف</p><a class=\"FooterNavigation-module-scss-module__RO8upW__footerLink\" aria-label=\"التوظيف stc\" target=\"_self\" href=\"/ar/stc-careers\">التوظيف stc</a><a class=\"FooterNavigation-module-scss-module__RO8upW__footerLink\" aria-label=\"الفرص المتوفرة\" target=\"_blank\" href=\"https://stckw.taleo.net/careersection/khatwa_external/jobsearch.ftl?lang=ar&amp;portal=101430233\">الفرص المتوفرة</a></div></div><div class=\"StcFooterDesktop-module-scss-module__tdqKdW__footerBottomWrapper\"><div class=\"FooterStoreSection-module-scss-module__7m16FG__storesContainer\"><a aria-label=\"App Store\" target=\"_blank\" href=\"https://apps.apple.com/us/app/mystc-kw/id511293831\"><img src=\"/cdn/images/App_store_ar_1_0197ba40eb.svg\" alt=\"App-store\" title=\"App-store\" class=\"FooterStoreSection-module-scss-module__7m16FG__appIcon\" loading=\"eager\"></a><a aria-label=\"Play Store\" target=\"_blank\" href=\"https://play.google.com/store/apps/details?id=com.pixilapps.selfcare#?t=W251bGwsMSwyLDIxMiwiY29tLnBpeGlsYXBwcy5zZWxmY2FyZSJd\"><img src=\"/cdn/images/Google_play_ar_1_5fb504999f.svg\" alt=\"Play Store\" title=\"Play Store\" class=\"FooterStoreSection-module-scss-module__7m16FG__appIcon\" loading=\"eager\"></a><a aria-label=\"App Gallery\" target=\"_blank\" href=\"https://appgallery.huawei.com/app/C102474819\"><img src=\"/cdn/images/ar_Huawei_app_gallery_svg_1_6a53b6ea85.svg\" alt=\"App Gallery\" title=\"App Gallery\" class=\"FooterStoreSection-module-scss-module__7m16FG__appIcon\" loading=\"eager\"></a></div><div class=\"FooterBottomLinks-module-scss-module__vGWt3q__additionalLinksContainer\"><a class=\"FooterBottomLinks-module-scss-module__vGWt3q__bottomLink\" aria-label=\"سياسة الخصوصية\" target=\"_self\" href=\"/ar/privacy-policy\">سياسة الخصوصية</a><a class=\"FooterBottomLinks-module-scss-module__vGWt3q__bottomLink\" aria-label=\"الشـروط والأحكـام\" target=\"_self\" href=\"/ar/terms-and-conditions\">الشـروط والأحكـام</a><a class=\"FooterBottomLinks-module-scss-module__vGWt3q__bottomLink\" aria-label=\"تقرير جودة الخدمة\" target=\"_blank\" href=\"https://citra.gov.kw/sites/ar/pages/reports.aspx\">تقرير جودة الخدمة</a></div><div class=\"FooterSocialSection-module-scss-module__Y7BL2W__socialIconsContainer\"><a href=\"https://www.linkedin.com/company/stckuwait\" target=\"_blank\" aria-label=\"LinkedIn\" data-testid=\"LinkedIn\" class=\"undefined undefined FooterSocialSection-module-scss-module__Y7BL2W__socialIcon\"><img class=\"StcImage-module-scss-module__uuI2Wq__image StcCwsLink-module-scss-module__UWBdlW__preIcon FooterSocialSection-module-scss-module__Y7BL2W__socialInnerIcon\" src=\"/cdn/images/linked_In_66b40db891.png\" alt=\"LinkedIn\" loading=\"eager\" fetchpriority=\"low\"></a><a href=\"https://x.com/STC_KWT\" target=\"_blank\" aria-label=\"X\" data-testid=\"X\" class=\"undefined undefined FooterSocialSection-module-scss-module__Y7BL2W__socialIcon\"><img class=\"StcImage-module-scss-module__uuI2Wq__image StcCwsLink-module-scss-module__UWBdlW__preIcon FooterSocialSection-module-scss-module__Y7BL2W__socialInnerIcon\" src=\"/cdn/images/twitterfooter_b16f4293d5.png\" alt=\"twitter\" loading=\"eager\" fetchpriority=\"low\"></a><a href=\"https://www.facebook.com/stc.kwt/\" target=\"_blank\" aria-label=\"facebook\" data-testid=\"facebook\" class=\"undefined undefined FooterSocialSection-module-scss-module__Y7BL2W__socialIcon\"><img class=\"StcImage-module-scss-module__uuI2Wq__image StcCwsLink-module-scss-module__UWBdlW__preIcon FooterSocialSection-module-scss-module__Y7BL2W__socialInnerIcon\" src=\"/cdn/images/facebookfooter_3238414bab.png\" alt=\"facebook\" loading=\"eager\" fetchpriority=\"low\"></a><a href=\"https://www.tiktok.com/@stc_kwt?_t=8fPGUFZ38HC&amp;_r=1\" target=\"_blank\" aria-label=\"tiktok\" data-testid=\"tiktok\" class=\"undefined undefined FooterSocialSection-module-scss-module__Y7BL2W__socialIcon\"><img class=\"StcImage-module-scss-module__uuI2Wq__image StcCwsLink-module-scss-module__UWBdlW__preIcon FooterSocialSection-module-scss-module__Y7BL2W__socialInnerIcon\" src=\"/cdn/images/tiktok_1baa31a9f2.png\" alt=\"tiktok\" loading=\"eager\" fetchpriority=\"low\"></a><a href=\"https://instagram.com/stc_kwt\" target=\"_blank\" aria-label=\"instagram\" data-testid=\"instagram\" class=\"undefined undefined FooterSocialSection-module-scss-module__Y7BL2W__socialIcon\"><img class=\"StcImage-module-scss-module__uuI2Wq__image StcCwsLink-module-scss-module__UWBdlW__preIcon FooterSocialSection-module-scss-module__Y7BL2W__socialInnerIcon\" src=\"/cdn/images/instagram_c619601b4e.png\" alt=\"instagram\" loading=\"eager\" fetchpriority=\"low\"></a><a href=\"https://www.youtube.com/channel/UC1JDVmKXd15ZjNT1Z5SlfmQ\" target=\"_blank\" aria-label=\"youtube\" data-testid=\"youtube\" class=\"undefined undefined FooterSocialSection-module-scss-module__Y7BL2W__socialIcon\"><img class=\"StcImage-module-scss-module__uuI2Wq__image StcCwsLink-module-scss-module__UWBdlW__preIcon FooterSocialSection-module-scss-module__Y7BL2W__socialInnerIcon\" src=\"/cdn/images/youtube_0e96981b72.png\" alt=\"youtube\" loading=\"eager\" fetchpriority=\"low\"></a></div></div></div><span class=\"StcFooterDesktop-module-scss-module__tdqKdW__copyright\"><span class=\"\">الحقوق محفوظة © 2026 stc.</span></span></div></div></footer>",
+  "mainClass": "",
+  "wrapperClass": "PageContentRenderer-module-scss-module__aLUXCG__wrapper PageContentRenderer-module-scss-module__aLUXCG__desktopWrapper",
+  "sections": [
+    "<div class=\"StcB2cEstoreBanner-module-scss-module__TD7LTG__wrapper_1350\"><div class=\"StcB2cEstoreBanner-module-scss-module__TD7LTG__container\" style=\"background-image: url(&quot;https://cws.stc.com.kw/sites/stckw/1602662786327/1st-banner-FSB-out-060125-2815x834.webp&quot;); background-size: 100% 100%;\"><div><div class=\"StcB2cEstoreBanner-module-scss-module__TD7LTG__headingSection\"><h3 class=\"StcB2cEstoreBanner-module-scss-module__TD7LTG__title\" style=\"color: rgb(255, 255, 255);\">عمرك تحت 24؟</h3><span class=\"StcB2cEstoreBanner-module-scss-module__TD7LTG__subtitle\" style=\"color: rgb(255, 255, 255);\"><span class=\"\">باقات حصرية للطلاب والموظفين مع مكافآت وعروض مميزة</span></span></div><div class=\"StcB2cEstoreBanner-module-scss-module__TD7LTG__buttonContainer\"></div></div></div></div>",
+    "<div class=\"StcPlanList-module-scss-module__AzVftG__wrapper_1350 StcPlanList-module-scss-module__AzVftG__root\"><div class=\"StcPlanList-module-scss-module__AzVftG__carasoulWrapper\"><div class=\"StcPlanList-module-scss-module__AzVftG__headerRow\"><h2 class=\"StcPlanList-module-scss-module__AzVftG__mainHeading\">باقات مخصصة للشباب</h2><div class=\"StcPlanList-module-scss-module__AzVftG__buttonWrapper\"></div></div><div class=\"StcCarousel-module-scss-module__XrUBla__carouselComponent StcPlanList-module-scss-module__AzVftG__carousel col-12\"><div class=\"StcCarousel-module-scss-module__XrUBla__controls\"></div><div class=\"StcCarousel-module-scss-module__XrUBla__carasoul\"><div class=\"swiper swiper-initialized swiper-horizontal swiper-rtl StcPlanList-module-scss-module__AzVftG__carousel swiper-backface-hidden\" dir=\"rtl\"><div class=\"swiper-wrapper\" style=\"transform: translate3d(0px, 0px, 0px);\"><div class=\"swiper-slide swiper-slide-active StcCarousel-module-scss-module__XrUBla__slide StcPlanList-module-scss-module__AzVftG__carouselItem\" style=\"margin-left: 20px;\"><div class=\"StcPlanCard-module-scss-module__b_Lx9G__cardWrapper\"><div class=\"StcPlanCard-module-scss-module__b_Lx9G__root\"><div class=\"StcPlanCard-module-scss-module__b_Lx9G__headerWrapper\"><label class=\"StcPlanCard-module-scss-module__b_Lx9G__overViewText\">Youth <span class=\"StcPlanCard-module-scss-module__b_Lx9G__center\">.</span> 5G</label><label class=\"StcPlanCard-module-scss-module__b_Lx9G__title\">youth 7</label></div><div class=\"StcSeparator-module-scss-module__NWVtUW__separator StcPlanCard-module-scss-module__b_Lx9G__headerSepretor StcSeparator-module-scss-module__NWVtUW__full\" style=\"height: 1px;\"></div><div class=\"StcPlanCard-module-scss-module__b_Lx9G__contentWrapper\"><div class=\"StcPlanCard-module-scss-module__b_Lx9G__planDetails\"><div class=\"StcPlanCard-module-scss-module__b_Lx9G__plansWrapper\"><div class=\"StcPlanCard-module-scss-module__b_Lx9G__listPlanDetails\"><ul class=\"StcList-module-scss-module__shhBRq__list\"><div class=\"StcListItem-module-scss-module__Gd0xeG__wrapper StcPlanCard-module-scss-module__b_Lx9G__itemWrapper\"><div class=\"StcListItem-module-scss-module__Gd0xeG__left\"><div class=\"StcListItem-module-scss-module__Gd0xeG__labelWrapper\"><span title=\"مكالمات محلية\" class=\"StcListItem-module-scss-module__Gd0xeG__label StcPlanCard-module-scss-module__b_Lx9G__itemLabel\" data-cs-mask=\"false\"><span class=\"StcListItem-module-scss-module__Gd0xeG__labelText\"><span class=\"\">مكالمات محلية</span></span></span></div></div><div class=\"StcListItem-module-scss-module__Gd0xeG__right StcPlanCard-module-scss-module__b_Lx9G__rightClass\"><div class=\"StcListItem-module-scss-module__Gd0xeG__rightLabelWrapper\"><span class=\"StcListItem-module-scss-module__Gd0xeG__rightLabel StcPlanCard-module-scss-module__b_Lx9G__rightLabel\" data-cs-mask=\"false\">150</span><span class=\"StcListItem-module-scss-module__Gd0xeG__sublabel\"></span></div></div></div><div class=\"StcListItem-module-scss-module__Gd0xeG__wrapper StcPlanCard-module-scss-module__b_Lx9G__itemWrapper\"><div class=\"StcListItem-module-scss-module__Gd0xeG__left\"><div class=\"StcListItem-module-scss-module__Gd0xeG__labelWrapper\"><span title=\"مكالمات من stc إلى stc\" class=\"StcListItem-module-scss-module__Gd0xeG__label StcPlanCard-module-scss-module__b_Lx9G__itemLabel\" data-cs-mask=\"false\"><span class=\"StcListItem-module-scss-module__Gd0xeG__labelText\"><span class=\"\">مكالمات من stc إلى stc</span></span></span></div></div><div class=\"StcListItem-module-scss-module__Gd0xeG__right StcPlanCard-module-scss-module__b_Lx9G__rightClass\"><div class=\"StcListItem-module-scss-module__Gd0xeG__rightLabelWrapper\"><span class=\"StcListItem-module-scss-module__Gd0xeG__rightLabel StcPlanCard-module-scss-module__b_Lx9G__rightLabel\" data-cs-mask=\"false\">غير محدود*</span><span class=\"StcListItem-module-scss-module__Gd0xeG__sublabel\"></span></div></div></div><div class=\"StcListItem-module-scss-module__Gd0xeG__wrapper StcPlanCard-module-scss-module__b_Lx9G__itemWrapper\"><div class=\"StcListItem-module-scss-module__Gd0xeG__left\"><div class=\"StcListItem-module-scss-module__Gd0xeG__labelWrapper\"><span title=\"إنترنت (4G/5G)\" class=\"StcListItem-module-scss-module__Gd0xeG__label StcPlanCard-module-scss-module__b_Lx9G__itemLabel\" data-cs-mask=\"false\"><span class=\"StcListItem-module-scss-module__Gd0xeG__labelText\"><span class=\"\">إنترنت (4G/5G)</span></span></span></div></div><div class=\"StcListItem-module-scss-module__Gd0xeG__right StcPlanCard-module-scss-module__b_Lx9G__rightClass\"><div class=\"StcListItem-module-scss-module__Gd0xeG__rightLabelWrapper\"><span class=\"StcListItem-module-scss-module__Gd0xeG__rightLabel StcPlanCard-module-scss-module__b_Lx9G__rightLabel\" data-cs-mask=\"false\">300GB</span><span class=\"StcListItem-module-scss-module__Gd0xeG__sublabel\"></span></div></div></div></ul></div></div><div class=\"StcPlanCard-module-scss-module__b_Lx9G__benefitsWrapper\"></div><div class=\"StcPlanCard-module-scss-module__b_Lx9G__iconWrapper\"><div class=\"StcPlanCard-module-scss-module__b_Lx9G__iconContainer\"><div class=\"StcPlanCard-module-scss-module__b_Lx9G__icon\"><img class=\"StcIcon-module-scss-module__IdjiuG__wrapper StcIcon-module-scss-module__IdjiuG__image StcPlanCard-module-scss-module__b_Lx9G__iconImage\" alt=\"icon\" width=\"24\" height=\"24\" loading=\"eager\" src=\"/media/cws/sites/stckw/1602658936899/osnplus-24X24.svg\"></div><div class=\"StcPlanCard-module-scss-module__b_Lx9G__icon\"><img class=\"StcIcon-module-scss-module__IdjiuG__wrapper StcIcon-module-scss-module__IdjiuG__image StcPlanCard-module-scss-module__b_Lx9G__iconImage\" alt=\"icon\" width=\"24\" height=\"24\" loading=\"eager\" src=\"/media/cws/sites/stckw/1602673641625/Ar.svg\"></div><div class=\"StcPlanCard-module-scss-module__b_Lx9G__icon\"><img class=\"StcIcon-module-scss-module__IdjiuG__wrapper StcIcon-module-scss-module__IdjiuG__image StcPlanCard-module-scss-module__b_Lx9G__iconImage\" alt=\"icon\" width=\"24\" height=\"24\" loading=\"eager\" src=\"/media/cws/sites/stckw/1602662532855/stc-tv-30X30.svg\"></div><div class=\"StcPlanCard-module-scss-module__b_Lx9G__icon\"><img class=\"StcIcon-module-scss-module__IdjiuG__wrapper StcIcon-module-scss-module__IdjiuG__image StcPlanCard-module-scss-module__b_Lx9G__iconImage\" alt=\"icon\" width=\"24\" height=\"24\" loading=\"eager\" src=\"/media/cws/sites/stckw/1602664492861/Viu.svg\"></div></div></div><div class=\"StcPlanCard-module-scss-module__b_Lx9G__linkWrapper\"><span class=\"StcPlanCard-module-scss-module__b_Lx9G__primaryLink\">التفاصيل</span></div></div><div class=\"StcPlanCard-module-scss-module__b_Lx9G__bottomWrapper\"><div class=\"StcPlanCard-module-scss-module__b_Lx9G__priceWrapper\"><span class=\"StcPlanCard-module-scss-module__b_Lx9G__priceValueContainer\"><span class=\"StcCwsAmount-module-scss-module__P_FTBq__currencyTrack StcPlanCard-module-scss-module__b_Lx9G__currencyLabel\">د.ك</span><span class=\"StcCwsAmount-module-scss-module__P_FTBq__amountTrack StcPlanCard-module-scss-module__b_Lx9G__amountLabel\">7</span></span><div class=\"StcPlanCard-module-scss-module__b_Lx9G__amountPeriod\"></div></div><div class=\"StcPlanCard-module-scss-module__b_Lx9G__btnWrapper\"><button class=\"StcButton-module-scss-module__eURIPG__wrapper StcButton-module-scss-module__eURIPG__sizeFull StcButton-module-scss-module__eURIPG__primary StcPlanCard-module-scss-module__b_Lx9G__buttonStyle\" aria-label=\"\" data-testid=\"اطلب الآن\"><span class=\"StcButton-module-scss-module__eURIPG__label\">اطلب الآن</span></button></div></div></div></div></div></div><div class=\"swiper-slide swiper-slide-next StcCarousel-module-scss-module__XrUBla__slide StcPlanList-module-scss-module__AzVftG__carouselItem\" style=\"margin-left: 20px;\"><div class=\"StcPlanCard-module-scss-module__b_Lx9G__cardWrapper\"><div class=\"StcPlanCard-module-scss-module__b_Lx9G__root\"><div class=\"StcPlanCard-module-scss-module__b_Lx9G__headerWrapper\"><label class=\"StcPlanCard-module-scss-module__b_Lx9G__overViewText\">Youth <span class=\"StcPlanCard-module-scss-module__b_Lx9G__center\">.</span> 5G</label><label class=\"StcPlanCard-module-scss-module__b_Lx9G__title\">youth 11</label></div><div class=\"StcSeparator-module-scss-module__NWVtUW__separator StcPlanCard-module-scss-module__b_Lx9G__headerSepretor StcSeparator-module-scss-module__NWVtUW__full\" style=\"height: 1px;\"></div><div class=\"StcPlanCard-module-scss-module__b_Lx9G__contentWrapper\"><div class=\"StcPlanCard-module-scss-module__b_Lx9G__planDetails\"><div class=\"StcPlanCard-module-scss-module__b_Lx9G__plansWrapper\"><div class=\"StcPlanCard-module-scss-module__b_Lx9G__listPlanDetails\"><ul class=\"StcList-module-scss-module__shhBRq__list\"><div class=\"StcListItem-module-scss-module__Gd0xeG__wrapper StcPlanCard-module-scss-module__b_Lx9G__itemWrapper\"><div class=\"StcListItem-module-scss-module__Gd0xeG__left\"><div class=\"StcListItem-module-scss-module__Gd0xeG__labelWrapper\"><span title=\"مكالمات محلية\" class=\"StcListItem-module-scss-module__Gd0xeG__label StcPlanCard-module-scss-module__b_Lx9G__itemLabel\" data-cs-mask=\"false\"><span class=\"StcListItem-module-scss-module__Gd0xeG__labelText\"><span class=\"\">مكالمات محلية</span></span></span></div></div><div class=\"StcListItem-module-scss-module__Gd0xeG__right StcPlanCard-module-scss-module__b_Lx9G__rightClass\"><div class=\"StcListItem-module-scss-module__Gd0xeG__rightLabelWrapper\"><span class=\"StcListItem-module-scss-module__Gd0xeG__rightLabel StcPlanCard-module-scss-module__b_Lx9G__rightLabel\" data-cs-mask=\"false\">300</span><span class=\"StcListItem-module-scss-module__Gd0xeG__sublabel\"></span></div></div></div><div class=\"StcListItem-module-scss-module__Gd0xeG__wrapper StcPlanCard-module-scss-module__b_Lx9G__itemWrapper\"><div class=\"StcListItem-module-scss-module__Gd0xeG__left\"><div class=\"StcListItem-module-scss-module__Gd0xeG__labelWrapper\"><span title=\"مكالمات من stc إلى stc\" class=\"StcListItem-module-scss-module__Gd0xeG__label StcPlanCard-module-scss-module__b_Lx9G__itemLabel\" data-cs-mask=\"false\"><span class=\"StcListItem-module-scss-module__Gd0xeG__labelText\"><span class=\"\">مكالمات من stc إلى stc</span></span></span></div></div><div class=\"StcListItem-module-scss-module__Gd0xeG__right StcPlanCard-module-scss-module__b_Lx9G__rightClass\"><div class=\"StcListItem-module-scss-module__Gd0xeG__rightLabelWrapper\"><span class=\"StcListItem-module-scss-module__Gd0xeG__rightLabel StcPlanCard-module-scss-module__b_Lx9G__rightLabel\" data-cs-mask=\"false\">غير محدود*</span><span class=\"StcListItem-module-scss-module__Gd0xeG__sublabel\"></span></div></div></div><div class=\"StcListItem-module-scss-module__Gd0xeG__wrapper StcPlanCard-module-scss-module__b_Lx9G__itemWrapper\"><div class=\"StcListItem-module-scss-module__Gd0xeG__left\"><div class=\"StcListItem-module-scss-module__Gd0xeG__labelWrapper\"><span title=\"إنترنت (4G/5G)\" class=\"StcListItem-module-scss-module__Gd0xeG__label StcPlanCard-module-scss-module__b_Lx9G__itemLabel\" data-cs-mask=\"false\"><span class=\"StcListItem-module-scss-module__Gd0xeG__labelText\"><span class=\"\">إنترنت (4G/5G)</span></span></span></div></div><div class=\"StcListItem-module-scss-module__Gd0xeG__right StcPlanCard-module-scss-module__b_Lx9G__rightClass\"><div class=\"StcListItem-module-scss-module__Gd0xeG__rightLabelWrapper\"><span class=\"StcListItem-module-scss-module__Gd0xeG__rightLabel StcPlanCard-module-scss-module__b_Lx9G__rightLabel\" data-cs-mask=\"false\">500GB</span><span class=\"StcListItem-module-scss-module__Gd0xeG__sublabel\"></span></div></div></div></ul></div></div><div class=\"StcPlanCard-module-scss-module__b_Lx9G__benefitsWrapper\"></div><div class=\"StcPlanCard-module-scss-module__b_Lx9G__iconWrapper\"><div class=\"StcPlanCard-module-scss-module__b_Lx9G__iconContainer\"><div class=\"StcPlanCard-module-scss-module__b_Lx9G__icon\"><img class=\"StcIcon-module-scss-module__IdjiuG__wrapper StcIcon-module-scss-module__IdjiuG__image StcPlanCard-module-scss-module__b_Lx9G__iconImage\" alt=\"icon\" width=\"24\" height=\"24\" loading=\"eager\" src=\"/media/cws/sites/stckw/1602658936899/osnplus-24X24.svg\"></div><div class=\"StcPlanCard-module-scss-module__b_Lx9G__icon\"><img class=\"StcIcon-module-scss-module__IdjiuG__wrapper StcIcon-module-scss-module__IdjiuG__image StcPlanCard-module-scss-module__b_Lx9G__iconImage\" alt=\"icon\" width=\"24\" height=\"24\" loading=\"eager\" src=\"/media/cws/sites/stckw/1602673641625/Ar.svg\"></div><div class=\"StcPlanCard-module-scss-module__b_Lx9G__icon\"><img class=\"StcIcon-module-scss-module__IdjiuG__wrapper StcIcon-module-scss-module__IdjiuG__image StcPlanCard-module-scss-module__b_Lx9G__iconImage\" alt=\"icon\" width=\"24\" height=\"24\" loading=\"eager\" src=\"/media/cws/sites/stckw/1602662532855/stc-tv-30X30.svg\"></div><div class=\"StcPlanCard-module-scss-module__b_Lx9G__icon\"><img class=\"StcIcon-module-scss-module__IdjiuG__wrapper StcIcon-module-scss-module__IdjiuG__image StcPlanCard-module-scss-module__b_Lx9G__iconImage\" alt=\"icon\" width=\"24\" height=\"24\" loading=\"eager\" src=\"/media/cws/sites/stckw/1602664492861/Viu.svg\"></div></div></div><div class=\"StcPlanCard-module-scss-module__b_Lx9G__linkWrapper\"><span class=\"StcPlanCard-module-scss-module__b_Lx9G__primaryLink\">التفاصيل</span></div></div><div class=\"StcPlanCard-module-scss-module__b_Lx9G__bottomWrapper\"><div class=\"StcPlanCard-module-scss-module__b_Lx9G__priceWrapper\"><span class=\"StcPlanCard-module-scss-module__b_Lx9G__priceValueContainer\"><span class=\"StcCwsAmount-module-scss-module__P_FTBq__currencyTrack StcPlanCard-module-scss-module__b_Lx9G__currencyLabel\">د.ك</span><span class=\"StcCwsAmount-module-scss-module__P_FTBq__amountTrack StcPlanCard-module-scss-module__b_Lx9G__amountLabel\">11</span></span><div class=\"StcPlanCard-module-scss-module__b_Lx9G__amountPeriod\"></div></div><div class=\"StcPlanCard-module-scss-module__b_Lx9G__btnWrapper\"><button class=\"StcButton-module-scss-module__eURIPG__wrapper StcButton-module-scss-module__eURIPG__sizeFull StcButton-module-scss-module__eURIPG__primary StcPlanCard-module-scss-module__b_Lx9G__buttonStyle\" aria-label=\"\" data-testid=\"اطلب الآن\"><span class=\"StcButton-module-scss-module__eURIPG__label\">اطلب الآن</span></button></div></div></div></div></div></div><div class=\"swiper-slide StcCarousel-module-scss-module__XrUBla__slide StcPlanList-module-scss-module__AzVftG__carouselItem\" style=\"margin-left: 20px;\"><div class=\"StcPlanCard-module-scss-module__b_Lx9G__cardWrapper\"><div class=\"StcPlanCard-module-scss-module__b_Lx9G__root\"><div class=\"StcPlanCard-module-scss-module__b_Lx9G__headerWrapper\"><label class=\"StcPlanCard-module-scss-module__b_Lx9G__overViewText\">Youth <span class=\"StcPlanCard-module-scss-module__b_Lx9G__center\">.</span> 5G Advanced </label><label class=\"StcPlanCard-module-scss-module__b_Lx9G__title\">youth 22</label></div><div class=\"StcSeparator-module-scss-module__NWVtUW__separator StcPlanCard-module-scss-module__b_Lx9G__headerSepretor StcSeparator-module-scss-module__NWVtUW__full\" style=\"height: 1px;\"></div><div class=\"StcPlanCard-module-scss-module__b_Lx9G__contentWrapper\"><div class=\"StcPlanCard-module-scss-module__b_Lx9G__planDetails\"><div class=\"StcPlanCard-module-scss-module__b_Lx9G__plansWrapper\"><div class=\"StcPlanCard-module-scss-module__b_Lx9G__listPlanDetails\"><ul class=\"StcList-module-scss-module__shhBRq__list\"><div class=\"StcListItem-module-scss-module__Gd0xeG__wrapper StcPlanCard-module-scss-module__b_Lx9G__itemWrapper\"><div class=\"StcListItem-module-scss-module__Gd0xeG__left\"><div class=\"StcListItem-module-scss-module__Gd0xeG__labelWrapper\"><span title=\"مكالمات محلية\" class=\"StcListItem-module-scss-module__Gd0xeG__label StcPlanCard-module-scss-module__b_Lx9G__itemLabel\" data-cs-mask=\"false\"><span class=\"StcListItem-module-scss-module__Gd0xeG__labelText\"><span class=\"\">مكالمات محلية</span></span></span></div></div><div class=\"StcListItem-module-scss-module__Gd0xeG__right StcPlanCard-module-scss-module__b_Lx9G__rightClass\"><div class=\"StcListItem-module-scss-module__Gd0xeG__rightLabelWrapper\"><span class=\"StcListItem-module-scss-module__Gd0xeG__rightLabel StcPlanCard-module-scss-module__b_Lx9G__rightLabel\" data-cs-mask=\"false\">2000</span><span class=\"StcListItem-module-scss-module__Gd0xeG__sublabel\"></span></div></div></div><div class=\"StcListItem-module-scss-module__Gd0xeG__wrapper StcPlanCard-module-scss-module__b_Lx9G__itemWrapper\"><div class=\"StcListItem-module-scss-module__Gd0xeG__left\"><div class=\"StcListItem-module-scss-module__Gd0xeG__labelWrapper\"><span title=\"دقائق من stc إلى stc\" class=\"StcListItem-module-scss-module__Gd0xeG__label StcPlanCard-module-scss-module__b_Lx9G__itemLabel\" data-cs-mask=\"false\"><span class=\"StcListItem-module-scss-module__Gd0xeG__labelText\"><span class=\"\">دقائق من stc إلى stc</span></span></span></div></div><div class=\"StcListItem-module-scss-module__Gd0xeG__right StcPlanCard-module-scss-module__b_Lx9G__rightClass\"><div class=\"StcListItem-module-scss-module__Gd0xeG__rightLabelWrapper\"><span class=\"StcListItem-module-scss-module__Gd0xeG__rightLabel StcPlanCard-module-scss-module__b_Lx9G__rightLabel\" data-cs-mask=\"false\">غير محدود*</span><span class=\"StcListItem-module-scss-module__Gd0xeG__sublabel\"></span></div></div></div><div class=\"StcListItem-module-scss-module__Gd0xeG__wrapper StcPlanCard-module-scss-module__b_Lx9G__itemWrapper\"><div class=\"StcListItem-module-scss-module__Gd0xeG__left\"><div class=\"StcListItem-module-scss-module__Gd0xeG__labelWrapper\"><span title=\"إنترنت (5G/5G Advanced)\" class=\"StcListItem-module-scss-module__Gd0xeG__label StcPlanCard-module-scss-module__b_Lx9G__itemLabel\" data-cs-mask=\"false\"><span class=\"StcListItem-module-scss-module__Gd0xeG__labelText\"><span class=\"\">إنترنت (5G/5G Advanced)</span></span></span></div></div><div class=\"StcListItem-module-scss-module__Gd0xeG__right StcPlanCard-module-scss-module__b_Lx9G__rightClass\"><div class=\"StcListItem-module-scss-module__Gd0xeG__rightLabelWrapper\"><span class=\"StcListItem-module-scss-module__Gd0xeG__rightLabel StcPlanCard-module-scss-module__b_Lx9G__rightLabel\" data-cs-mask=\"false\">غير محدود*</span><span class=\"StcListItem-module-scss-module__Gd0xeG__sublabel\"></span></div></div></div></ul></div></div><div class=\"StcPlanCard-module-scss-module__b_Lx9G__benefitsWrapper\"></div><div class=\"StcPlanCard-module-scss-module__b_Lx9G__iconWrapper\"><div class=\"StcPlanCard-module-scss-module__b_Lx9G__iconContainer\"><div class=\"StcPlanCard-module-scss-module__b_Lx9G__icon\"><img class=\"StcIcon-module-scss-module__IdjiuG__wrapper StcIcon-module-scss-module__IdjiuG__image StcPlanCard-module-scss-module__b_Lx9G__iconImage\" alt=\"icon\" width=\"24\" height=\"24\" loading=\"eager\" src=\"/media/cws/sites/stckw/1602658936899/osnplus-24X24.svg\"></div><div class=\"StcPlanCard-module-scss-module__b_Lx9G__icon\"><img class=\"StcIcon-module-scss-module__IdjiuG__wrapper StcIcon-module-scss-module__IdjiuG__image StcPlanCard-module-scss-module__b_Lx9G__iconImage\" alt=\"icon\" width=\"24\" height=\"24\" loading=\"eager\" src=\"/media/cws/sites/stckw/1602673641625/Ar.svg\"></div><div class=\"StcPlanCard-module-scss-module__b_Lx9G__icon\"><img class=\"StcIcon-module-scss-module__IdjiuG__wrapper StcIcon-module-scss-module__IdjiuG__image StcPlanCard-module-scss-module__b_Lx9G__iconImage\" alt=\"icon\" width=\"24\" height=\"24\" loading=\"eager\" src=\"/media/cws/sites/stckw/1602662532855/stc-tv-30X30.svg\"></div><div class=\"StcPlanCard-module-scss-module__b_Lx9G__icon\"><img class=\"StcIcon-module-scss-module__IdjiuG__wrapper StcIcon-module-scss-module__IdjiuG__image StcPlanCard-module-scss-module__b_Lx9G__iconImage\" alt=\"icon\" width=\"24\" height=\"24\" loading=\"eager\" src=\"/media/cws/sites/stckw/1602664492861/Viu.svg\"></div></div></div><div class=\"StcPlanCard-module-scss-module__b_Lx9G__linkWrapper\"><span class=\"StcPlanCard-module-scss-module__b_Lx9G__primaryLink\">التفاصيل</span></div></div><div class=\"StcPlanCard-module-scss-module__b_Lx9G__bottomWrapper\"><div class=\"StcPlanCard-module-scss-module__b_Lx9G__priceWrapper\"><span class=\"StcPlanCard-module-scss-module__b_Lx9G__priceValueContainer\"><span class=\"StcCwsAmount-module-scss-module__P_FTBq__currencyTrack StcPlanCard-module-scss-module__b_Lx9G__currencyLabel\">د.ك</span><span class=\"StcCwsAmount-module-scss-module__P_FTBq__amountTrack StcPlanCard-module-scss-module__b_Lx9G__amountLabel\">22</span></span><div class=\"StcPlanCard-module-scss-module__b_Lx9G__amountPeriod\"></div></div><div class=\"StcPlanCard-module-scss-module__b_Lx9G__btnWrapper\"><button class=\"StcButton-module-scss-module__eURIPG__wrapper StcButton-module-scss-module__eURIPG__sizeFull StcButton-module-scss-module__eURIPG__primary StcPlanCard-module-scss-module__b_Lx9G__buttonStyle\" aria-label=\"\" data-testid=\"اطلب الآن\"><span class=\"StcButton-module-scss-module__eURIPG__label\">اطلب الآن</span></button></div></div></div></div></div></div></div></div></div></div></div></div>",
+    "<div class=\"undefined grid\"><div class=\"undefined\"><div class=\"undefined col-12 col-start-md-2 col-end-md-11 col-start-lg-2 col-end-lg-11\"><p>*سياسة الاستخدام العادل للإنترنت والدقائق المحلية غير المحدودة: 3TB و 21,600 دقيقة stc</p><br><a href=\"/ar\" style=\"color:#ff375e\">**الأجهزة المتوافقة</a><br><br></div></div></div>",
+    "<div class=\"StcGrid-module-scss-module__LkymLa__wrapper StcGrid-module-scss-module__LkymLa__wrapper_1350\"><div class=\"StcGrid-module-scss-module__LkymLa__gridHeadingWrap\"></div><div class=\"StcGrid-module-scss-module__LkymLa__innerGrid\"><div class=\"StcGrid-module-scss-module__LkymLa__gridCardWrap\"><div class=\"StcCardBenefits-module-scss-module__ReLl8q__item\"><div class=\"StcCardBenefits-module-scss-module__ReLl8q__imageContainer\"><img class=\"StcImage-module-scss-module__uuI2Wq__image\" alt=\"Flexible plans\" loading=\"eager\" fetchpriority=\"low\" src=\"https://cws.stc.com.kw/sites/stckw/1602662788380/benefits copy.svg\"></div><h5 class=\"StcCardBenefits-module-scss-module__ReLl8q__title\">أروع الأسعار</h5><div class=\"StcCardBenefits-module-scss-module__ReLl8q__description\"><p>مزايا وأجهزة بأسعار مميزة للدفع الآجل</p></div></div></div><div class=\"StcGrid-module-scss-module__LkymLa__gridCardWrap\"><div class=\"StcCardBenefits-module-scss-module__ReLl8q__item\"><div class=\"StcCardBenefits-module-scss-module__ReLl8q__imageContainer\"><img class=\"StcImage-module-scss-module__uuI2Wq__image\" alt=\"Flexible plans\" loading=\"eager\" fetchpriority=\"low\" src=\"https://cws.stc.com.kw/sites/stckw/1602662788413/discounts copy.svg\"></div><h5 class=\"StcCardBenefits-module-scss-module__ReLl8q__title\">أقوى العروض</h5><div class=\"StcCardBenefits-module-scss-module__ReLl8q__description\"><p>خصومات حصرية من أقوى العلامات التجارية</p></div></div></div><div class=\"StcGrid-module-scss-module__LkymLa__gridCardWrap\"><div class=\"StcCardBenefits-module-scss-module__ReLl8q__item\"><div class=\"StcCardBenefits-module-scss-module__ReLl8q__imageContainer\"><img class=\"StcImage-module-scss-module__uuI2Wq__image\" alt=\"Flexible plans\" loading=\"eager\" fetchpriority=\"low\" src=\"https://cws.stc.com.kw/sites/stckw/1602662788559/roaming copy.svg\"></div><h5 class=\"StcCardBenefits-module-scss-module__ReLl8q__title\">تجوال بلا حدود</h5><div class=\"StcCardBenefits-module-scss-module__ReLl8q__description\"><p>تجوال مجاني في أكثر من 150 دولة</p></div></div></div><div class=\"StcGrid-module-scss-module__LkymLa__gridCardWrap\"><div class=\"StcCardBenefits-module-scss-module__ReLl8q__item\"><div class=\"StcCardBenefits-module-scss-module__ReLl8q__imageContainer\"><img class=\"StcImage-module-scss-module__uuI2Wq__image\" alt=\"Flexible plans\" loading=\"eager\" fetchpriority=\"low\" src=\"https://cws.stc.com.kw/sites/stckw/1602662788587/entertainmnet copy.svg\"></div><h5 class=\"StcCardBenefits-module-scss-module__ReLl8q__title\">محتوى مجاني</h5><div class=\"StcCardBenefits-module-scss-module__ReLl8q__description\"><p>محتوى غير محدود على OSN+ وأكثر</p></div></div></div></div></div>",
+    "<div class=\"undefined grid\"><div class=\"undefined\"><div class=\"undefined col-12 col-start-md-2 col-end-md-11 col-start-lg-2 col-end-lg-11\"><br><br><div class=\"compatibleDevices\"><h2 class=\"StcContentCarousel_mainHeading__xFKo6\">أجهزة Apple الجديدة متوفرة الآن مع باقات youth</h2><br><div class=\"device-cards-container\"><div class=\"device-card\"><div class=\"badge\">جديد</div><div class=\"device-image-container\" style=\"padding:5%\"><img alt=\"Magic 7 Pro\" src=\"/media/cws/sites/stc/en_US/18pro-burgundy.avif\" loading=\"eager\"></div><div class=\"content\"><div class=\"brand\">Apple</div><div class=\"name\">iPhone 18 Pro</div><div class=\"brand\">ابتداءً من 24 د.ك شهرياً </div><a href=\"/ar/product/SMARTPHONE/iphone-18-pro\" class=\"customCTABHILASH\">اشتر الأن</a></div></div><div class=\"device-card\"><div class=\"badge\">جديد</div><div class=\"device-image-container\" style=\"padding:5%\"><img alt=\"Magic 7 Pro\" src=\"/media/cws/sites/stc/en_US/18promax-blue.avif\" loading=\"eager\"></div><div class=\"content\"><div class=\"brand\">Apple</div><div class=\"name\">iPhone 18 Pro Max</div><div class=\"brand\">ابتداءً من 26 د.ك شهرياً </div><a href=\"/ar/product/SMARTPHONE/iphone-18-pro-max\" class=\"customCTABHILASH\">اشتر الأن</a></div></div><div class=\"device-card\"><div class=\"badge\">جديد</div><div class=\"device-image-container\"><img alt=\"Magic 7 Pro\" src=\"/media/cws/sites/stc/en_US/Milanese-loop-black.avif\" loading=\"eager\"></div><div class=\"content\"><div class=\"brand\">Apple</div><div class=\"name\">Watch Ultra 4</div><div class=\"brand\"> zeed شهرياً 9 د.ك </div><a href=\"/ar/e-store\" class=\"customCTABHILASH\">اشتر الأن</a></div></div><div class=\"device-card\"><div class=\"badge\">جديد</div><div class=\"device-image-container\"><img alt=\"Magic 7 Pro\" src=\"/media/cws/sites/stc/en_US/olive.avif\" loading=\"eager\"></div><div class=\"content\"><div class=\"brand\">Apple</div><div class=\"name\">Watch Series 12</div><div class=\"brand\"> zeed شهرياً 5 د.ك </div><a href=\"/ar/e-store\" class=\"customCTABHILASH\">اشتر الأن</a></div></div></div></div></div></div></div>",
+    "<div class=\"StcContentCarousel-module-scss-module__io8V5G__wrapper_1350 StcContentCarousel-module-scss-module__io8V5G__root\"><div class=\"StcContentCarousel-module-scss-module__io8V5G__carasoulWrapper\"><div class=\"grid no-pad StcContentCarousel-module-scss-module__io8V5G__headerRow\"><h2 class=\"StcContentCarousel-module-scss-module__io8V5G__mainHeading\">استكشف المزيد معنا</h2></div><div class=\"StcCarousel-module-scss-module__XrUBla__carouselComponent StcContentCarousel-module-scss-module__io8V5G__carousel col-12\"><div class=\"StcCarousel-module-scss-module__XrUBla__controls\"></div><div class=\"StcCarousel-module-scss-module__XrUBla__carasoul\"><div class=\"swiper swiper-initialized swiper-horizontal swiper-rtl StcContentCarousel-module-scss-module__io8V5G__carousel swiper-backface-hidden\" dir=\"rtl\"><div class=\"swiper-wrapper\" style=\"transform: translate3d(0px, 0px, 0px);\"><div class=\"swiper-slide swiper-slide-active StcCarousel-module-scss-module__XrUBla__slide StcContentCarousel-module-scss-module__io8V5G__carouselItem\" style=\"margin-left: 20px;\"><div class=\"StcContentHeroCard-module-scss-module__30gFrq__root\"><div class=\"StcContentHeroCard-module-scss-module__30gFrq__contentWrapper\"><div class=\"StcContentHeroCard-module-scss-module__30gFrq__imageWrapper\"><img class=\"StcImage-module-scss-module__uuI2Wq__image StcContentHeroCard-module-scss-module__30gFrq__imageStyle\" alt=\"5g-advanced-card-image\" loading=\"eager\" fetchpriority=\"low\" src=\"/media/cws/sites/stckw/1602666647941/5GAdvanced-390x290.webp\"></div><div class=\"StcContentHeroCard-module-scss-module__30gFrq__dataWrapper\"><h3 class=\"StcContentHeroCard-module-scss-module__30gFrq__heading\">تبي ترقي تجربتك؟</h3><span class=\"StcContentHeroCard-module-scss-module__30gFrq__description\"><span class=\"\">اكتشف أسرع إنترنت مع باقات و أجهزة 5G Advanced. السرعة لعبتنا.</span></span></div></div><div class=\"StcContentHeroCard-module-scss-module__30gFrq__buttonContainer\"><button class=\"StcButton-module-scss-module__eURIPG__wrapper StcButton-module-scss-module__eURIPG__sizeSmall StcButton-module-scss-module__eURIPG__quaternary StcContentHeroCard-module-scss-module__30gFrq__learnMore\" aria-label=\"\" data-testid=\"التفاصيل\" style=\"background-color: rgb(255, 255, 255); border-color: rgb(255, 55, 94); color: rgb(255, 55, 94);\"><span class=\"StcButton-module-scss-module__eURIPG__label\">التفاصيل</span></button></div></div></div><div class=\"swiper-slide swiper-slide-next StcCarousel-module-scss-module__XrUBla__slide StcContentCarousel-module-scss-module__io8V5G__carouselItem\" style=\"margin-left: 20px;\"><div class=\"StcContentHeroCard-module-scss-module__30gFrq__root\"><div class=\"StcContentHeroCard-module-scss-module__30gFrq__contentWrapper\"><div class=\"StcContentHeroCard-module-scss-module__30gFrq__imageWrapper\"><img class=\"StcImage-module-scss-module__uuI2Wq__image StcContentHeroCard-module-scss-module__30gFrq__imageStyle\" alt=\"ar-already-user-youthstc-revamp-1-image\" loading=\"eager\" fetchpriority=\"low\" src=\"/media/cws/sites/stckw/1602662853827/Approved-05.webp\"></div><div class=\"StcContentHeroCard-module-scss-module__30gFrq__dataWrapper\"><h3 class=\"StcContentHeroCard-module-scss-module__30gFrq__heading\">خصومات شركائنا</h3><span class=\"StcContentHeroCard-module-scss-module__30gFrq__description\"><span class=\"\">استمتع بعروض خاصة لك من شركائنا الحصريين!</span></span></div></div><div class=\"StcContentHeroCard-module-scss-module__30gFrq__buttonContainer\"><button class=\"StcButton-module-scss-module__eURIPG__wrapper StcButton-module-scss-module__eURIPG__sizeSmall StcButton-module-scss-module__eURIPG__quaternary StcContentHeroCard-module-scss-module__30gFrq__learnMore\" aria-label=\"\" data-testid=\"اعرف أكثر\" style=\"background-color: rgb(255, 255, 255); border-color: rgb(255, 55, 94); color: rgb(255, 55, 94);\"><span class=\"StcButton-module-scss-module__eURIPG__label\">اعرف أكثر</span></button></div></div></div><div class=\"swiper-slide StcCarousel-module-scss-module__XrUBla__slide StcContentCarousel-module-scss-module__io8V5G__carouselItem\" style=\"margin-left: 20px;\"><div class=\"StcContentHeroCard-module-scss-module__30gFrq__root\"><div class=\"StcContentHeroCard-module-scss-module__30gFrq__contentWrapper\"><div class=\"StcContentHeroCard-module-scss-module__30gFrq__imageWrapper\"><img class=\"StcImage-module-scss-module__uuI2Wq__image StcContentHeroCard-module-scss-module__30gFrq__imageStyle\" alt=\"ar-already-user-youthstc-revamp-2-image\" loading=\"eager\" fetchpriority=\"low\" src=\"/media/cws/sites/stckw/1602662855124/Approved-03.webp\"></div><div class=\"StcContentHeroCard-module-scss-module__30gFrq__dataWrapper\"><h3 class=\"StcContentHeroCard-module-scss-module__30gFrq__heading\">رشح واكسب نقاط!</h3><span class=\"StcContentHeroCard-module-scss-module__30gFrq__description\"><span class=\"\">رشحها لربعك وخل نقاطك تدفع فاتورتك!</span></span></div></div><div class=\"StcContentHeroCard-module-scss-module__30gFrq__buttonContainer\"><button class=\"StcButton-module-scss-module__eURIPG__wrapper StcButton-module-scss-module__eURIPG__sizeSmall StcButton-module-scss-module__eURIPG__quaternary StcContentHeroCard-module-scss-module__30gFrq__learnMore\" aria-label=\"\" data-testid=\"اعرف أكثر\" style=\"background-color: rgb(255, 255, 255); border-color: rgb(255, 55, 94); color: rgb(255, 55, 94);\"><span class=\"StcButton-module-scss-module__eURIPG__label\">اعرف أكثر</span></button></div></div></div></div></div></div></div></div></div>",
+    "<div class=\"StcFaqList-module-scss-module__oqq0Yq__wrapper_1350\"><div class=\"StcFaqList-module-scss-module__oqq0Yq__faqWrapper\"><header class=\"StcFaqList-module-scss-module__oqq0Yq__header\"><h2 class=\"StcFaqList-module-scss-module__oqq0Yq__headerTitle\">الأسئلة الشائعة</h2><div class=\"StcFaqList-module-scss-module__oqq0Yq__hideAllWrapper\"><span class=\"StcFaqList-module-scss-module__oqq0Yq__hideAllLabel\"></span><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" fill=\"none\" class=\"StcIcon-module-scss-module__IdjiuG__wrapper StcFaqList-module-scss-module__oqq0Yq__upArrow\"><path fill=\"#FF375E\" fill-rule=\"evenodd\" d=\"m6.322 15.84-1.358-1.358 7.118-7.117 7.117 7.117-1.357 1.358-5.76-5.76z\" clip-rule=\"evenodd\"></path></svg></div></header><div><div class=\"StcFaqList-module-scss-module__oqq0Yq__faqs\"><ul class=\"StcList-module-scss-module__shhBRq__list\"><div><div class=\"StcFaqList-module-scss-module__oqq0Yq__accordionWrapper\"><div class=\"StcAccordion-module-scss-module__oxjgDW__header\"><div class=\"StcAccordion-module-scss-module__oxjgDW__wrap\"><div class=\"StcListItem-module-scss-module__Gd0xeG__wrapper StcFaqList-module-scss-module__oqq0Yq__faq\"><div class=\"StcListItem-module-scss-module__Gd0xeG__left\"><div class=\"StcListItem-module-scss-module__Gd0xeG__labelWrapper\"><span title=\"شنو باقات youth from stc؟\" class=\"StcListItem-module-scss-module__Gd0xeG__label\" data-cs-mask=\"false\"><span class=\"StcListItem-module-scss-module__Gd0xeG__labelText StcFaqList-module-scss-module__oqq0Yq__faqLabel\"><span class=\"\">شنو باقات youth from stc؟</span></span></span></div></div><div class=\"StcListItem-module-scss-module__Gd0xeG__right\"></div></div></div><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 25\" class=\"StcIcon-module-scss-module__IdjiuG__wrapper StcAccordion-module-scss-module__oxjgDW__chevron StcAccordion-module-scss-module__oxjgDW__inactive\" style=\"height: 24px; width: 24px;\"><path fill=\"currentColor\" fill-rule=\"evenodd\" d=\"m8 18.414 1.414 1.414 7.414-7.414L9.414 5 8 6.414l6 6z\"></path></svg></div><div class=\"StcAccordion-module-scss-module__oxjgDW__content\" style=\"height: 0px;\"><div class=\"StcFaqList-module-scss-module__oqq0Yq__accordionBody\"><p>youth from stc برنامج مصمّم لدعم وتمكين عملائنا الشباب، خصوصاً طلاب الجامعة واللي توهم بادين حياتهم المهنية تحت عمر 24 سنة. يقدّم البرنامج باقات للدفع الآجل مصممة على حسب احتياج كل واحد منهم.</p></div></div></div><div class=\"StcSeparator-module-scss-module__NWVtUW__separator StcFaqList-module-scss-module__oqq0Yq__headerSepretor StcSeparator-module-scss-module__NWVtUW__full\" style=\"height: 1px;\"></div></div><div><div class=\"StcFaqList-module-scss-module__oqq0Yq__accordionWrapper\"><div class=\"StcAccordion-module-scss-module__oxjgDW__header\"><div class=\"StcAccordion-module-scss-module__oxjgDW__wrap\"><div class=\"StcListItem-module-scss-module__Gd0xeG__wrapper StcFaqList-module-scss-module__oqq0Yq__faq\"><div class=\"StcListItem-module-scss-module__Gd0xeG__left\"><div class=\"StcListItem-module-scss-module__Gd0xeG__labelWrapper\"><span title=\"ليش تنضم إلى youth from stc؟\" class=\"StcListItem-module-scss-module__Gd0xeG__label\" data-cs-mask=\"false\"><span class=\"StcListItem-module-scss-module__Gd0xeG__labelText StcFaqList-module-scss-module__oqq0Yq__faqLabel\"><span class=\"\">ليش تنضم إلى youth from stc؟</span></span></span></div></div><div class=\"StcListItem-module-scss-module__Gd0xeG__right\"></div></div></div><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 25\" class=\"StcIcon-module-scss-module__IdjiuG__wrapper StcAccordion-module-scss-module__oxjgDW__chevron StcAccordion-module-scss-module__oxjgDW__inactive\" style=\"height: 24px; width: 24px;\"><path fill=\"currentColor\" fill-rule=\"evenodd\" d=\"m8 18.414 1.414 1.414 7.414-7.414L9.414 5 8 6.414l6 6z\"></path></svg></div><div class=\"StcAccordion-module-scss-module__oxjgDW__content\" style=\"height: 0px;\"><div class=\"StcFaqList-module-scss-module__oqq0Yq__accordionBody\"><p>سواء كنت بادي شغلك أو جامعتك، باقات youth from stc تعطيك أروع المزايا للمكالمات، الإنترنت، التجوال، والترفيه! مو بس جذي، تقدر تحصّل أقوى العروض والخصومات الحصرية كل شهر.</p></div></div></div><div class=\"StcSeparator-module-scss-module__NWVtUW__separator StcFaqList-module-scss-module__oqq0Yq__headerSepretor StcSeparator-module-scss-module__NWVtUW__full\" style=\"height: 1px;\"></div></div><div><div class=\"StcFaqList-module-scss-module__oqq0Yq__accordionWrapper\"><div class=\"StcAccordion-module-scss-module__oxjgDW__header\"><div class=\"StcAccordion-module-scss-module__oxjgDW__wrap\"><div class=\"StcListItem-module-scss-module__Gd0xeG__wrapper StcFaqList-module-scss-module__oqq0Yq__faq\"><div class=\"StcListItem-module-scss-module__Gd0xeG__left\"><div class=\"StcListItem-module-scss-module__Gd0xeG__labelWrapper\"><span title=\"شلون تنضم إلى youth from stc؟\" class=\"StcListItem-module-scss-module__Gd0xeG__label\" data-cs-mask=\"false\"><span class=\"StcListItem-module-scss-module__Gd0xeG__labelText StcFaqList-module-scss-module__oqq0Yq__faqLabel\"><span class=\"\">شلون تنضم إلى youth from stc؟</span></span></span></div></div><div class=\"StcListItem-module-scss-module__Gd0xeG__right\"></div></div></div><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 25\" class=\"StcIcon-module-scss-module__IdjiuG__wrapper StcAccordion-module-scss-module__oxjgDW__chevron StcAccordion-module-scss-module__oxjgDW__inactive\" style=\"height: 24px; width: 24px;\"><path fill=\"currentColor\" fill-rule=\"evenodd\" d=\"m8 18.414 1.414 1.414 7.414-7.414L9.414 5 8 6.414l6 6z\"></path></svg></div><div class=\"StcAccordion-module-scss-module__oxjgDW__content\" style=\"height: 0px;\"><div class=\"StcFaqList-module-scss-module__oqq0Yq__accordionBody\"><p>تقدر تشترك في باقات youth عبر قنواتنا الرقمية، موقعنا الإلكتروني، تطبيق my stc KW، أو اتصل على 115، أو زور أقرب فرع stc.</p></div></div></div><div class=\"StcSeparator-module-scss-module__NWVtUW__separator StcFaqList-module-scss-module__oqq0Yq__headerSepretor StcSeparator-module-scss-module__NWVtUW__full\" style=\"height: 1px;\"></div></div><div><div class=\"StcFaqList-module-scss-module__oqq0Yq__accordionWrapper\"><div class=\"StcAccordion-module-scss-module__oxjgDW__header\"><div class=\"StcAccordion-module-scss-module__oxjgDW__wrap\"><div class=\"StcListItem-module-scss-module__Gd0xeG__wrapper StcFaqList-module-scss-module__oqq0Yq__faq\"><div class=\"StcListItem-module-scss-module__Gd0xeG__left\"><div class=\"StcListItem-module-scss-module__Gd0xeG__labelWrapper\"><span title=\"كيف افعّل بيانات التجوال المتوفرة ضمن باقتي؟\" class=\"StcListItem-module-scss-module__Gd0xeG__label\" data-cs-mask=\"false\"><span class=\"StcListItem-module-scss-module__Gd0xeG__labelText StcFaqList-module-scss-module__oqq0Yq__faqLabel\"><span class=\"\">كيف افعّل بيانات التجوال المتوفرة ضمن باقتي؟</span></span></span></div></div><div class=\"StcListItem-module-scss-module__Gd0xeG__right\"></div></div></div><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 25\" class=\"StcIcon-module-scss-module__IdjiuG__wrapper StcAccordion-module-scss-module__oxjgDW__chevron StcAccordion-module-scss-module__oxjgDW__inactive\" style=\"height: 24px; width: 24px;\"><path fill=\"currentColor\" fill-rule=\"evenodd\" d=\"m8 18.414 1.414 1.414 7.414-7.414L9.414 5 8 6.414l6 6z\"></path></svg></div><div class=\"StcAccordion-module-scss-module__oxjgDW__content\" style=\"height: 0px;\"><div class=\"StcFaqList-module-scss-module__oqq0Yq__accordionBody\"><p>فور وصولك إلى جهة سفرك، يمكنك ببساطة التحويل إلى تجوال البيانات من خلال  إعدادات جهازك وسيتم تفعيل الإنترنت بشكل تلقائي</p></div></div></div><div class=\"StcSeparator-module-scss-module__NWVtUW__separator StcFaqList-module-scss-module__oqq0Yq__headerSepretor StcSeparator-module-scss-module__NWVtUW__full\" style=\"height: 1px;\"></div></div></ul></div><div class=\"StcFaqList-module-scss-module__oqq0Yq__buttonMobileWrapper StcFaqList-module-scss-module__oqq0Yq__hideOnMobile\"><a class=\"undefined undefined StcCwsLink-module-scss-module__UWBdlW__link StcCwsLink-module-scss-module__UWBdlW__linkAccent StcFaqList-module-scss-module__oqq0Yq__faqLinkMobile\" target=\"_self\" aria-label=\"اظهار الكل\" data-testid=\"اظهار الكل\" href=\"/ar\"><label>اظهار الكل</label></a></div></div><div class=\"StcFaqList-module-scss-module__oqq0Yq__buttonMobileWrapper StcFaqList-module-scss-module__oqq0Yq__hideOnDesktop\"><a class=\"undefined undefined StcCwsLink-module-scss-module__UWBdlW__link StcCwsLink-module-scss-module__UWBdlW__linkAccent StcFaqList-module-scss-module__oqq0Yq__faqLinkMobile\" target=\"_self\" aria-label=\"اظهار الكل\" data-testid=\"اظهار الكل\" href=\"/ar\"><label>اظهار الكل</label></a></div></div></div>",
+    "<div class=\"undefined grid\"><div class=\"undefined\"><div class=\"undefined col-12 col-start-md-2 col-end-md-11 col-start-lg-2 col-end-lg-11\"></div></div></div>",
+    "<div class=\"undefined grid\"><div class=\"undefined\"><div class=\"undefined col-12 col-start-md-2 col-end-md-11 col-start-lg-2 col-end-lg-11\"><div class=\"support-wrapper\"><div class=\"support-content\"><h2 class=\"support-title\">تحتاج مساعدة؟</h2><p class=\"support-subtext\">استفد من قنوات خدمة العملاء على مدار الساعة</p><div class=\"support-buttons\"><a href=\"https://wa.me/96550055102\" target=\"_blank\" class=\"support-btn\"><img src=\"/cdn/images/black_Message_80b93b296b.svg\" alt=\"Chat Icon\" class=\"icon-img\" loading=\"eager\"> تحدث إلينا</a><a href=\"tel:102\" class=\"support-btn\"><img src=\"/cdn/images/Technology_hoverblack_da4c521cad.svg\" alt=\"Call Icon\" class=\"icon-img\" loading=\"eager\"> اتصل بنا</a><a href=\"/en/find-us\" target=\"_blank\" class=\"support-btn\"><img src=\"/cdn/images/location_3a595e144a.svg\" alt=\"Location Icon\" class=\"icon-img\" loading=\"eager\"> حدد موقعنا</a><a href=\"/en/helpcenter\" target=\"_blank\" class=\"support-btn\"><img src=\"/cdn/images/head_Phones_need_Help_8eaadeb80a.svg\" alt=\"Support Icon\" class=\"icon-img\" loading=\"eager\"> مركز المساعدة والدعم</a></div></div></div></div></div></div>"
+  ],
+  "cssPaths": [
+    "/styles/3ec5fd5f6036d1dd.css",
+    "/styles/ef3d33600e6fefad.css",
+    "/styles/64477945171e451b.css",
+    "/styles/87020fbf13760fb4.css",
+    "/styles/7e32c5c69ea23a8c.css",
+    "/styles/20c783312a9fe290.css",
+    "/styles/a0597e60dac3f564.css",
+    "/styles/59cad8de4859406a.css",
+    "/styles/3a29030ee897310f.css",
+    "/styles/25f3dd23488f539d.css",
+    "/styles/c95dffb034da8e7a.css",
+    "/styles/a56c6b740c153a9e.css",
+    "/styles/4142de502ba58386.css",
+    "/styles/98304c9a36237338.css",
+    "/styles/5dfe0a02d4dda9aa.css",
+    "/styles/5c9cd0d360cdcec4.css",
+    "/styles/4c390446c64a95f4.css"
+  ],
+  "actionLinks": [
+    {
+      "text": "التفاصيل",
+      "href": "#"
+    },
+    {
+      "text": "اطلب الآن",
+      "href": "/ar/form-youthstc"
+    },
+    {
+      "text": "التفاصيل",
+      "href": "#"
+    },
+    {
+      "text": "اطلب الآن",
+      "href": "/ar/form-youthstc"
+    },
+    {
+      "text": "التفاصيل",
+      "href": "#"
+    },
+    {
+      "text": "اطلب الآن",
+      "href": "/ar/form-youthstc"
+    },
+    {
+      "text": "التفاصيل",
+      "href": "/ar/5g-advanced"
+    },
+    {
+      "text": "اعرف أكثر",
+      "href": "/ar/youth-partners"
+    },
+    {
+      "text": "اعرف أكثر",
+      "href": "/ar/youth-referral"
+    },
+    {
+      "text": "اظهار الكل",
+      "href": "/ar/knowledge-base#youth"
+    },
+    {
+      "text": "عربة التسوق",
+      "href": "/ar/estore/cart"
+    },
+    {
+      "text": "الدفع الإلكتروني",
+      "href": "/ar/payment-channels"
+    },
+    {
+      "text": "تسجيل الدخول",
+      "href": "/ar/links?route=signin"
+    },
+    {
+      "text": "لوحة البيانات",
+      "href": "/selfcare"
+    },
+    {
+      "text": "الدفع الإلكتروني",
+      "href": "/ar/payment-channels"
+    },
+    {
+      "text": "تتبّع طلبك",
+      "href": "/ar/estore/cart"
+    },
+    {
+      "text": "مركز المساعدة والدعم",
+      "href": "/ar/helpcenter"
+    },
+    {
+      "text": "تحديث البطاقة المدنية",
+      "href": "/ar/update-civil-id"
+    },
+    {
+      "text": "أين تجدنا",
+      "href": "/ar/find-us"
+    },
+    {
+      "text": "فتح",
+      "href": "https://cws.stc.com.kw/sites/Satellite?c=Page&cid=1602625503548&d=Touch&pagename=StcKw/Page/stcMobileAppTemplate&utm_source=sms&utm_medium=text&utm_campaign=scan_n_win_2023&utm_content=en "
+    },
+    {
+      "text": "facebook",
+      "href": "https://www.facebook.com/stc.kwt/"
+    },
+    {
+      "text": "x",
+      "href": "https://x.com/STC_KWT"
+    },
+    {
+      "text": "instagram",
+      "href": "https://instagram.com/stc_kwt"
+    },
+    {
+      "text": "linkedin",
+      "href": "https://www.linkedin.com/company/stckuwait"
+    },
+    {
+      "text": "tiktok",
+      "href": "https://www.stc.com.kw/cdn/images/tiktok.svg"
+    },
+    {
+      "text": "youtube",
+      "href": "https://www.youtube.com/channel/UC1JDVmKXd15ZjNT1Z5SlfmQ"
+    },
+    {
+      "text": "الشخصية",
+      "href": "/ar"
+    },
+    {
+      "text": "عمل",
+      "href": "https://www.stc.com.kw/business/ar/"
+    },
+    {
+      "text": "المستثمرون",
+      "href": "/ar/about/investor-relations"
+    },
+    {
+      "text": "الاستدامة",
+      "href": "/ar/sustainability"
+    },
+    {
+      "text": "مركز المساعدة والدعم",
+      "href": "/ar/helpcenter"
+    },
+    {
+      "text": "تتبّع طلبك",
+      "href": "/ar/trackorder"
+    },
+    {
+      "text": "تحديث البطاقة المدنية",
+      "href": "/ar/update-civil-id"
+    },
+    {
+      "text": "English",
+      "href": "/ar"
+    },
+    {
+      "text": "تسوق",
+      "href": "/ar/e-store"
+    },
+    {
+      "text": "باقات الموبايل",
+      "href": "https://www.stc.com.kw/ar/prepaid-plans"
+    },
+    {
+      "text": "باقات الموبايل",
+      "href": "/ar/postpaid-plans"
+    },
+    {
+      "text": "باقات youth",
+      "href": "/ar/youth-postpaid-plans"
+    },
+    {
+      "text": "باقات الانترنت ",
+      "href": "/ar/postpaid-internet-plans"
+    },
+    {
+      "text": "أرقام VIP",
+      "href": "/ar/vip-postpaid-plans"
+    },
+    {
+      "text": "باقات التجوال",
+      "href": "/ar/roaming-bundles"
+    },
+    {
+      "text": "باقات Fiber",
+      "href": "/ar/home-internet-Fiber-plans"
+    },
+    {
+      "text": "بيتي 5G",
+      "href": "/ar/home-internet-5G-plans"
+    },
+    {
+      "text": "بيتي 5G aman",
+      "href": "/ar/baity-5g-aman"
+    },
+    {
+      "text": "قارن حلول الإنترنت",
+      "href": "/ar/compare-internet-solution"
+    },
+    {
+      "text": "الهواتف الذكية",
+      "href": "https://www.stc.com.kw/ar/e-store/grid/smartphone"
+    },
+    {
+      "text": "أجهزة الإنترنت",
+      "href": "https://www.stc.com.kw/ar/e-store/grid/router"
+    },
+    {
+      "text": "الأجهزة اللوحية",
+      "href": "https://www.stc.com.kw/ar/e-store/grid/tablet"
+    },
+    {
+      "text": "الإكسسوارات",
+      "href": "https://www.stc.com.kw/ar/e-store/grid/accessory"
+    },
+    {
+      "text": "أجهزة الألعاب",
+      "href": "/ar/e-store/grid/gamingconsole"
+    },
+    {
+      "text": "Apple",
+      "href": "https://www.stc.com.kw/ar/e-store/grid/all?filter=Apple"
+    },
+    {
+      "text": "Samsung",
+      "href": "https://www.stc.com.kw/ar/e-store/grid/all?filter=Samsung"
+    },
+    {
+      "text": "Honor",
+      "href": "https://www.stc.com.kw/ar/e-store/grid/all?filter=Honor"
+    },
+    {
+      "text": "Huawei",
+      "href": "https://www.stc.com.kw/ar/e-store/grid/all?filter=Huawei "
+    },
+    {
+      "text": "جميع العلامات",
+      "href": "https://www.stc.com.kw/ar/e-store/grid/all"
+    },
+    {
+      "text": "تقسيط جهاز",
+      "href": "/ar/zeed"
+    },
+    {
+      "text": "معزز ألعاب",
+      "href": "/ar/foz"
+    },
+    {
+      "text": "حماية جهاز",
+      "href": "/ar/stc-protect"
+    },
+    {
+      "text": "برنامج ولاء",
+      "href": "/ar/qitaf-rewards"
+    },
+    {
+      "text": "Smart living ",
+      "href": "/ar/smartliving"
+    },
+    {
+      "text": "قنوات الدفع",
+      "href": "/ar/payment-channels"
+    },
+    {
+      "text": "حول إلى stc",
+      "href": "/ar/switch-to-stc"
+    },
+    {
+      "text": "تحديث البطاقة المدنية",
+      "href": "/ar/update-civil-id"
+    },
+    {
+      "text": "Trade In ",
+      "href": "/ar/trade-in"
+    },
+    {
+      "text": "eSIM",
+      "href": "/ar/stc-esim"
+    },
+    {
+      "text": "iTunes",
+      "href": "https://www.stc.com.kw/stckw/ar/voucher?brandId=96"
+    },
+    {
+      "text": "PSN",
+      "href": "https://www.stc.com.kw/stckw/ar/voucher?brandId=288"
+    },
+    {
+      "text": "PUBG",
+      "href": "https://www.stc.com.kw/stckw/ar/voucher?brandId=201"
+    },
+    {
+      "text": "Razor Gold",
+      "href": "https://www.stc.com.kw/stckw/ar/voucher?brandId=308"
+    },
+    {
+      "text": "أخرى",
+      "href": "/ar/voucher"
+    },
+    {
+      "text": "اشتري الآن وادفع لاحقاً",
+      "href": "https://www.stc.com.kw/ar/vas#buy-now-pay-later"
+    },
+    {
+      "text": "خدمات القيمة المضافة",
+      "href": "https://www.stc.com.kw/ar/vas#subscriptions"
+    },
+    {
+      "text": "5G Advanced",
+      "href": "/ar/5g-advanced"
+    },
+    {
+      "text": "سياسة الخصوصية",
+      "href": "/ar/privacy-policy"
+    },
+    {
+      "text": "الشـروط والأحكـام",
+      "href": "/ar/terms-and-conditions"
+    },
+    {
+      "text": "تقرير جودة الخدمة",
+      "href": "https://citra.gov.kw/sites/ar/pages/reports.aspx"
+    },
+    {
+      "text": "stc logo -text",
+      "href": "/"
+    },
+    {
+      "text": "من نحن",
+      "href": "/ar/about/ir-company-overview"
+    },
+    {
+      "text": "رؤيتنا ورسالتنا",
+      "href": "/ar/about/ir-vision-mission-values"
+    },
+    {
+      "text": "علاقات المستثمرين",
+      "href": "/ar/about/investor-relations"
+    },
+    {
+      "text": "علاقات الموردين",
+      "href": "https://cws.stc.com.kw/DigitalStatic/VendorRelations/ar-vendor-relations.html?_gl=1*p459yt*_gcl_au*MzcyNjcyODU2LjE3MjQwNTQyMzg."
+    },
+    {
+      "text": "حوكمة الشركات",
+      "href": "/ar/about/corporate-governance"
+    },
+    {
+      "text": "الشهادات المؤسسية",
+      "href": "/ar/iso-certificates"
+    },
+    {
+      "text": "أخبار أنشطة stc الإعلامية",
+      "href": "/ar/newsroom"
+    },
+    {
+      "text": "قنوات الدفع",
+      "href": "/ar/payment-channels"
+    },
+    {
+      "text": "أمنك",
+      "href": "/ar/your-security"
+    },
+    {
+      "text": "تغطية الشبكة",
+      "href": "/ar/network-coverage"
+    },
+    {
+      "text": "أين تجدنا",
+      "href": "/ar/find-us"
+    },
+    {
+      "text": "التواصل الإجتماعي",
+      "href": "/ar/social-media"
+    },
+    {
+      "text": "اتصل بنا",
+      "href": "/ar/contact-us"
+    },
+    {
+      "text": "خريطة الموقع",
+      "href": "/ar/sitemap"
+    },
+    {
+      "text": "مجموعة stc",
+      "href": "https://www.stc.com/content/stcgroupwebsite/sa/ar/who-we-are.html?utm_source=redirect_link&utm_medium=footer&utm_campaign=kw"
+    },
+    {
+      "text": "stc المملكة العربية السعودية",
+      "href": "https://www.stc.com.sa/content/stc/sa/ar/personal/home.html"
+    },
+    {
+      "text": "stc البحرين",
+      "href": "https://www.stc.com.bh/ar"
+    },
+    {
+      "text": "pay stc السعودية",
+      "href": "https://stcpay.com.sa/ar"
+    },
+    {
+      "text": "pay stc البحرين",
+      "href": "https://web.stcpay.com.bh/ar/"
+    },
+    {
+      "text": "التوظيف stc",
+      "href": "/ar/stc-careers"
+    },
+    {
+      "text": "الفرص المتوفرة",
+      "href": "https://stckw.taleo.net/careersection/khatwa_external/jobsearch.ftl?lang=ar&portal=101430233"
+    },
+    {
+      "text": "App Store",
+      "href": "https://apps.apple.com/us/app/mystc-kw/id511293831"
+    },
+    {
+      "text": "Play Store",
+      "href": "https://play.google.com/store/apps/details?id=com.pixilapps.selfcare#?t=W251bGwsMSwyLDIxMiwiY29tLnBpeGlsYXBwcy5zZWxmY2FyZSJd"
+    },
+    {
+      "text": "App Gallery",
+      "href": "https://appgallery.huawei.com/app/C102474819"
+    },
+    {
+      "text": "LinkedIn",
+      "href": "https://www.linkedin.com/company/stckuwait"
+    },
+    {
+      "text": "X",
+      "href": "https://x.com/STC_KWT"
+    },
+    {
+      "text": "facebook",
+      "href": "https://www.facebook.com/stc.kwt/"
+    },
+    {
+      "text": "tiktok",
+      "href": "https://www.tiktok.com/@stc_kwt?_t=8fPGUFZ38HC&_r=1"
+    },
+    {
+      "text": "instagram",
+      "href": "https://instagram.com/stc_kwt"
+    },
+    {
+      "text": "youtube",
+      "href": "https://www.youtube.com/channel/UC1JDVmKXd15ZjNT1Z5SlfmQ"
+    }
+  ],
+  "gnl": null
+}

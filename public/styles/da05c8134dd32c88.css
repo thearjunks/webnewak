@@ -1,0 +1,25 @@
+.GetNewLineBasePlanListScreen-styles__stickyFooterContainer { position: sticky; bottom: 0px; left: 0px; right: 0px; z-index: 100; width: 100%; background-color: rgb(255, 255, 255); box-shadow: rgba(0, 0, 0, 0.1) 0px -2px 10px; }
+@media (max-width: 767px) {
+  .GetNewLineBasePlanListScreen-styles__stickyFooterContainer { z-index: 1002; }
+}
+.GetNewLineBasePlanListScreen-styles__stickyFooterWrapper { margin: 0px auto; width: 100%; }
+@media (min-width: 768px) {
+  .GetNewLineBasePlanListScreen-styles__stickyFooterWrapper { padding: 0px 20px; }
+}
+@media (max-width: 767px) {
+  .GetNewLineBasePlanListScreen-styles__stickyFooterWrapper { max-width: 100%; }
+}
+.GetNewLineBasePlanListScreen-styles__stickyFooter { pointer-events: auto; z-index: 10; }
+.GetNewLineBasePlanListScreen-styles__stickyFooter .rootContainer { width: 100% !important; }
+.GetNewLineBasePlanListScreen-styles__content { padding: 30px; }
+.GetNewLineBasePlanListScreen-styles__content p { font-family: STCForward, Roboto, Arial, sans-serif; font-weight: 400; font-size: 16px; line-height: 22px; letter-spacing: 0.5px; margin-top: 1.5em; }
+html[dir="rtl"] .GetNewLineBasePlanListScreen-styles__content p { letter-spacing: 0px; }
+.GetNewLineBasePlanListScreen-styles__titleHeading { margin: 30px 0px; padding: 0px 30px; font-size: 16px; font-weight: bold; }
+.GetNewLineBasePlanListScreen-styles__labelWrapper { padding: 0px !important; }
+.GetNewLineBasePlanListScreen-styles__labelClass { letter-spacing: 0px !important; }
+.GetNewLineBasePlanListScreen-styles__rightClass { min-width: 100px; }
+.GetNewLineBasePlanListScreen-styles__comparePlan { display: flex; align-items: center; justify-content: space-evenly; height: 100px; flex-direction: column; margin-top: 20px; }
+.GetNewLineBasePlanListScreen-styles__tabs { width: 375px; gap: 10px; border-bottom: 1px solid var(--Tertiary-Border, #dde0e2); margin: 0px !important; background-color: transparent !important; display: flex !important; padding: 30px 0px 0px 25px !important; align-items: flex-start !important; height: unset !important; }
+.GetNewLineBasePlanListScreen-styles__postpaidUTHPlanListWrapper { padding: 5px 0px; }
+.GetNewLineBasePlanListScreen-styles__plansTitle { font-size: 14px; font-style: normal; font-weight: 500; line-height: 22px; letter-spacing: 0.5px; }
+.GetNewLineBasePlanListScreen-styles__tab { padding: 5px 6px; justify-content: center; gap: 10px; display: flex !important; align-items: center !important; flex: unset !important; }

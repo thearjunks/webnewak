@@ -1,0 +1,108 @@
+/* AK-home3 digital consultant layer (HumanChat.js). Brand: #4f008c, #ff375e, 5px buttons. */
+.hcx .hc-panel{height:min(720px,calc(100dvh - 72px))}
+.hcx .hc-panel.hc-wide{width:min(980px,calc(100vw - 28px));height:min(860px,calc(100dvh - 48px))}
+.hcx .hc-header{gap:8px}
+.hcx-who{flex:1;min-width:0}
+.hcx-who small{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hcx .hc-header .hcx-lang{min-width:34px;font:700 13px/1 Arial,sans-serif;color:#fff}
+.hcx-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+/* welcome */
+.hcx-welcome{display:grid;gap:10px;padding:4px 2px 12px;animation:hcx-in .35s ease both}
+.hcx-consultant{display:flex;align-items:center;gap:12px}
+.hcx-face{display:grid;place-items:center;width:52px;height:52px;border-radius:50%;background:radial-gradient(circle at 32% 28%,#b66be6,#4f008c 72%);color:#fff;font-size:26px;box-shadow:0 0 0 4px #f1e4fa,0 10px 22px #4f008c33}
+.hcx-consultant b{display:block;font-size:15px;color:#25143a}.hcx-consultant small{font-size:11px;color:#7d6c8b}
+.hcx-hello{margin:6px 0 0;font-size:13px;color:#7d399f;font-weight:700}
+.hcx-welcome h2{margin:0;font-size:24px;line-height:1.2;letter-spacing:-.03em;color:#34104f}
+.hcx-intro{margin:0;color:#5f4c6f;font-size:13.5px;line-height:1.6;max-width:56ch}
+.hcx-starters{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:6px}
+.hc-wide .hcx-starters{grid-template-columns:repeat(4,minmax(0,1fr))}
+.hcx-starters button{display:flex;justify-content:space-between;align-items:flex-end;gap:8px;min-height:62px;padding:11px 12px;border:1px solid #e7d9ef;border-radius:12px;background:#fff;color:#34104f;font:600 12.5px/1.3 Arial,sans-serif;text-align:start;cursor:pointer;box-shadow:0 2px 7px #3b075e09;transition:transform .16s ease,border-color .16s ease,box-shadow .16s ease}
+.hcx-starters button:hover,.hcx-starters button:focus-visible{transform:translateY(-2px);border-color:#a866d0;box-shadow:0 8px 18px #4f008c18;outline:none}
+.hcx-starters button span{color:#ff375e;font-size:16px}
+.hcx-starters button:first-child:not(:only-child){border-color:#d4b5e8;background:linear-gradient(135deg,#fff,#faf4fd)}
+.hcx-trust{color:#7d6c8b;font-size:11px}
+.hcx-back{display:grid;gap:6px;margin:0 0 16px;padding:14px;border:1px solid #e3d1ef;border-radius:14px;background:#fbf7fe}
+.hcx-back strong{color:#4f008c}.hcx-back span{font-size:13px;color:#4b3a5a}
+.hcx-row{display:flex;flex-wrap:wrap;gap:8px}
+.hcx .hcc-ghost{display:inline-flex;align-items:center;justify-content:center;text-decoration:none}
+/* answer layouts */
+.hcx-compare{margin-top:10px;overflow-x:auto;border:1px solid #eadff2;border-radius:12px;background:#fff;box-shadow:0 2px 9px #34104f0a}
+.hcx-compare:focus-visible{outline:2px solid #8247ae;outline-offset:2px}
+.hcx-compare table{width:100%;border-collapse:collapse;font-size:12.5px;min-width:320px}
+.hcx-compare th,.hcx-compare td{padding:9px 11px;border-bottom:1px solid #f1e8f6;text-align:start;vertical-align:top}
+.hcx-compare thead th{background:#4f008c;color:#fff;font-size:12px;position:sticky;top:0}
+.hcx-compare tbody th{color:#6b587a;font-weight:600;white-space:nowrap;background:#fcf9fe}
+.hcx-compare tbody tr:last-child>*{border-bottom:0}
+.hcx-steps{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:7px}
+.hcx-steps li{display:grid;grid-template-columns:26px 1fr;gap:10px;align-items:start;padding:10px 12px;border:1px solid #eadff2;border-radius:10px;background:#fff;font-size:12.5px;line-height:1.5;color:#25143a}
+.hcx-steps span{display:grid;place-items:center;width:24px;height:24px;border-radius:50%;background:#f1e4fa;color:#4f008c;font-weight:800;font-size:11.5px}
+.hcx-next{margin:8px 2px 0;padding-inline-start:10px;border-inline-start:3px solid #ff375e;color:#4b3a5a;font-size:12.5px;line-height:1.5}
+.hcx-support{display:grid;gap:6px;margin-top:10px;padding:14px;border:1px solid #ffd0da;border-radius:12px;background:#fff7f9}
+.hcx-support strong{color:#b4123a;font-size:13.5px}.hcx-support p{margin:0;font-size:12.5px;color:#4b3a5a}
+.hcx .hc-message.is-support .hc-bubble{border-color:#ffd0da}
+.hcx-thinking{display:flex;align-items:center;gap:6px;color:#6b3c80;font-size:12.5px}
+.hcx-thinking i{animation:hcx-dot 1.2s infinite ease-in-out}
+.hcx-thinking i:nth-child(2){animation-delay:.15s}.hcx-thinking i:nth-child(3){animation-delay:.3s}
+.hcx .hc-compose .hcx-endlink{background:none;border:0;color:#7d6c8b;text-decoration:underline;cursor:pointer}
+/* end of chat */
+.hcx-end{display:grid;gap:12px;margin:6px 0 16px;padding:16px;border:1px solid #e3d1ef;border-radius:16px;background:#fff;box-shadow:0 8px 24px #34104f12;animation:hcx-in .3s ease both}
+.hcx-end>strong{font-size:14px;color:#25143a}
+.hcx-end-head{display:flex;gap:12px;align-items:center}
+.hcx-end-head>span{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:#4f008c;color:#fff;font-size:20px}
+.hcx-end-head strong{display:block;font-size:15px;color:#25143a}.hcx-end-head small{font-size:12px;color:#6b587a}
+.hcx-end-sum{display:grid;gap:6px;margin:0;padding:10px 12px;border-radius:10px;background:#faf6fc}
+.hcx-end-sum div{display:grid;gap:2px}.hcx-end-sum dt{font-size:10.5px;font-weight:700;color:#7d399f;text-transform:uppercase;letter-spacing:.06em}.hcx-end-sum dd{margin:0;font-size:12.5px;color:#25143a}
+.hcx-end-sum .is-pending dd{color:#b4123a;font-weight:600}
+.hcx-end form{display:grid;gap:6px}
+.hcx-label{font-size:12px;font-weight:700;color:#34104f}
+.hcx-end textarea{min-height:56px;padding:8px 10px;border:1px solid #d9c3e9;border-radius:8px;font:13px/1.4 Arial,sans-serif;resize:vertical}
+.hcx-stars{display:flex;gap:4px}
+.hcx-stars button{width:36px;height:36px;border:1px solid #e1d2ec;border-radius:8px;background:#fff;color:#d5c6e0;font-size:20px;cursor:pointer}
+.hcx-stars button.is-on{color:#ff375e;border-color:#ffb3c2;background:#fff5f7}
+.hcx-thanks{margin:0;color:#0f7a4f;font-weight:700;font-size:13px}
+.hcx-bye{margin:0;color:#6b587a;font-size:12px}
+/* RTL */
+.hcx.is-rtl .hc-bubble{border-radius:14px 14px 3px 14px}
+.hcx.is-rtl .hc-user .hc-bubble{border-radius:14px 14px 14px 3px}
+.hcx.is-rtl,.hcx.is-rtl button,.hcx.is-rtl textarea{font-family:"Noto Kufi Arabic",Tahoma,Arial,sans-serif}
+@keyframes hcx-in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@keyframes hcx-dot{0%,80%,100%{opacity:.25}40%{opacity:1}}
+@media(max-width:600px){.hcx .hc-panel,.hcx .hc-panel.hc-wide{height:100dvh}.hcx-welcome h2{font-size:21px}}
+@media(max-width:350px){.hcx-starters{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.hcx-welcome,.hcx-end{animation:none}.hcx-starters button{transition:none}.hcx-starters button:hover{transform:none}.hcx-thinking i{animation:none}}
+/* filled buttons always carry white text (site-wide button colours must not override them) */
+.hc-root .hcc-btn,.hc-root a.hcc-btn,.hc-root .hcc-btn:hover,.hc-root .hcc-btn:focus-visible,
+.hc-root .akpy-cta,.hc-root .akpy-cta:hover,.hc-root .acc-btn:not(.is-ghost),.hc-root .acc-btn:not(.is-ghost):hover,
+.hc-root .hc-send,.hc-root .hc-launcher{color:#fff!important}
+.hc-root .hcc-btn:disabled{background:#a48fb8;color:#fff!important}
+/* website lead forms (LeadForm.js) */
+.hcl{gap:9px}.hcl-title{font-size:14.5px;color:#25143a}
+.hcl label{display:grid;gap:4px;font-size:12px;font-weight:700;color:#34104f}
+.hcl label i{color:#ff375e;font-style:normal}
+.hcl input,.hcl select{width:100%;min-height:38px;padding:0 10px;border:1px solid #d9c3e9;border-radius:6px;background:#fff;font:400 13px Arial,sans-serif;color:#25143a}
+.hcl input:focus,.hcl select:focus{outline:none;border-color:#8247ae;box-shadow:0 0 0 3px #8247ae1a}
+.hcl label.is-err input,.hcl label.is-err select{border-color:#b4123a}
+.hcl-err{color:#b4123a;font-weight:400;font-size:11.5px}
+.hcl-phone{display:flex;align-items:stretch;border:1px solid #d9c3e9;border-radius:6px;overflow:hidden}.hcl-phone span{display:grid;place-items:center;padding:0 10px;background:#f6effa;color:#4f008c;font-size:12.5px}.hcl-phone input{border:0;border-radius:0}
+.hcl-done{justify-items:start;gap:6px}.hcl-done p{margin:0;font-size:12.5px;color:#4b3a5a}.hcl-ref b{color:#4f008c}
+.hcl-tick{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:#0f7a4f;color:#fff;font-size:18px}
+.hcl-intro{margin:0;font-size:13px;line-height:1.55;color:#34104f;font-weight:600}
+.hcl textarea{width:100%;min-height:70px;padding:8px 10px;border:1px solid #d9c3e9;border-radius:6px;font:400 13px/1.45 Arial,sans-serif;color:#25143a;resize:vertical}
+.hcx-call{justify-self:start;color:#4f008c;font-size:12.5px;font-weight:700;text-decoration:underline}
+/* human agent / system notices in the chat (CRM handover) */
+.hcx .hc-message.is-agent .hc-bubble{border-color:#4f008c;background:#f6effa}
+.hcx .hc-message.is-system .hc-bubble{background:transparent;border:1px dashed #cdb6de;color:#6b587a;font-size:12px}
+/* conversational answers: no cards, no tables; everything reads as the consultant talking */
+.hcx .hcc-card{border:0;background:transparent;box-shadow:none;padding:0}
+.hcx .hcx-say{display:grid;gap:6px;margin:8px 0 0;padding:0;font-size:13.5px;line-height:1.6;color:#25143a}
+.hcx .hcx-say p{margin:0}
+.hcx ol.hcx-say-steps{list-style:decimal;padding-inline-start:20px}
+.hcx .hcx-inline{display:inline;padding:0;border:0;background:none;color:#4f008c;font:inherit;font-weight:700;text-decoration:underline;cursor:pointer}
+/* one button style for every action button in the AK-home3 chat: same font, same coral background, white text */
+.hc-root :is(.hcc-btn,.hcc-ghost,.ak-primary,.akpy-cta,.acc-btn,.acc-btn.is-ghost,.hc-error button,.hc-demo-verify button,.hcx-back button,.hcx-row button,.hc-options button,.hc-expired button,.hc-compose>button,form button[type=submit]:not(.hc-send),form button:not([type]):not(.hc-send),.hcx-end button:not(.hcx-stars button)),
+.hc-root a.hcc-btn,.hc-root a.hcc-ghost{display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:0 16px;border:0!important;border-radius:5px;background:#ff375e!important;color:#fff!important;font:700 13px/1.2 Arial,sans-serif!important;text-decoration:none;cursor:pointer;box-shadow:none}
+.hc-root :is(.hcc-btn,.hcc-ghost,.ak-primary,.akpy-cta,.acc-btn,form button[type=submit]):hover:not(:disabled){background:#e62a50!important;color:#fff!important}
+.hc-root :is(.hcc-btn,.hcc-ghost,.ak-primary,.akpy-cta,.acc-btn,form button[type=submit]):disabled{background:#a48fb8!important;color:#fff!important;cursor:not-allowed}
+.is-rtl :is(.hcc-btn,.hcc-ghost,.ak-primary){font-family:"Noto Kufi Arabic",Tahoma,Arial,sans-serif!important}
+.hc-root .hcx-human{width:auto!important;padding:0 12px!important;border-radius:99px!important;background:#ff375e!important;color:#fff!important;font:700 12px/1 Arial,sans-serif!important;white-space:nowrap;height:32px}
+.hc-root .hcx-reset{font-size:18px!important;color:#fff!important}

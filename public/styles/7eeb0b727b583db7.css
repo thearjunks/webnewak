@@ -1,0 +1,28 @@
+.StcHeaderMobile-module-scss-module__VyjtXq__root { z-index: 13; background-color: rgb(255, 255, 255); flex-direction: column; width: 100%; display: flex; position: fixed; top: 0px; left: 0px; }
+.HeaderMobileTopBar-module-scss-module__UL20Oa__root { background-color: rgb(255, 255, 255); border-bottom: 1px solid rgba(142, 154, 160, 0.5); justify-content: space-between; align-items: center; gap: 10px; height: 71px; padding: 15px; display: flex; }
+.HeaderMobileTopBar-module-scss-module__UL20Oa__stcIcon { width: 38px !important; height: 38px !important; }
+.HeaderMobileTopBar-module-scss-module__UL20Oa__menuHeaderContainer { flex-direction: column; flex: 1 1 0%; display: flex; }
+.HeaderMobileTopBar-module-scss-module__UL20Oa__downloadMobileAppTitle { color: rgb(29, 37, 45); letter-spacing: 0.5px; font-size: 14px; font-weight: 500; line-height: 19px; }
+html[dir="rtl"] .HeaderMobileTopBar-module-scss-module__UL20Oa__downloadMobileAppTitle { letter-spacing: 0px; }
+.HeaderMobileTopBar-module-scss-module__UL20Oa__downloadMobileAppSubTitle { color: rgb(29, 37, 45); letter-spacing: 0.5px; font-size: 10px; font-weight: 400; line-height: 19px; }
+html[dir="rtl"] .HeaderMobileTopBar-module-scss-module__UL20Oa__downloadMobileAppSubTitle { letter-spacing: 0px; }
+.HeaderMobileTopBar-module-scss-module__UL20Oa__buttonContainer { justify-content: center; align-items: center; gap: 20px; display: flex; }
+.HeaderMobileTopBar-module-scss-module__UL20Oa__downloadBtnCross { width: 15px !important; height: 15px !important; }
+.HeaderMobileTopBar-module-scss-module__UL20Oa__downloadBtnCross path { stroke: rgb(142, 154, 160); }
+.HeaderMobileTopBar-module-scss-module__UL20Oa__downloadBtnStyle { border-radius: 2px !important; height: 26px !important; padding: 5px 14px !important; font-size: 12px !important; font-weight: 500 !important; }
+.HeaderMobileNavBar-module-scss-module__SHX8yW__root { background-color: rgb(255, 255, 255); border-bottom: 1px solid rgba(142, 154, 160, 0.5); justify-content: space-between; align-items: center; height: 59px; padding-left: 20px; display: flex; }
+html[dir="rtl"] .HeaderMobileNavBar-module-scss-module__SHX8yW__root { padding-left: 0px; }
+.HeaderMobileNavBar-module-scss-module__SHX8yW__root { padding-right: 0px; }
+html[dir="rtl"] .HeaderMobileNavBar-module-scss-module__SHX8yW__root { padding-right: 20px; }
+.HeaderMobileNavBar-module-scss-module__SHX8yW__logoIcon { width: 60px !important; height: auto !important; }
+.HeaderMobileNavBar-module-scss-module__SHX8yW__left { justify-content: center; align-items: center; gap: 20px; display: flex; }
+.HeaderMobileNavBar-module-scss-module__SHX8yW__right { justify-content: center; align-items: center; display: flex; }
+.HeaderMobileNavBar-module-scss-module__SHX8yW__CTAWrapper { border-left: unset; justify-content: center; align-items: center; width: 60px; height: 60px; display: flex; }
+html[dir="rtl"] .HeaderMobileNavBar-module-scss-module__SHX8yW__CTAWrapper { border-left: 1px solid rgba(142, 154, 160, 0.5); }
+.HeaderMobileNavBar-module-scss-module__SHX8yW__CTAWrapper { border-right: 1px solid rgba(142, 154, 160, 0.5); }
+html[dir="rtl"] .HeaderMobileNavBar-module-scss-module__SHX8yW__CTAWrapper { border-right: unset; }
+.HeaderMobileNavBar-module-scss-module__SHX8yW__searchIconWrapper { border-left: 1px solid rgba(142, 154, 160, 0.5); border-right: 1px solid rgba(142, 154, 160, 0.5); justify-content: center; align-items: center; width: 60px; height: 60px; display: flex; }
+.HeaderMobileNavBar-module-scss-module__SHX8yW__profileIcon { color: rgb(255, 55, 94); }
+.HeaderMobileNavBar-module-scss-module__SHX8yW__searchDrawer { z-index: 9999; background-color: rgb(255, 255, 255); width: 100%; height: 100%; padding: 20px; display: block; position: fixed; top: 61px; left: 0px; overflow: hidden auto; }
+.HeaderMobileNavBar-module-scss-module__SHX8yW__topBarPresent { top: 132px; }
+.HeaderMobileNavBar-module-scss-module__SHX8yW__cartIcon, .HeaderMobileNavBar-module-scss-module__SHX8yW__searchLogo { width: 24px !important; height: 24px !important; }

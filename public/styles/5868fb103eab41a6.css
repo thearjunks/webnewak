@@ -1,0 +1,3 @@
+.StcCwsMainNavigationSearch-styles__root___2-_PO { position: relative; display: flex; justify-content: flex-end; align-items: center; }
+.StcCwsMainNavigationSearch-styles__suggestions___33kvq { position: absolute; left: 0px; top: 100%; margin-top: 0px; z-index: 10; opacity: 0; transform: translateY(-5%); pointer-events: none; max-width: 757px; }
+.StcCwsMainNavigationSearch-styles__suggestions___33kvq.StcCwsMainNavigationSearch-styles__open___q1IIA { transition: opacity 0.35s ease-in-out, transform 0.35s ease-in-out; opacity: 1; transform: translateY(0%); pointer-events: auto; }

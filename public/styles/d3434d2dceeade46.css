@@ -1,0 +1,13 @@
+.StcVoucherCard-module-scss-module__Sf0R8G__tabCardWrapper { cursor: pointer; background: rgb(255, 255, 255); border: 1px solid rgb(221, 224, 226); border-radius: 15px; flex-direction: column; justify-content: space-around; align-items: center; width: 200px; padding: 20px; display: flex; }
+.StcVoucherCard-module-scss-module__Sf0R8G__voucher { border-radius: 20px; width: 153.33px; height: 242px; }
+.StcVoucherCard-module-scss-module__Sf0R8G__roundIconWrapper { width: max-content; }
+@media only screen and (max-width: 768px) {
+  .StcVoucherCard-module-scss-module__Sf0R8G__roundIconWrapper { gap: 10px; margin: 15px auto; }
+}
+.StcVoucherCard-module-scss-module__Sf0R8G__roundIcon { letter-spacing: 0.5px; color: rgb(0, 0, 0); border: 1px solid rgb(211, 211, 211); border-radius: 50px; align-content: center; height: 34px; padding: 6px 15px; font-size: 16px; font-weight: 400; line-height: 22px; }
+@media only screen and (max-width: 768px) {
+  .StcVoucherCard-module-scss-module__Sf0R8G__roundIcon { padding: 4px 10px; font-size: 14px; }
+}
+.StcVoucherCard-module-scss-module__Sf0R8G__active { background: rgb(79, 0, 140); color: rgb(255, 255, 255) !important; }
+.StcVoucherCard-module-scss-module__Sf0R8G__title { color: rgb(29, 37, 45); justify-content: center; padding-bottom: 10px; font-size: 14px; font-weight: 400; line-height: 22px; display: flex; }
+.StcVoucherCard-module-scss-module__Sf0R8G__tabCardWrapper { width: 200px; height: 330px; }

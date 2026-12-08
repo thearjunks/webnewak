@@ -1,0 +1,15 @@
+@media (max-width: 480px) {
+  .banner picture img { height: 50vh !important; }
+}
+.banner-wrapper { width: 100%; max-width: 1350px; margin: 0px auto; box-sizing: border-box; }
+.banner { position: relative; overflow: hidden; }
+.banner picture img { width: 100%; height: auto; display: block; }
+.banner-content { position: absolute; top: 50%; left: 50px; transform: translateY(-50%); max-width: 500px; }
+.banner-content h1 { font-size: 2rem; font-weight: 700; margin: 0px 0px 15px; color: rgb(0, 0, 0); }
+.banner-content p { font-size: 1.2rem; margin: 0px 0px 20px; color: rgb(0, 0, 0); }
+.banner-content .btn { display: inline-block; background: rgb(255, 55, 94); color: rgb(255, 255, 255); padding: 10px 20px; text-decoration: none; border-radius: 6px; font-weight: 700; transition: 0.3s; }
+.banner-content .btn:hover { background: rgb(230, 45, 82); }
+@media (max-width: 768px) {
+  .banner-content { position: static; transform: none; background: rgb(255, 255, 255); font-size: 19px; padding: 20px; text-align: left; border-radius: 6px; }
+  .banner { width: 100%; border: 1px solid rgb(243, 243, 241); border-radius: 10px; }
+}

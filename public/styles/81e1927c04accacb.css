@@ -1,0 +1,24 @@
+.StcBranches_row { display: flex; justify-content: left; }
+.StcBranches_column a { text-decoration: none; }
+.StcBranches_card { display: flex; flex-direction: column; justify-content: space-between; background: rgb(255, 255, 255); border-radius: 5px; height: 125px; width: 180px; padding: 18px 15px; cursor: pointer; box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 15px 2px; }
+.StcBranches_card span { color: rgb(79, 0, 140); }
+.StcBranches_column a { text-decoration: none; }
+.StcBranches_card_textContainer { text-align: center; color: rgb(29, 37, 45); }
+.StcBranches_card_imgContainer { text-align: center; display: flex; justify-content: center; }
+.StcBranches_card_imgContainer img { max-width: 10rem; width: 5rem; }
+.StcBranches_card_textContainer h3 { margin-bottom: 1rem; }
+@media screen and (max-width: 768px) {
+  .StcBranches_heading p { font-size: 38px !important; font-weight: 400; }
+}
+.StcBranches_column { float: left; width: 225px; margin-top: 30px; }
+.StcBranches_row::after { content: ""; display: table; clear: both; }
+.cardContent { margin-top: 2rem; }
+.bulleted-list { padding-left: 10px; }
+.bulleted-list li, .cardContent p { font-size: 16px; }
+@media screen and (max-width: 768px) {
+  .StcBranches_column { width: 100%; display: block; margin-bottom: 20px; }
+  .StcBranches_row { display: block; }
+}
+@media screen and (max-width: 600px) {
+  .StcBranches_column { width: 90%; display: block; margin-bottom: 20px; }
+}

@@ -1,0 +1,38 @@
+.StcCwsTitle-styles__titleContainer__3KV-j { text-align: center; }
+.stcProtect_row { display: flex; justify-content: center; }
+.stcProtect_column a { text-decoration: none; }
+.stcProtect_card_textContainer p { color: rgb(255, 255, 255); }
+.stcProtect_card_textContainer { text-align: center; color: rgb(255, 255, 255); }
+.stcProtect_card_imgContainer, .stcProtect_card_imgContainer::before { content: ""; text-align: center; display: inline-block; height: 115%; vertical-align: middle; }
+.stcProtect_card_imgContainer img { max-height: 30px; max-width: 160px; }
+.stcProtect_card_textContainer h3 { margin-bottom: 1rem; }
+.greytext, .insuranceCard__desc { font-size: 12px; color: rgb(142, 154, 160); }
+.insuranceCard__maindesc { font-size: 16px; }
+@media screen and (max-width: 768px) {
+  .stcProtect_heading p { font-size: 38px !important; font-weight: 400; }
+}
+.stcProtect_column { width: 100%; padding: 0px 10px; }
+.stcProtect_row::after { content: ""; display: table; clear: both; }
+.stcProtect_card { text-align: center; border-radius: 50%; background-color: rgb(231, 199, 255); transition: 0.3s ease-in-out; cursor: pointer; width: 80px; height: 80px; }
+.stcProtect { margin-top: 10px; }
+.insuranceCard { border: 2px solid rgb(79, 0, 140); border-radius: 10px; height: 825px; }
+.insuranceCard__imageWrapper { margin-bottom: 10px; padding-right: 15px; padding-top: 30px; }
+.insuranceCard__link { color: rgb(255, 55, 94); }
+.insuranceCard__link svg { position: relative; top: 7px; transform: rotate(180deg) !important; }
+.insuranceCard__textWrapper { padding-right: 15px; min-height: 480px; }
+@media screen and (max-width: 768px) {
+  .stcProtect_column { margin-top: 30px; width: 100%; display: block; }
+  .stcProtect_row { display: block; }
+}
+@media screen and (max-width: 600px) {
+  .stcProtect_column { margin-top: 30px; width: 100%; display: block; }
+}
+.bulleted-list { list-style-type: none !important; padding-right: 0px; }
+.bulleted-list li { margin-bottom: 5px; line-height: 25px; font-size: 16px; }
+.bulleted-list li::before { content: ""; position: relative; background-image: url("/media/cws/sites/stckw/1602653026147/arrow.svg"); background-repeat: no-repeat; width: 12px; height: 15px; top: 2px; display: inline-block; margin-right: 5px; z-index: 10; background-position: center center; transform: rotate(180deg) !important; }
+.insuranceCardCoverage { background: rgb(79, 0, 140); padding-top: 10px; padding-bottom: 10px; text-align: center; }
+.insuranceCardCoverage p { color: rgb(255, 255, 255); font-size: 16px; font-weight: 600; }
+.tableRowContent { display: flex; justify-content: space-between; border-bottom: 1px solid rgb(243, 243, 241); padding-right: 15px; padding-top: 7px; padding-bottom: 7px; }
+.tableRowContent span { font-size: 16px; }
+.coralText { color: rgb(255, 55, 94); }
+.tableRowContent:nth-child(3) { border-bottom: 0px; }

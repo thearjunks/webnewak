@@ -1,0 +1,22 @@
+.line-separator { height: 1px; border-bottom: 1px solid rgb(243, 243, 241); }
+.IRIntro_Img { border-radius: 25px; }
+.IRIntro_row { display: flex; justify-content: center; }
+.IRIntro_column a { text-decoration: none; }
+.IRIntro_card_textContainer p { color: rgb(255, 255, 255); }
+.IRIntro_card_textContainer h3 { margin-bottom: 1rem; }
+@media screen and (max-width: 768px) {
+  .IRIntro_heading p { font-size: 38px !important; font-weight: 400; }
+}
+.IRIntro_column { width: 100%; padding: 0px 10px; }
+.IRIntro_row::after { content: ""; display: table; clear: both; }
+.IRIntro { margin-top: 10px; }
+.customCTA { padding-left: 30px; padding-right: 30px; font-weight: 500; font-size: 17px; letter-spacing: 0.5px; line-height: normal; border-radius: 2px; width: 15rem; background-color: rgb(255, 55, 94); color: rgb(255, 255, 255); height: 55px; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; cursor: pointer; }
+@media screen and (max-width: 768px) {
+  .IRIntro_column { margin-top: 30px; width: 100%; display: block; }
+  .IRIntro_row { display: block; }
+}
+.customCTAContainer { margin-top: 1rem; }
+@media screen and (max-width: 600px) {
+  .IRIntro_column { margin-top: 30px; width: 100%; display: block; }
+  .IRIntro_Img { width: 100%; }
+}

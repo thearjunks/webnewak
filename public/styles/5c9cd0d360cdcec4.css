@@ -1,0 +1,9 @@
+label.StcPlanCard_overViewText__jvxSO { direction: rtl; }
+.StcContentCarousel_mainHeading__xFKo6 { color: rgb(29, 37, 45); font-weight: 500; margin-bottom: 15px; font-size: 38px !important; line-height: 48px !important; }
+.StcPlanList_mainHeading__jaZ1v { color: rgb(29, 37, 45); font-weight: 500; margin-bottom: 15px; font-size: 38px !important; line-height: 48px !important; }
+@media only screen and (max-width: 600px) {
+  .StcContentCarousel_mainHeading__xFKo6 { font-weight: 700; margin-bottom: 35px; font-size: 24px !important; line-height: 32px !important; }
+}
+@media only screen and (max-width: 600px) {
+  .StcPlanList_mainHeading__jaZ1v { font-weight: 700; margin-bottom: 35px; font-size: 24px !important; line-height: 32px !important; }
+}

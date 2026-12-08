@@ -1,0 +1,5 @@
+{"id":"ce262bf4-80b6-4bf3-98d1-83b4b935dd3c","type":"realtime_session_failed","at":"2026-11-05T06:48:59.435Z","detail":{"status":503}}
+{"id":"512b9afd-e9c7-43b0-a546-20d1f7526019","type":"eligibility_check_failed","at":"2026-11-05T06:54:01.954Z","detail":{"status":401}}
+{"id":"8c833c27-5fb3-47f1-938c-c10d906ce29b","type":"support_ticket_created","at":"2026-11-09T12:31:09.946Z","detail":{"ticketId":"AK-[number]","handoff":"local"}}
+{"id":"e13d9a37-41b5-4bfc-be7d-d6421a311fe4","type":"support_ticket_created","at":"2026-11-18T13:25:31.653Z","detail":{"ticketId":"AK-[number]","handoff":"local"}}
+{"id":"f3679ec9-225f-4430-b690-1597f8f156c8","type":"support_ticket_created","at":"2026-11-28T10:13:40.717Z","detail":{"ticketId":"AK-[number]","handoff":"local"}}

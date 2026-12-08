@@ -1,0 +1,15 @@
+.gifWrapper { display: flex; flex-wrap: wrap; justify-content: center; }
+.gifCard { overflow: hidden; box-shadow: 0 2px 20px var(--clr-gray-dark); background: rgb(243, 243, 241); border-radius: 0.5rem; position: relative; width: 350px; margin: 1rem; transition: 250ms ease-in-out; cursor: pointer; }
+.gifCard:hover { transform: scale(1.06); box-shadow: 0 2px 40px var(--clr-gray-light); }
+.banner-img { position: absolute; object-fit: cover; height: 14rem; width: 100%; }
+.gifCard-body { margin: 15rem 1rem 1rem; }
+.blog-title { margin: 0px 0px 0.5rem; }
+.blog-Subtitle { font-size: 16px; font-weight: 400; color: rgb(255, 55, 94); }
+.blog-description { font-size: 16px; }
+.RamadanCard__btn { margin-top: 10px; display: block; width: 100%; padding: 1rem; font-size: 18px; text-align: center; color: rgb(255, 255, 255); background-color: rgb(255, 55, 94); border-width: medium; border-style: none; border-color: currentcolor; border-image: none; border-radius: 0.4rem; transition: 0.2s; cursor: pointer; }
+.RamadanCard__btn span { margin-left: 1rem; transition: 0.2s; }
+.RamadanCard__btn:active, .RamadanCard__btn:hover { background-color: rgb(221, 52, 87); }
+.RamadanCard__btn:active span, .RamadanCard__btn:hover span { margin-left: 1.5rem; }
+.bulleted-list { padding-left: 0px; min-height: 210px; list-style-type: none !important; }
+.bulleted-list li { margin-bottom: 5px; line-height: 30px; font-size: 16px; }
+.bulleted-list li::before { content: ""; position: relative; background-image: url("/media/cws/sites/stckw/1602653026147/arrow.svg"); background-repeat: no-repeat; width: 12px; height: 15px; top: 2px; display: inline-block; margin-right: 5px; z-index: 10; background-position: center center; }

@@ -1,0 +1,18 @@
+.StcRadioGroup-module-scss-module__MgyE5G__vertical { flex-direction: column; }
+.StcRadioGroup-module-scss-module__MgyE5G__vertical .StcRadioGroup-module-scss-module__MgyE5G__radio { margin-bottom: 20px; }
+.StcRadioGroup-module-scss-module__MgyE5G__vertical .StcRadioGroup-module-scss-module__MgyE5G__radio:last-child { margin-bottom: 0px; }
+.StcRadioGroup-module-scss-module__MgyE5G__horizontal { flex-direction: row; }
+@media (max-width: 767px) {
+  .StcRadioGroup-module-scss-module__MgyE5G__horizontal { flex-direction: column; }
+}
+.StcRadioGroup-module-scss-module__MgyE5G__horizontal .StcRadioGroup-module-scss-module__MgyE5G__radio { margin: 0px 0px 22px; }
+html[dir="rtl"] .StcRadioGroup-module-scss-module__MgyE5G__horizontal .StcRadioGroup-module-scss-module__MgyE5G__radio { margin: 0px 0px 0px 22px; }
+.StcRadioGroup-module-scss-module__MgyE5G__horizontal .StcRadioGroup-module-scss-module__MgyE5G__radio:last-child, html[dir="rtl"] .StcRadioGroup-module-scss-module__MgyE5G__horizontal .StcRadioGroup-module-scss-module__MgyE5G__radio:last-child { margin: 0px; }
+.StcRadioGroup-module-scss-module__MgyE5G__radioCards { flex-flow: column wrap; }
+.StcRadioGroup-module-scss-module__MgyE5G__radioCards .StcRadioGroup-module-scss-module__MgyE5G__radio, html[dir="rtl"] .StcRadioGroup-module-scss-module__MgyE5G__radioCards .StcRadioGroup-module-scss-module__MgyE5G__radio { margin: 0px 0px 20px; }
+@media only screen and (min-width: 768px) {
+  .StcRadioGroup-module-scss-module__MgyE5G__radioCards { flex-direction: row; }
+  .StcRadioGroup-module-scss-module__MgyE5G__radioCards .StcRadioGroup-module-scss-module__MgyE5G__radio:nth-child(2n+1) { margin: 0px 15px 30px 0px; }
+  html[dir="rtl"] .StcRadioGroup-module-scss-module__MgyE5G__radioCards .StcRadioGroup-module-scss-module__MgyE5G__radio:nth-child(2n+1), .StcRadioGroup-module-scss-module__MgyE5G__radioCards .StcRadioGroup-module-scss-module__MgyE5G__radio:nth-child(2n) { margin: 0px 0px 30px 15px; }
+  html[dir="rtl"] .StcRadioGroup-module-scss-module__MgyE5G__radioCards .StcRadioGroup-module-scss-module__MgyE5G__radio:nth-child(2n) { margin: 0px 15px 30px 0px; }
+}

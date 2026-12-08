@@ -1,0 +1,6 @@
+.stcProtectLocation { display: flex; background: rgb(79, 0, 140); padding: 2rem; border-radius: 10px; }
+.stcProtectLocationText { padding-right: 30px; }
+.stcProtectLocationText h4, .stcProtectLocationText p { color: rgb(255, 255, 255); }
+.stcProtectLocationIcon { padding-top: 1rem; }
+.coralText { color: rgb(255, 55, 94); text-decoration: underline; }
+.plr { padding-left: 5px; padding-right: 5px; }

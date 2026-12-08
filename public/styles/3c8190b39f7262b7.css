@@ -1,0 +1,39 @@
+.StcLoaderOverlay-styles__shop-container___2S6aV { margin: 0px auto; padding: 0px 20px; }
+@media (min-width: 768px) {
+  .StcLoaderOverlay-styles__shop-container___2S6aV { max-width: 585px; }
+}
+@media (min-width: 992px) {
+  .StcLoaderOverlay-styles__shop-container___2S6aV { max-width: 800px; }
+}
+@media (min-width: 1200px) {
+  .StcLoaderOverlay-styles__shop-container___2S6aV { max-width: 870px; }
+}
+.StcLoaderOverlay-styles__columnLayoutWrapper___2Yw0E { justify-content: center; display: flex; gap: 40px; }
+@media (max-width: 767px) {
+  .StcLoaderOverlay-styles__columnLayoutWrapper___2Yw0E { display: inherit; }
+}
+.StcLoaderOverlay-styles__columnSectionWrapper___1TxYm { display: flex; padding: 0px 30px; }
+@media (max-width: 767px) {
+  .StcLoaderOverlay-styles__columnSectionWrapper___1TxYm { display: block; }
+}
+.StcLoaderOverlay-styles__columnLeftSectionWidth___3EwI2 { flex: 1 1 0%; }
+@media (max-width: 767px) {
+  .StcLoaderOverlay-styles__columnLeftSectionWidth___3EwI2 { display: block; }
+}
+.StcLoaderOverlay-styles__columnRightSectionWidth___2Lg4r { flex: 0 0 400px; }
+@media (max-width: 767px) {
+  .StcLoaderOverlay-styles__columnRightSectionWidth___2Lg4r { display: block; }
+}
+.StcLoaderOverlay-styles__columnLayoutLeftContainer___xhHGE { width: 50%; display: inline-block; vertical-align: top; position: sticky; top: 10%; margin: 30px 0px; }
+@media (max-width: 767px) {
+  .StcLoaderOverlay-styles__columnLayoutLeftContainer___xhHGE { width: auto; display: unset; vertical-align: unset; position: unset; top: unset; }
+}
+.StcLoaderOverlay-styles__columnLayoutRightContainer___1tOmY { display: inline-block; margin: 30px 0px; }
+@media (max-width: 767px) {
+  .StcLoaderOverlay-styles__columnLayoutRightContainer___1tOmY { display: unset; width: auto; }
+}
+.StcLoaderOverlay-styles__root___3NNUx { position: absolute; inset: 0px; background-color: rgba(29, 37, 45, 0.6); display: flex; align-items: center; justify-content: center; }
+.StcLoaderOverlay-styles__enter___1gATA { opacity: 0.01; }
+.StcLoaderOverlay-styles__enterActive___3gD7B { opacity: 1; transition: opacity 300ms; }
+.StcLoaderOverlay-styles__exit___2yOwe { opacity: 1; }
+.StcLoaderOverlay-styles__exitActive___28zHi { opacity: 0; transition: opacity 300ms; }

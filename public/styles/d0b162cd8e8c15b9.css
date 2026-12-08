@@ -1,0 +1,24 @@
+.customCTABHILASH { padding-left: 30px; padding-right: 30px; font-weight: 500; font-size: 17px; letter-spacing: 0.5px; line-height: normal; border-radius: 2px; background-color: rgb(255, 55, 94); color: rgb(255, 255, 255); height: 55px; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; cursor: pointer; text-align: center; text-decoration: none; display: inline-block; margin-top: 15px; width: 100% !important; align-content: center !important; }
+.device-cards-container { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; padding-top: 2rem; padding-bottom: 2rem; }
+.device-card { position: relative; flex: 1 1 calc(20% - 1rem); background: rgb(255, 255, 255); border: 1px solid rgb(221, 224, 226); border-radius: 15px; box-sizing: border-box; }
+.device-card:hover { box-shadow: rgba(0, 0, 0, 0.24) 1px 2px 4px; }
+.badge { background-color: rgb(79, 0, 140); border-radius: 5px; font-size: 12px; font-weight: 500; height: 44px; letter-spacing: 0.5px; line-height: 19px; padding: 5px; position: absolute; top: -22px; z-index: -1; color: rgb(255, 255, 255); }
+.device-card .badge.stc-deals { background: rgb(79, 0, 140); }
+.device-card .device-image-container { position: relative; text-align: center; background: rgb(255, 255, 255); border-radius: 15px; }
+.device-card img { max-width: 100%; display: block; }
+.device-card .content { padding: 0.75rem; }
+.device-card .brand { font-size: 0.85rem; color: rgb(142, 154, 160); }
+.device-card .name { font-weight: 500; margin: 0.25rem 0px; color: rgb(29, 37, 45); }
+.device-card .price { font-size: 0.9rem; color: rgb(29, 37, 45); }
+.device-card-more { background-color: rgb(79, 0, 140); border-radius: 15px; color: rgb(255, 255, 255); padding: 20px; display: flex; flex-direction: column; justify-content: center; text-align: left; max-width: 300px; }
+.device-card-more small { font-size: 0.9rem; color: rgb(208, 208, 208); margin-bottom: 10px; }
+.device-card-more h2 { font-size: 1.5rem; font-weight: 700; margin: 10px 0px; }
+.device-card-more p { font-size: 1rem; color: rgb(224, 224, 224); margin: 10px 0px 20px; }
+.device-card-more button { background-color: rgb(255, 62, 77); color: rgb(255, 255, 255); border-width: medium; border-style: none; border-color: currentcolor; border-image: none; padding: 10px 20px; border-radius: 8px; font-size: 0.8rem; cursor: pointer; transition: background-color 0.3s; margin-top: 10px; }
+.device-card-more button:hover { background-color: rgb(224, 51, 63); }
+@media (max-width: 1024px) {
+  .device-card { flex: 1 1 calc(50% - 1rem); }
+}
+@media (max-width: 768px) {
+  .device-card { flex: 1 1 100%; }
+}

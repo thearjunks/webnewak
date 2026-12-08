@@ -1,0 +1,19 @@
+.ycards-wrapper { box-sizing: content-box; display: flex; height: 100%; position: relative; transition-property: transform; width: 100%; z-index: 1; }
+.ycard-slide { width: auto; max-width: 100%; }
+.card-slideItem { height: auto; margin: 15px 0px !important; }
+.ycard { display: flex; flex-direction: column; justify-content: space-between; background: rgb(255, 255, 255); border-radius: 8px; height: 280px; width: 380px; padding: 30px 25px; border: 2px solid rgb(221, 224, 226); }
+.ycard-1 { background: rgb(255, 255, 255); }
+.ycard__imageWrapper { width: 100%; text-align: center; }
+.ycard__textWrapper { text-align: center; }
+.ycard__textWrapper .ycard__title { color: rgb(29, 37, 45); }
+.ycard__textWrapper .ycard__desc { color: rgb(142, 154, 160); padding-top: 10px; padding-bottom: 10px; }
+.ycard__textWrapper .ycard__link { color: rgb(255, 55, 94); padding-top: 5px; }
+.ycard__label { font-weight: 500; color: rgb(255, 255, 255); text-align: center; }
+.ycard__img { width: 24px; }
+.contactUsSection .grid { padding-left: 0px; }
+@media only screen and (max-width: 600px) {
+  .ycard { width: 100%; }
+}
+.ycard__link svg { position: relative; top: 7px; }
+.contactUsSection .grid { padding-right: 0px !important; margin-top: 3rem; }
+.contactUsSection { margin-top: 3rem; }

@@ -1,0 +1,90 @@
+.StcSearchBar-styles__shop-container___36lHg { margin: 0px auto; padding: 0px 20px; }
+@media (min-width: 768px) {
+  .StcSearchBar-styles__shop-container___36lHg { max-width: 585px; }
+}
+@media (min-width: 992px) {
+  .StcSearchBar-styles__shop-container___36lHg { max-width: 800px; }
+}
+@media (min-width: 1200px) {
+  .StcSearchBar-styles__shop-container___36lHg { max-width: 870px; }
+}
+.StcSearchBar-styles__columnLayoutWrapper___2OfzF { justify-content: center; display: flex; gap: 40px; }
+@media (max-width: 767px) {
+  .StcSearchBar-styles__columnLayoutWrapper___2OfzF { display: inherit; }
+}
+.StcSearchBar-styles__columnSectionWrapper___23VvV { display: flex; padding: 0px 30px; }
+@media (max-width: 767px) {
+  .StcSearchBar-styles__columnSectionWrapper___23VvV { display: block; }
+}
+.StcSearchBar-styles__columnLeftSectionWidth___vQyZT { flex: 1 1 0%; }
+@media (max-width: 767px) {
+  .StcSearchBar-styles__columnLeftSectionWidth___vQyZT { display: block; }
+}
+.StcSearchBar-styles__columnRightSectionWidth___zdMnS { flex: 0 0 400px; }
+@media (max-width: 767px) {
+  .StcSearchBar-styles__columnRightSectionWidth___zdMnS { display: block; }
+}
+.StcSearchBar-styles__columnLayoutLeftContainer___UIa-S { width: 50%; display: inline-block; vertical-align: top; position: sticky; top: 10%; margin: 30px 0px; }
+@media (max-width: 767px) {
+  .StcSearchBar-styles__columnLayoutLeftContainer___UIa-S { width: auto; display: unset; vertical-align: unset; position: unset; top: unset; }
+}
+.StcSearchBar-styles__columnLayoutRightContainer___3uKB6 { display: inline-block; margin: 30px 0px; }
+@media (max-width: 767px) {
+  .StcSearchBar-styles__columnLayoutRightContainer___3uKB6 { display: unset; width: auto; }
+}
+.StcSearchBar-styles__root___3ttsU { width: 100%; display: flex; align-items: center; position: relative; overflow: hidden; will-change: width; padding: 0px 15px; }
+@media (max-width: 767px) {
+  .StcSearchBar-styles__root___3ttsU { padding: 0px; }
+}
+.StcSearchBar-styles__wrap___2nFua { position: relative; width: 100%; }
+.StcSearchBar-styles__inputWrap___fAzhM { margin-left: 36px; margin-right: 0px; display: flex; align-items: center; }
+html[dir="rtl"] .StcSearchBar-styles__inputWrap___fAzhM { margin-left: 0px; }
+html[dir="rtl"] .StcSearchBar-styles__inputWrap___fAzhM { margin-right: 36px; }
+.StcSearchBar-styles__input___1sY6E { width: 100%; height: 55px; padding: 14px 39px 15px; margin-right: 36px; margin-left: 0px; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; outline: none; color: rgb(255, 255, 255); background: rgba(0, 0, 0, 0); font-family: stcforward, roboto, arial, sans-serif; font-size: 17px; }
+html[dir="rtl"] .StcSearchBar-styles__input___1sY6E { margin-right: 0px; }
+html[dir="rtl"] .StcSearchBar-styles__input___1sY6E { margin-left: 36px; }
+.StcSearchBar-styles__input___1sY6E::placeholder { color: rgb(221, 224, 226); font-family: stcforward, roboto, arial, sans-serif; font-size: 17px; }
+.StcSearchBar-styles__btn___1SB0v { top: 50%; transform: translateY(-50%); z-index: 1; position: absolute !important; }
+.StcSearchBar-styles__searchBtn___6ImWq { left: 0px; right: unset; }
+html[dir="rtl"] .StcSearchBar-styles__searchBtn___6ImWq { left: unset; }
+html[dir="rtl"] .StcSearchBar-styles__searchBtn___6ImWq { right: 0px; }
+.StcSearchBar-styles__clearBtn___2aDCe { right: 0px; left: unset; }
+html[dir="rtl"] .StcSearchBar-styles__clearBtn___2aDCe { right: unset; }
+html[dir="rtl"] .StcSearchBar-styles__clearBtn___2aDCe { left: 0px; }
+.StcSearchBar-styles__primary___3ZQfl .StcSearchBar-styles__btn___1SB0v, .StcSearchBar-styles__tertiary___kWsiq .StcSearchBar-styles__btn___1SB0v { color: rgb(255, 255, 255); }
+.StcSearchBar-styles__primary___3ZQfl .StcSearchBar-styles__input___1sY6E, .StcSearchBar-styles__tertiary___kWsiq .StcSearchBar-styles__input___1sY6E { font-size: 14px; line-height: 22px; letter-spacing: 0.5px; font-weight: 400; }
+html[dir="rtl"] .StcSearchBar-styles__primary___3ZQfl .StcSearchBar-styles__input___1sY6E, html[dir="rtl"] .StcSearchBar-styles__tertiary___kWsiq .StcSearchBar-styles__input___1sY6E { letter-spacing: 0px; }
+@media (min-width: 768px) {
+  .StcSearchBar-styles__primary___3ZQfl .StcSearchBar-styles__input___1sY6E, .StcSearchBar-styles__tertiary___kWsiq .StcSearchBar-styles__input___1sY6E { font-weight: 400; font-size: 19px; line-height: 30px; letter-spacing: 0.5px; }
+  html[dir="rtl"] .StcSearchBar-styles__primary___3ZQfl .StcSearchBar-styles__input___1sY6E, html[dir="rtl"] .StcSearchBar-styles__tertiary___kWsiq .StcSearchBar-styles__input___1sY6E { letter-spacing: 0px; }
+}
+@media (max-width: 767px) {
+  .StcSearchBar-styles__primary___3ZQfl .StcSearchBar-styles__input___1sY6E, .StcSearchBar-styles__tertiary___kWsiq .StcSearchBar-styles__input___1sY6E { font-size: 13px; }
+}
+.StcSearchBar-styles__secondary___2FT8E .StcSearchBar-styles__btn___1SB0v { color: rgb(255, 255, 255); }
+.StcSearchBar-styles__secondary___2FT8E .StcSearchBar-styles__searchIcon___ArT_v { width: 36px; height: 36px; }
+.StcSearchBar-styles__secondary___2FT8E .StcSearchBar-styles__input___1sY6E { font-weight: 500; font-size: 42px; line-height: 1.19; padding-left: 56px; padding-right: 39px; }
+html[dir="rtl"] .StcSearchBar-styles__secondary___2FT8E .StcSearchBar-styles__input___1sY6E { padding-left: 39px; }
+html[dir="rtl"] .StcSearchBar-styles__secondary___2FT8E .StcSearchBar-styles__input___1sY6E { padding-right: 56px; }
+@media (max-width: 767px) {
+  .StcSearchBar-styles__secondary___2FT8E .StcSearchBar-styles__input___1sY6E { font-size: 13px; }
+}
+.StcSearchBar-styles__dark___34bG7.StcSearchBar-styles__primary___3ZQfl .StcSearchBar-styles__searchBtn___6ImWq { color: rgb(142, 154, 160); }
+.StcSearchBar-styles__dark___34bG7.StcSearchBar-styles__primary___3ZQfl .StcSearchBar-styles__clearBtn___2aDCe { color: rgb(79, 0, 140); }
+.StcSearchBar-styles__dark___34bG7.StcSearchBar-styles__secondary___2FT8E .StcSearchBar-styles__searchBtn___6ImWq { color: rgb(29, 37, 45); }
+.StcSearchBar-styles__dark___34bG7.StcSearchBar-styles__secondary___2FT8E .StcSearchBar-styles__clearBtn___2aDCe { color: rgb(142, 154, 160); }
+.StcSearchBar-styles__dark___34bG7.StcSearchBar-styles__tertiary___kWsiq .StcSearchBar-styles__searchBtn___6ImWq { color: rgb(142, 154, 160); }
+.StcSearchBar-styles__dark___34bG7.StcSearchBar-styles__tertiary___kWsiq .StcSearchBar-styles__clearBtn___2aDCe { color: rgb(142, 154, 160); }
+.StcSearchBar-styles__dark___34bG7 .StcSearchBar-styles__input___1sY6E { color: rgb(79, 0, 140); }
+.StcSearchBar-styles__dark___34bG7 .StcSearchBar-styles__input___1sY6E::placeholder { color: rgb(142, 154, 160); }
+.StcSearchBar-styles__collapsed___aVGaw { width: 55px; transition: 0.6s ease-in-out 0.3s; }
+.StcSearchBar-styles__collapsed___aVGaw.StcSearchBar-styles__secondary___2FT8E { width: 36px; }
+.StcSearchBar-styles__collapsed___aVGaw .StcSearchBar-styles__clearBtn___2aDCe { opacity: 0; pointer-events: none; transition: opacity 0.3s ease-in-out; }
+.StcSearchBar-styles__collapsed___aVGaw .StcSearchBar-styles__input___1sY6E::placeholder { opacity: 0; transition: opacity 0.3s ease-in-out; }
+.StcSearchBar-styles__expanded___3gg7d { transition: 0.6s ease-in-out; }
+.StcSearchBar-styles__expanded___3gg7d .StcSearchBar-styles__clearBtn___2aDCe { opacity: 1; transition: opacity 0.35s ease-in-out 0.6s; }
+.StcSearchBar-styles__expanded___3gg7d .StcSearchBar-styles__input___1sY6E::placeholder { opacity: 1; transition: opacity 0.3s ease-in-out 0.6s; }
+@media (max-width: 767px) {
+  .StcSearchBar-styles__expanded___3gg7d .StcSearchBar-styles__input___1sY6E::placeholder { font-size: 13px; }
+}
+.StcSearchBar-styles__hidden___3NObT { opacity: 0 !important; pointer-events: none; }

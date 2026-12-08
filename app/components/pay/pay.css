@@ -1,0 +1,41 @@
+/* payment screen (stc AI recharge / bill payment) */
+.pay{--p:#4f008c;--c:#ff375e;--ink:#1d0d33;--mut:#8a7f96;--line:#e6e1ec;display:grid;justify-items:center;padding:24px 16px 64px;background:#f8f6f9;font-family:stcForward,Arial,sans-serif;color:var(--ink)}
+.pay *{box-sizing:border-box}
+.pay h1,.pay h2,.pay p{margin:0}
+.pay-sheet{width:100%;max-width:440px;background:#fff;border-radius:12px;box-shadow:0 10px 40px -20px rgba(42,0,80,.35);overflow:hidden}
+.pay-top{position:relative;display:grid;place-items:center;min-height:64px;border-bottom:1px solid var(--line)}
+.pay-top h1{font-size:17px;font-weight:700}
+.pay-top button{position:absolute;left:12px;top:50%;transform:translateY(-50%);width:40px;height:40px;border:0;background:none;color:var(--p);font-size:30px;line-height:1;cursor:pointer}
+.pay-block{padding:22px 22px 14px;border-bottom:1px solid var(--line)}.pay-block.is-plain{border:0}
+.pay-block h2{font-size:16px;font-weight:800}
+.pay-amount{display:flex;align-items:baseline;gap:10px;padding:22px;border-bottom:1px solid var(--line)}
+.pay-amount small{font-size:22px}.pay-amount strong{font-size:38px;font-weight:800}
+.pay-lines{margin:0;padding:0;list-style:none;border-bottom:1px solid var(--line)}
+.pay-lines li{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:18px 22px}
+.pay-lines li+li{border-top:1px solid var(--line)}
+.pay-lines b{display:block;font-size:16px;font-weight:600}.pay-lines small{font-size:12px;color:var(--mut);text-transform:uppercase;letter-spacing:.03em}
+.pay-lines span{font-size:19px;font-weight:700}.pay-lines span small{font-size:13px;color:var(--ink)}
+.pay-methods{display:grid;gap:4px;padding:0 14px}
+.pay-methods button{display:flex;align-items:center;gap:16px;min-height:62px;padding:0 12px;border:1.5px solid transparent;border-radius:5px;background:#fff;color:var(--ink);font:16px stcForward,Arial,sans-serif;text-align:start;cursor:pointer}
+.pay-methods button+button{border-top-color:var(--line)}
+.pay-methods button.is-on{border-color:var(--p)}
+.pay-logo{display:grid;place-items:center;width:50px;height:34px;border:1px solid var(--line);border-radius:4px;background:#fff}
+.pay-logo img{max-width:42px;max-height:24px}.pay-logo svg{width:26px;height:26px;fill:none;stroke:var(--p);stroke-width:1.8}
+.pay-terms{margin:16px 22px 0;padding-top:16px;border-top:1px solid var(--line);font-size:14px;font-weight:700;line-height:1.5}
+.pay-terms a{color:var(--c);text-decoration:none}
+.pay-error{margin:14px 22px 0;padding:10px 12px;border-radius:5px;background:#fff0f3;color:#b0122f;font-size:14px}
+.pay-confirm{display:block;width:100%;min-height:56px;margin-top:24px;border:0;background:var(--c);color:#fff;font:800 17px stcForward,Arial,sans-serif;cursor:pointer}
+.pay-confirm:hover:not(:disabled){background:#e62a50}.pay-confirm:disabled{opacity:.75;cursor:progress}
+.pay-demo{padding:10px 22px 14px;text-align:center;font-size:12px;color:var(--mut)}
+.pay button:focus-visible,.pay a:focus-visible{outline:3px solid #ffb3c3;outline-offset:2px}
+.pay-btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:5px;background:var(--c);color:#fff;font-weight:800;text-decoration:none}
+.pay-empty{display:grid;justify-items:center;gap:18px;padding:48px 22px;text-align:center}
+.pay-spin{width:34px;height:34px;border:3px solid #eadff3;border-top-color:var(--p);border-radius:50%;animation:pay-spin 1s linear infinite}
+@keyframes pay-spin{to{transform:rotate(360deg)}}
+.pay-done{display:grid;justify-items:center;gap:12px;padding:36px 22px 10px;text-align:center}
+.pay-tick{display:grid;place-items:center;width:64px;height:64px;border-radius:50%;background:#e8f7ef}
+.pay-tick svg{width:34px;height:34px;fill:none;stroke:#0b8a4f;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.pay-done h2{font-size:22px}.pay-done p{color:var(--mut)}.pay-done p b{color:var(--ink)}
+.pay-done dl{width:100%;margin:8px 0;padding:14px;border-radius:8px;background:#f8f6f9;text-align:start}
+.pay-done dl div{display:flex;justify-content:space-between;gap:12px;padding:5px 0;font-size:14px}.pay-done dt{color:var(--mut)}.pay-done dd{margin:0;font-weight:700}
+@media (prefers-reduced-motion:reduce){.pay-spin{animation:none}}

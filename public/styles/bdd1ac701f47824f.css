@@ -1,0 +1,49 @@
+.StcBundleCard-styles__stickyFooterContainer { position: sticky; bottom: 0px; left: 0px; right: 0px; z-index: 100; width: 100%; background-color: rgb(255, 255, 255); box-shadow: rgba(0, 0, 0, 0.1) 0px -2px 10px; }
+@media (max-width: 767px) {
+  .StcBundleCard-styles__stickyFooterContainer { z-index: 1002; }
+}
+.StcBundleCard-styles__stickyFooterWrapper { margin: 0px auto; width: 100%; }
+@media (min-width: 768px) {
+  .StcBundleCard-styles__stickyFooterWrapper { padding: 0px 20px; }
+}
+@media (max-width: 767px) {
+  .StcBundleCard-styles__stickyFooterWrapper { max-width: 100%; }
+}
+.StcBundleCard-styles__stickyFooter { pointer-events: auto; z-index: 10; }
+.StcBundleCard-styles__stickyFooter .rootContainer { width: 100% !important; }
+.StcBundleCard-styles__root { cursor: pointer; display: flex; flex-direction: column; width: 100%; border-radius: 10px; margin-bottom: 20px; border: 1px solid rgb(221, 224, 226); }
+.StcBundleCard-styles__root.StcBundleCard-styles__activeCard { border: 2px solid rgb(79, 0, 140); }
+.StcBundleCard-styles__upperWrappper { display: flex; justify-content: space-between; align-items: center; height: 62px; padding: 0px 15px 5px; margin-bottom: 0px; }
+.StcBundleCard-styles__bottomWrapper { display: flex; flex-direction: column; gap: 10px; border-bottom-width: 0.65px; padding: 20px 15px 10px; }
+.StcBundleCard-styles__tabWrapper { display: flex; flex-direction: row; gap: 10px; }
+.StcBundleCard-styles__title { font-family: STCForward, Roboto, Arial, sans-serif; font-weight: 500; font-size: 16px; letter-spacing: 0.5px; max-width: 50%; line-height: 22px !important; }
+html[dir="rtl"] .StcBundleCard-styles__title { letter-spacing: 0px; }
+.StcBundleCard-styles__priceContainer { display: flex; flex-direction: column; align-items: flex-start; gap: 0px; }
+.StcBundleCard-styles__price { display: flex; align-items: flex-end; gap: 2px; }
+.StcBundleCard-styles__priceBlock { display: flex; align-items: baseline; flex-direction: row; }
+html[dir="rtl"] .StcBundleCard-styles__priceBlock { flex-direction: row-reverse; }
+.StcBundleCard-styles__currency { font-family: STCForward, Roboto, Arial, sans-serif; font-weight: 500; font-size: 14px; letter-spacing: 1px; line-height: 19px; color: rgb(29, 37, 45); margin: 0px 5px; }
+html[dir="rtl"] .StcBundleCard-styles__currency { letter-spacing: 0px; }
+.StcBundleCard-styles__amount { font-family: STCForward, Roboto, Arial, sans-serif; font-weight: 500; font-size: 24px; line-height: 32px; letter-spacing: 0.5px; color: rgb(29, 37, 45); padding-left: inherit; }
+html[dir="rtl"] .StcBundleCard-styles__amount { letter-spacing: 0px; }
+html[dir="rtl"] .StcBundleCard-styles__amount { padding-left: 7px; }
+.StcBundleCard-styles__priceperMonth { font-family: STCForward, Roboto, Arial, sans-serif; font-weight: 400; font-size: 14px; letter-spacing: 0.5px; line-height: 22px !important; }
+html[dir="rtl"] .StcBundleCard-styles__priceperMonth { letter-spacing: 0px; }
+.StcBundleCard-styles__planType { font-family: STCForward, Roboto, Arial, sans-serif; font-weight: 400; font-size: 10px; letter-spacing: 0.5px; color: rgb(142, 154, 160); margin-left: 10px; line-height: 100% !important; }
+html[dir="rtl"] .StcBundleCard-styles__planType { letter-spacing: 0px; }
+.StcBundleCard-styles__benefitsWrapper { display: flex; flex-direction: row; }
+.StcBundleCard-styles__viewMore { font-family: STCForward, Roboto, Arial, sans-serif; font-weight: 400; font-size: 12px; letter-spacing: 0.5px; text-decoration: underline; margin-left: auto; line-height: 22px !important; color: rgb(255, 55, 94) !important; }
+html[dir="rtl"] .StcBundleCard-styles__viewMore { letter-spacing: 0px; }
+.StcBundleCard-styles__viewMore :hover { color: rgb(255, 55, 94) !important; }
+.StcBundleCard-styles__benefitWrapper { flex-flow: wrap; display: flex; gap: 10px; }
+.StcBundleCard-styles__benefit { align-items: center; display: flex; gap: 8px; white-space: nowrap; }
+.StcBundleCard-styles__benefitTitle { font-family: STCForward, Roboto, Arial, sans-serif; font-weight: 400; font-size: 12px; line-height: 19px; letter-spacing: 0.5px; }
+html[dir="rtl"] .StcBundleCard-styles__benefitTitle { letter-spacing: 0px; }
+.StcBundleCard-styles__benefitSubtitle { font-family: STCForward, Roboto, Arial, sans-serif; font-weight: 400; font-size: 14px; letter-spacing: 0.5px; line-height: 22px; color: rgb(142, 154, 160); }
+html[dir="rtl"] .StcBundleCard-styles__benefitSubtitle { letter-spacing: 0px; }
+.StcBundleCard-styles__iconBtnContainer { margin-top: 0px; display: flex; flex-direction: row; justify-content: space-between; gap: 20px; align-items: center; width: 100%; }
+.StcBundleCard-styles__digitalIcons { align-items: center; display: flex; gap: 13px; }
+.StcBundleCard-styles__filterTab { cursor: pointer; padding: 5px 15px; border-radius: 50px; background-color: rgb(255, 255, 255); border: 1px solid rgb(221, 224, 226); font-family: STCForward, Roboto, Arial, sans-serif; font-weight: 400; font-size: 14px; letter-spacing: 0.5px; line-height: 22px !important; }
+html[dir="rtl"] .StcBundleCard-styles__filterTab { letter-spacing: 0px; }
+.StcBundleCard-styles__activeFilterTab { background-color: rgb(79, 0, 140); color: rgb(255, 255, 255); }
+.StcBundleCard-styles__benifitsIcon { height: 20px !important; width: 20px !important; }

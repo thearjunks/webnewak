@@ -1,0 +1,22 @@
+{
+  "name": "stc-bilingual-local-clone",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --hostname 127.0.0.1 --port 3400",
+    "build": "next build",
+    "start": "next start --hostname 127.0.0.1 --port 3400",
+    "test": "node --test scripts/site.test.mjs scripts/ai-integration.test.mjs scripts/ai-intent.test.mjs scripts/ak-support.test.mjs scripts/verify-voucher-catalogue.test.mjs scripts/plan-catalogue.test.mjs scripts/device-detail-catalogue.test.mjs scripts/stock-alerts.test.mjs scripts/checkout.test.mjs scripts/kb.test.mjs scripts/commerce-flow.test.mjs scripts/human-conversation.test.mjs scripts/consultant-store.test.mjs scripts/consultant-ui.test.mjs scripts/lead-forms.test.mjs scripts/crm-store.test.mjs scripts/integration-adapters.test.mjs scripts/realtime.test.mjs scripts/analytics-events.test.mjs scripts/conversation.test.mjs",
+    "catalogue:build": "node scripts/build-plan-catalogue.mjs",
+    "catalogue:test": "node --test scripts/plan-catalogue.test.mjs",
+    "ai:evaluate": "node scripts/ai-evaluation.mjs",
+    "ai:load-test": "node scripts/ai-load-test.mjs"
+    ,"ai:knowledge-build": "node scripts/build-human-knowledge.mjs"
+  },
+  "dependencies": {
+    "next": "^16.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "three": "^0.170.0"
+  }
+}

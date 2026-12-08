@@ -1,0 +1,38 @@
+.StcCwsProgressBar-styles__shop-container___1iBUy { margin: 0px auto; padding: 0px 20px; }
+@media (min-width: 768px) {
+  .StcCwsProgressBar-styles__shop-container___1iBUy { max-width: 585px; }
+}
+@media (min-width: 992px) {
+  .StcCwsProgressBar-styles__shop-container___1iBUy { max-width: 800px; }
+}
+@media (min-width: 1200px) {
+  .StcCwsProgressBar-styles__shop-container___1iBUy { max-width: 870px; }
+}
+.StcCwsProgressBar-styles__columnLayoutWrapper___2pJQW { justify-content: center; display: flex; gap: 40px; }
+@media (max-width: 767px) {
+  .StcCwsProgressBar-styles__columnLayoutWrapper___2pJQW { display: inherit; }
+}
+.StcCwsProgressBar-styles__columnSectionWrapper___2nKov { display: flex; padding: 0px 30px; }
+@media (max-width: 767px) {
+  .StcCwsProgressBar-styles__columnSectionWrapper___2nKov { display: block; }
+}
+.StcCwsProgressBar-styles__columnLeftSectionWidth___3uSKq { flex: 1 1 0%; }
+@media (max-width: 767px) {
+  .StcCwsProgressBar-styles__columnLeftSectionWidth___3uSKq { display: block; }
+}
+.StcCwsProgressBar-styles__columnRightSectionWidth___3wlGB { flex: 0 0 400px; }
+@media (max-width: 767px) {
+  .StcCwsProgressBar-styles__columnRightSectionWidth___3wlGB { display: block; }
+}
+.StcCwsProgressBar-styles__columnLayoutLeftContainer___HnHPs { width: 50%; display: inline-block; vertical-align: top; position: sticky; top: 10%; margin: 30px 0px; }
+@media (max-width: 767px) {
+  .StcCwsProgressBar-styles__columnLayoutLeftContainer___HnHPs { width: auto; display: unset; vertical-align: unset; position: unset; top: unset; }
+}
+.StcCwsProgressBar-styles__columnLayoutRightContainer___2yH71 { display: inline-block; margin: 30px 0px; }
+@media (max-width: 767px) {
+  .StcCwsProgressBar-styles__columnLayoutRightContainer___2yH71 { display: unset; width: auto; }
+}
+.StcCwsProgressBar-styles__progressBarContainer___1yDwA { height: 5px; width: 306px; background-color: rgb(243, 243, 241); }
+.StcCwsProgressBar-styles__progressBarFiller___276Uh { height: 100%; background-color: rgb(79, 0, 140); border-right: 5px solid rgb(255, 55, 94); border-left-width: medium; border-left-style: none; border-left-color: currentcolor; }
+html[dir="rtl"] .StcCwsProgressBar-styles__progressBarFiller___276Uh { border-right-width: medium; border-right-style: none; border-right-color: currentcolor; }
+html[dir="rtl"] .StcCwsProgressBar-styles__progressBarFiller___276Uh { border-left: 5px solid rgb(255, 55, 94); }

@@ -1,0 +1,42 @@
+.StcSearchableMap-styles__shop-container___2XWM3 { margin: 0px auto; padding: 0px 20px; }
+@media (min-width: 768px) {
+  .StcSearchableMap-styles__shop-container___2XWM3 { max-width: 585px; }
+}
+@media (min-width: 992px) {
+  .StcSearchableMap-styles__shop-container___2XWM3 { max-width: 800px; }
+}
+@media (min-width: 1200px) {
+  .StcSearchableMap-styles__shop-container___2XWM3 { max-width: 870px; }
+}
+.StcSearchableMap-styles__columnLayoutWrapper___1wR6h { justify-content: center; display: flex; gap: 40px; }
+@media (max-width: 767px) {
+  .StcSearchableMap-styles__columnLayoutWrapper___1wR6h { display: inherit; }
+}
+.StcSearchableMap-styles__columnSectionWrapper___uTCfI { display: flex; padding: 0px 30px; }
+@media (max-width: 767px) {
+  .StcSearchableMap-styles__columnSectionWrapper___uTCfI { display: block; }
+}
+.StcSearchableMap-styles__columnLeftSectionWidth___2H03H { flex: 1 1 0%; }
+@media (max-width: 767px) {
+  .StcSearchableMap-styles__columnLeftSectionWidth___2H03H { display: block; }
+}
+.StcSearchableMap-styles__columnRightSectionWidth___3SDLf { flex: 0 0 400px; }
+@media (max-width: 767px) {
+  .StcSearchableMap-styles__columnRightSectionWidth___3SDLf { display: block; }
+}
+.StcSearchableMap-styles__columnLayoutLeftContainer___7Rfns { width: 50%; display: inline-block; vertical-align: top; position: sticky; top: 10%; margin: 30px 0px; }
+@media (max-width: 767px) {
+  .StcSearchableMap-styles__columnLayoutLeftContainer___7Rfns { width: auto; display: unset; vertical-align: unset; position: unset; top: unset; }
+}
+.StcSearchableMap-styles__columnLayoutRightContainer___2JIr7 { display: inline-block; margin: 30px 0px; }
+@media (max-width: 767px) {
+  .StcSearchableMap-styles__columnLayoutRightContainer___2JIr7 { display: unset; width: auto; }
+}
+.StcSearchableMap-styles__wrapper___3V4fq { height: 100%; width: 100%; }
+.StcSearchableMap-styles__map___1FmvM { height: 100%; position: relative; width: 100%; }
+.StcSearchableMap-styles__userLocation___3CSJl { align-items: center; display: flex; justify-content: center; height: 48px; width: 48px; position: absolute; bottom: 84px; right: 30px; background-color: rgb(255, 255, 255); border-radius: 50%; box-shadow: rgba(0, 0, 0, 0.2) 0px 1px 5px 0px; }
+.StcSearchableMap-styles__userLocationIcon___3WGQg { height: 34px; width: 34px; color: rgb(79, 0, 140); }
+.StcSearchableMap-styles__locationSearch___2_tEZ { position: absolute; right: 20px; top: 35px; width: calc(100% - 80px); }
+@media (min-width: 768px) {
+  .StcSearchableMap-styles__locationSearch___2_tEZ { right: 30px; top: 40px; width: 340px; }
+}

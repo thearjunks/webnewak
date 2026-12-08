@@ -1,0 +1,37 @@
+.StcTextArea-styles__shop-container___169v6 { margin: 0px auto; padding: 0px 20px; }
+@media (min-width: 768px) {
+  .StcTextArea-styles__shop-container___169v6 { max-width: 585px; }
+}
+@media (min-width: 992px) {
+  .StcTextArea-styles__shop-container___169v6 { max-width: 800px; }
+}
+@media (min-width: 1200px) {
+  .StcTextArea-styles__shop-container___169v6 { max-width: 870px; }
+}
+.StcTextArea-styles__columnLayoutWrapper___3P_G2 { justify-content: center; display: flex; gap: 40px; }
+@media (max-width: 767px) {
+  .StcTextArea-styles__columnLayoutWrapper___3P_G2 { display: inherit; }
+}
+.StcTextArea-styles__columnSectionWrapper___89CNn { display: flex; padding: 0px 30px; }
+@media (max-width: 767px) {
+  .StcTextArea-styles__columnSectionWrapper___89CNn { display: block; }
+}
+.StcTextArea-styles__columnLeftSectionWidth___WN4Bk { flex: 1 1 0%; }
+@media (max-width: 767px) {
+  .StcTextArea-styles__columnLeftSectionWidth___WN4Bk { display: block; }
+}
+.StcTextArea-styles__columnRightSectionWidth___1XR04 { flex: 0 0 400px; }
+@media (max-width: 767px) {
+  .StcTextArea-styles__columnRightSectionWidth___1XR04 { display: block; }
+}
+.StcTextArea-styles__columnLayoutLeftContainer___3Gd27 { width: 50%; display: inline-block; vertical-align: top; position: sticky; top: 10%; margin: 30px 0px; }
+@media (max-width: 767px) {
+  .StcTextArea-styles__columnLayoutLeftContainer___3Gd27 { width: auto; display: unset; vertical-align: unset; position: unset; top: unset; }
+}
+.StcTextArea-styles__columnLayoutRightContainer___IelJn { display: inline-block; margin: 30px 0px; }
+@media (max-width: 767px) {
+  .StcTextArea-styles__columnLayoutRightContainer___IelJn { display: unset; width: auto; }
+}
+.StcTextArea-styles__textArea___85vxl { border-width: medium; border-style: none; border-color: currentcolor; border-image: none; width: 100%; min-height: 170px; }
+.StcTextArea-styles__cws___2-HFH { background-color: rgb(243, 243, 241); outline-color: rgb(79, 0, 140); padding: 30px; font-family: stcforward, roboto, arial, sans-serif; font-weight: 400; font-size: 16px; letter-spacing: 0.5px; }
+html[dir="rtl"] .StcTextArea-styles__cws___2-HFH { letter-spacing: 0px; }

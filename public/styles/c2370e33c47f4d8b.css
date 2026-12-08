@@ -1,0 +1,71 @@
+.StcSearchableMapWithStorePanel-styles__shop-container___3vwcE { margin: 0px auto; padding: 0px 20px; }
+@media (min-width: 768px) {
+  .StcSearchableMapWithStorePanel-styles__shop-container___3vwcE { max-width: 585px; }
+}
+@media (min-width: 992px) {
+  .StcSearchableMapWithStorePanel-styles__shop-container___3vwcE { max-width: 800px; }
+}
+@media (min-width: 1200px) {
+  .StcSearchableMapWithStorePanel-styles__shop-container___3vwcE { max-width: 870px; }
+}
+.StcSearchableMapWithStorePanel-styles__columnLayoutWrapper___xegi- { justify-content: center; display: flex; gap: 40px; }
+@media (max-width: 767px) {
+  .StcSearchableMapWithStorePanel-styles__columnLayoutWrapper___xegi- { display: inherit; }
+}
+.StcSearchableMapWithStorePanel-styles__columnSectionWrapper___3CFoJ { display: flex; padding: 0px 30px; }
+@media (max-width: 767px) {
+  .StcSearchableMapWithStorePanel-styles__columnSectionWrapper___3CFoJ { display: block; }
+}
+.StcSearchableMapWithStorePanel-styles__columnLeftSectionWidth___1fj6O { flex: 1 1 0%; }
+@media (max-width: 767px) {
+  .StcSearchableMapWithStorePanel-styles__columnLeftSectionWidth___1fj6O { display: block; }
+}
+.StcSearchableMapWithStorePanel-styles__columnRightSectionWidth___32A9V { flex: 0 0 400px; }
+@media (max-width: 767px) {
+  .StcSearchableMapWithStorePanel-styles__columnRightSectionWidth___32A9V { display: block; }
+}
+.StcSearchableMapWithStorePanel-styles__columnLayoutLeftContainer___1P8wh { width: 50%; display: inline-block; vertical-align: top; position: sticky; top: 10%; margin: 30px 0px; }
+@media (max-width: 767px) {
+  .StcSearchableMapWithStorePanel-styles__columnLayoutLeftContainer___1P8wh { width: auto; display: unset; vertical-align: unset; position: unset; top: unset; }
+}
+.StcSearchableMapWithStorePanel-styles__columnLayoutRightContainer___2sN82 { display: inline-block; margin: 30px 0px; }
+@media (max-width: 767px) {
+  .StcSearchableMapWithStorePanel-styles__columnLayoutRightContainer___2sN82 { display: unset; width: auto; }
+}
+.StcSearchableMapWithStorePanel-styles__wrapper___1CT5p { height: 100%; width: 100%; display: flex; flex-direction: row; position: relative; }
+@media (max-width: 767px) {
+  .StcSearchableMapWithStorePanel-styles__wrapper___1CT5p { flex-direction: column; }
+}
+.StcSearchableMapWithStorePanel-styles__map___2Kvlq { height: 100%; position: relative; flex: 1 1 0%; }
+@media (max-width: 767px) {
+  .StcSearchableMapWithStorePanel-styles__map___2Kvlq { width: 100%; height: 300px; }
+}
+.StcSearchableMapWithStorePanel-styles__searchDrawer___2yFqu { position: absolute; width: 30%; height: 100%; padding: 30px; box-shadow: rgba(0, 0, 0, 0.04) 4px 8px 15px; background: rgb(255, 255, 255); display: flex; flex-direction: column; gap: 10px; overflow-y: auto; right: 0px; left: unset; }
+html[dir="rtl"] .StcSearchableMapWithStorePanel-styles__searchDrawer___2yFqu { right: unset; }
+html[dir="rtl"] .StcSearchableMapWithStorePanel-styles__searchDrawer___2yFqu { left: 0px; }
+@media (max-width: 767px) {
+  .StcSearchableMapWithStorePanel-styles__searchDrawer___2yFqu { width: 100%; position: relative; max-height: 50vh; }
+}
+.StcSearchableMapWithStorePanel-styles__dropdownWrapper___1dRtG { max-height: 300px; overflow: hidden auto; padding-bottom: 60px; }
+.StcSearchableMapWithStorePanel-styles__userLocation___29l9R { align-items: center; display: flex; justify-content: center; height: 48px; width: 48px; position: absolute; bottom: 84px; right: 30px; background-color: rgb(255, 255, 255); border-radius: 50%; box-shadow: rgba(0, 0, 0, 0.2) 0px 1px 5px 0px; }
+.StcSearchableMapWithStorePanel-styles__userLocationIcon___3_KoT { height: 34px; width: 34px; color: rgb(79, 0, 140); }
+.StcSearchableMapWithStorePanel-styles__panelHeader___39fkp { font-size: 16px; line-height: 26px; letter-spacing: 0.5px; font-weight: bold; }
+html[dir="rtl"] .StcSearchableMapWithStorePanel-styles__panelHeader___39fkp { letter-spacing: 0px; }
+.StcSearchableMapWithStorePanel-styles__governateDropdownLabel___MOsz1 { font-size: 14px; line-height: 22px; letter-spacing: 0.5px; font-weight: 400; color: rgb(142, 154, 160); }
+html[dir="rtl"] .StcSearchableMapWithStorePanel-styles__governateDropdownLabel___MOsz1 { letter-spacing: 0px; }
+.StcSearchableMapWithStorePanel-styles__governateDropdownPlaceholder___3A1-h { line-height: 22px; letter-spacing: 0.5px; font-size: 14px !important; font-weight: 400 !important; color: rgb(142, 154, 160) !important; }
+html[dir="rtl"] .StcSearchableMapWithStorePanel-styles__governateDropdownPlaceholder___3A1-h { letter-spacing: 0px; }
+.StcSearchableMapWithStorePanel-styles__itemWrapper___gCLsC { margin: 3px 0px; border-radius: 5px; box-shadow: rgba(29, 37, 45, 0.1) 0px 4px 15px; padding: 15px !important; min-height: 82px !important; }
+.StcSearchableMapWithStorePanel-styles__itemLabel___15R_D { flex-direction: column; align-items: flex-start !important; }
+.StcSearchableMapWithStorePanel-styles__itemLabelText___2RdhF { font-weight: 500; font-size: 14px; width: 240px; white-space: nowrap !important; text-overflow: ellipsis !important; }
+.StcSearchableMapWithStorePanel-styles__itemRight___2KmQe { min-width: 40px !important; }
+.StcSearchableMapWithStorePanel-styles__itemSublabel___3553s { display: flex; align-items: center; gap: 7px; font-size: 10px !important; font-weight: 500 !important; color: rgb(142, 154, 160) !important; line-height: 12px !important; letter-spacing: 0.5px !important; }
+.StcSearchableMapWithStorePanel-styles__itemSublabel___3553s svg path { stroke-width: 0.1px; stroke: rgb(255, 55, 94) !important; fill: rgb(255, 55, 94) !important; }
+.StcSearchableMapWithStorePanel-styles__sublabelIcon___1CA-p { width: 12px; height: 12px; }
+.StcSearchableMapWithStorePanel-styles__rightArrow___a9axm svg path { stroke-width: 0.1px; stroke: rgb(142, 154, 160) !important; fill: rgb(142, 154, 160) !important; }
+.StcSearchableMapWithStorePanel-styles__leftAccessory___1SVLK { height: 40px; width: 40px; border-radius: 5px; display: flex; justify-content: center; align-items: center; background: rgb(243, 243, 241); }
+.StcSearchableMapWithStorePanel-styles__leftAccessory___1SVLK svg path { stroke-width: 0.1px; stroke: rgb(79, 0, 140) !important; fill: rgb(79, 0, 140) !important; }
+.StcSearchableMapWithStorePanel-styles__leftAccessoryWrapper___11vWU { margin: 0px 6px 0px 0px !important; }
+.StcSearchableMapWithStorePanel-styles__itemLabelWrapper___zKP0q { padding: 0px !important; }
+.StcSearchableMapWithStorePanel-styles__labelAccessory___3GiRr { padding-top: 5px; display: flex; flex-direction: column; align-items: flex-start; justify-content: center; gap: 5px; }
+.StcSearchableMapWithStorePanel-styles__loaderWrapper___qrMAX { align-items: center; display: flex; justify-content: center; }

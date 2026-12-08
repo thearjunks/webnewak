@@ -1,0 +1,31 @@
+{
+  "generatedAt": "2026-10-25T09:31:20.260Z",
+  "status": "partial-review-in-progress",
+  "scope": "English and Arabic public plans and add-ons; news/disclosure details excluded",
+  "sourcePagesScanned": 985,
+  "planRecords": 360,
+  "english": 164,
+  "arabic": 196,
+  "pagesWithPlans": 39,
+  "distinctPublishedIds": 95,
+  "browserReviewed": 52,
+  "productPagesRead": 335,
+  "cmsPagesRead": 88,
+  "deviceVariantsRead": 60,
+  "pendingDeviceVariants": 508,
+  "unavailablePages": 160,
+  "candidatePages": 445,
+  "pendingPages": [
+    "/business/en",
+    "/en",
+    "/en/baity-5g-aman",
+    "/en/baity-5g-home",
+    "/en/Home",
+    "/ar/product/accessory/apple-watch-ultra"
+  ],
+  "notes": [
+    "Records retain source wording, conditions, raw prices and discount fields. No discounted price is inferred.",
+    "Different source representations are retained; record count is not a count of unique commercial plans.",
+    "Saved source availability does not prove an offer is currently orderable."
+  ]
+}
